@@ -2,5 +2,5 @@ Setup CAS Server Instructions
 
 - Download CAS server
 - Execute Ruby Script
-- Edit XML?
+ - `bin/install_cas.rb`
 - catalina
