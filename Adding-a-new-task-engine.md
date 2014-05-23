@@ -38,10 +38,12 @@ For single task engines
 - The serializer for the task in the engine should inherit from `::TaskSerializer`
 - You may need to override the new task's `active_model_serializer` method.
 - Add all page objects in `engine_path/spec/support/pages/*` like you normally would. Remove `spec_helper`, so you have access to the parent app's `spec_helper`, and thus the page objects.
-
 See SupportingInformation Engine PR for example: https://github.com/Tahi-project/tahi/pull/166/files
 
 Lastly, don't forget to update all references of the task in the parent app!!!!!!!!
+
+#If you're migrating an existing task into an engine
+- make sure to modify `lib/tasks/task_migration.rake` and run `rake data:migrate_namespacing` to ensure task data stays consistent.
 
 For task bundles
 ================
