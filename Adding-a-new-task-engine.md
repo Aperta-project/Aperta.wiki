@@ -24,7 +24,6 @@ For single task engines
   - `ETahi.SupportingInformationTaskSerializer = ETahi.TaskSerializer.extend()`
 - add paper model dependencies if any:
   - `supportingInformationFiles: DS.hasMany('supportingInformationFile')`
-- related handlebars templates need to live in the parent app for now, this is because ember-rails doesn't support multiple template sources.
 - Sass stylesheet will also need to live in the parent app for now, this is because we use Bourbon as our mixin library, and that requires us to depend on `@import` rather than `require`
   - `@import 'overlays/supporting_information_overlay'`
 
