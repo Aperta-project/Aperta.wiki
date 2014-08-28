@@ -15,6 +15,7 @@ module StandardTasks
 end
 ```
 * add the task type to `types` in app/services/task_services/create_task_types.rb
+
 `{kind: "<TaskName>::Task", default_role: "author",   default_title: "<Task Title>"}`
 
 ## Ember
