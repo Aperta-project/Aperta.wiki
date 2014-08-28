@@ -15,6 +15,7 @@ module StandardTasks
 end
 ```
 * add the task type to `Journal.VALID_TASK_TYPES` in `app/models/journal.rb`
+- This doesn't exist?
 
 ## Ember
 If your task will be in an engine, you should mimic the file structure for the main app
