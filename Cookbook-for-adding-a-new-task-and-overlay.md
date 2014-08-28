@@ -24,6 +24,7 @@ within your engine directories but also .add an extra level of nesting for the e
 `assets/javascripts/models` should become `assets/javascripts/standard_tasks/models`, etc.
 
 * make new task model in `engines/standard_tasks/app/assets/javascripts/standard_tasks/models/publishing_related_questions_task.js.coffee`
+* make it extend the main ETahi Task model `ETahi.<card name> = ETahi.Task.extend()`
 
 * make a new adapter for the task that extends `ETahi.TaskAdapter`.
 
