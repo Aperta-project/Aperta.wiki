@@ -4,7 +4,7 @@ Welcome to the tahi wiki!
 
 ## to create a new task with the generator
 
-* `rails g task <task name>`
+* `rails g task <task name>`, i.e. `rails g task mail` will make a `MailTask` and all the accompanying files.
 
 * when prompted for an engine name, leave it blank and hit enter
 
