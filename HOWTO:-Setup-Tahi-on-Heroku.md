@@ -1,14 +1,26 @@
-As an aspiring publisher
-I want to be able to stand up a Tahi instance
-Because I want to use this new and powerful tool to change the world
+The purpose of this document is to not all the steps necessary to deploy Tahi to Heroku so a non-technical person can follow them.
 
-Document all the steps necessary to deploy Tahi to Heroku so a non-technical person can follow them.
+This is a great place to start:
+https://github.com/Tahi-project/tahi/blob/master/README.md
 
-We'll need to fix the seed files:
-- we need at least one admin user
+## What is Tahi?
+
+#### High-level Technical Overview
+
+Tahi is a web-application that requires the following: Web Server on Heroku, running Ruby 2.1.2 and Rails 4.x, with Sidekiq, using Postgres, and Sengrid for mail. Tahi also relies on Redis, OxGarage for document conversion, and an Event Server written in Go to distribute events to many clients who are using web-browsers.
+
+#### Setting up the Tahi stack
+
+1. Create a new App in Heroku
+   Enable the following Add-ons: Postgres, Redis Cloud, and Sendgrid
+   Enable a worker thread for Sidekiq
+   Set ENV variables for OX GARAGE
+
+1. Get the Tahi code from Github
+   git clone https://github.com/Tahi-project/tahi.git
+   git remote add heroku https://github.com/<yourUserName>/tahi.git
+1. Deploy your version of Tahi to Heroku
+   git push heroku master
 
 Use the existing OxGarage instance.
 Deploy a separate event server for this deployment as well.
-
-How to demo: Adam can successfully deploy a Tahi instance following the documentation on his own.
-Bonus points: write the documentation in Tahi and attach the ePub to this story when done.
