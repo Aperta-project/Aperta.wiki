@@ -24,13 +24,13 @@ Tahi is a web-application that requires the following: Web Server on Heroku, run
    DEFAULT_FROM_EMAIL=tahi-demo+no-reply@example.com (TODO: remove due to probably not in use anymore)
    DEFAULT_MAILER_URL=tahi-demo.herokuapp.com (This matches your Heroku domain)
    ES_URL=http://tahi-eventsource.herokuapp.com (Pointed at an existing Event Server URL for now)
-   FROM_EMAIL=tahi-demo+no-reply@example.com
+   FROM_EMAIL=tahi-demo+no-reply@example.com (Required)
    HEROKU_POSTGRESQL_ROSE_URL (Setup by Heroku's Postgres Add-on)
    IHAT_URL=http://ec2-54-193-185-100.us-west-1.compute.amazonaws.com:3000/
    MAILSAFE_REPLACEMENT_ADDRESS
    NEW_RELIC_LICENSE_KEY
    RAILS_ENV
-   RAILS_SECRET_TOKEN
+   RAILS_SECRET_TOKEN (generate from your local/dev machine with 'rake secret')
    REDISCLOUD_URL (Set by Heroku's Redis Cloud Add-on)
    S3_BUCKET (See Amazon S3 Setup(README))
    S3_URL (See Amazon S3 Setup(README))
