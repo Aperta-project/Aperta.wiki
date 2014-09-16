@@ -16,7 +16,22 @@ Tahi is a web-application that requires the following: Web Server on Heroku, run
 1. Create a new App in Heroku
    Enable the following Add-ons: Postgres, Redis Cloud, and Sendgrid
    Enable a worker thread for Sidekiq
+1. Set Heroku ENV variables   
    Set ENV variables for OX GARAGE
+   AWS_ACCESS_KEY_ID
+   AWS_SECRET_ACCESS_KEY
+   DATABASE_URL (Set by Heroku)
+   DEFAULT_FROM_EMAIL=tahi-demo+no-reply@example.com (TODO: remove due to probably not in use anymore)
+   DEFAULT_MAILER_URL=tahi-demo.herokuapp.com (This matches your Heroku domain)
+   ES_URL=http://tahi-eventsource.herokuapp.com (Pointed at an existing Event Server URL for now)
+   FROM_EMAIL=tahi-demo+no-reply@example.com
+   HEROKU_POSTGRESQL_ROSE_URL (Setup by Heroku's Postgres Add-on)
+   IHAT_URL=http://ec2-54-193-185-100.us-west-1.compute.amazonaws.com:3000/
+MAILSAFE_REPLACEMENT_ADDRESS
+NEW_RELIC_LICENSE_KEY
+RAILS_ENV
+RAILS_SECRET_TOKEN
+
 1. Get the Tahi code from Github
    git clone https://github.com/Tahi-project/tahi.git
    git remote add heroku https://github.com/<yourUserName>/tahi.git
