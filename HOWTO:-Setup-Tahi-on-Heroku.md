@@ -27,10 +27,15 @@ Tahi is a web-application that requires the following: Web Server on Heroku, run
    FROM_EMAIL=tahi-demo+no-reply@example.com
    HEROKU_POSTGRESQL_ROSE_URL (Setup by Heroku's Postgres Add-on)
    IHAT_URL=http://ec2-54-193-185-100.us-west-1.compute.amazonaws.com:3000/
-MAILSAFE_REPLACEMENT_ADDRESS
-NEW_RELIC_LICENSE_KEY
-RAILS_ENV
-RAILS_SECRET_TOKEN
+   MAILSAFE_REPLACEMENT_ADDRESS
+   NEW_RELIC_LICENSE_KEY
+   RAILS_ENV
+   RAILS_SECRET_TOKEN
+   REDISCLOUD_URL (Set by Heroku's Redis Cloud Add-on)
+   S3_BUCKET (See Amazon S3 Setup(README))
+   S3_URL (See Amazon S3 Setup(README))
+   SENDGRID_PASSWORD (Set by Heroku's Sengrid Add-on)
+   SENDGRID_USERNAME (Set by Heroku's Sengrid Add-on)
 
 1. Get the Tahi code from Github
    git clone https://github.com/Tahi-project/tahi.git
