@@ -32,6 +32,7 @@ Tahi is a web-application that requires the following: Web Server on Heroku, run
    RAILS_ENV
    RAILS_SECRET_TOKEN (generate from your local/dev machine with 'rake secret')
    REDISCLOUD_URL (Set by Heroku's Redis Cloud Add-on)
+   REDIS_PROVIDER=REDISCLOUD_URL (Note: Set this yourself. Redis requires it, and Heroku doesn't set it)
    S3_BUCKET (See Amazon S3 Setup(README))
    S3_URL (See Amazon S3 Setup(README))
    SENDGRID_PASSWORD (Set by Heroku's Sengrid Add-on)
