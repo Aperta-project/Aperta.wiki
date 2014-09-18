@@ -12,6 +12,8 @@
 1. `cd $GOPATH/src/<github_user>/<repo_name>`
 1. `git push heroku master`
 
+Then, be sure to set the `ES_URL` environment variable to the Heroku URL for this Event Server.
+
 ### Reference
 
 * http://mmcgrana.github.io/2012/09/getting-started-with-go-on-heroku.html
