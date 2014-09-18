@@ -27,9 +27,9 @@ Tahi is a web-application that requires the following: Web Server on Heroku, run
    FROM_EMAIL=tahi-demo+no-reply@example.com (Required)
    HEROKU_POSTGRESQL_ROSE_URL (Setup by Heroku's Postgres Add-on)
    IHAT_URL=http://ec2-54-193-185-100.us-west-1.compute.amazonaws.com:3000/
-   MAILSAFE_REPLACEMENT_ADDRESS
-   NEW_RELIC_LICENSE_KEY
-   RAILS_ENV
+   MAILSAFE_REPLACEMENT_ADDRESS=tahi-howto@example.com
+   NEW_RELIC_LICENSE_KEY=optional, if you use New Relic
+   RAILS_ENV=staging or production (caution: know what you're doing here, or ask for help)
    RAILS_SECRET_TOKEN (generate from your local/dev machine with 'rake secret')
    REDISCLOUD_URL (Set by Heroku's Redis Cloud Add-on)
    REDIS_PROVIDER=REDISCLOUD_URL (Note: Set this yourself. Redis requires it, and Heroku doesn't set it)
@@ -48,3 +48,8 @@ Tahi is a web-application that requires the following: Web Server on Heroku, run
 
 Use the existing OxGarage instance.
 Deploy a separate event server for this deployment as well.
+
+
+#### Troubleshooting
+
+I've found that simply restarting Heroku doesn't work - either by changing a Heroku environment variable, or by running 'heroku restart -a <app_name>'.  Instead, be sure to re-push your project to Heroku.
