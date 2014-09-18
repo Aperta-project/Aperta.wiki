@@ -14,9 +14,10 @@ Tahi is a web-application that requires the following: Web Server on Heroku, run
 #### Setting up the Tahi stack
 
 1. Create a new App in Heroku
-   Enable the following Add-ons: Postgres, Redis Cloud, and Sendgrid
-   Enable a worker thread for Sidekiq
+   - Enable the following Add-ons: Postgres, Redis Cloud, and Sendgrid
+   - Enable a worker thread for Sidekiq
 1. Set Heroku ENV variables   
+   ```
    Set ENV variables for OX GARAGE
    AWS_ACCESS_KEY_ID
    AWS_SECRET_ACCESS_KEY
@@ -37,19 +38,23 @@ Tahi is a web-application that requires the following: Web Server on Heroku, run
    S3_URL (See Amazon S3 Setup(README))
    SENDGRID_PASSWORD (Set by Heroku's Sengrid Add-on)
    SENDGRID_USERNAME (Set by Heroku's Sengrid Add-on)
+   ```
 
 1. Get the Tahi code from Github
+   ```
    git clone https://github.com/Tahi-project/tahi.git
    git remote add heroku https://github.com/<yourUserName>/tahi.git
+   ```
 1. Configure Amazon S3 (see README.md)
    Be sure you have the proper credentials for a KEY and SECRET_KEY - http://docs.aws.amazon.com/general/latest/gr/getting-aws-sec-creds.html
 1. Deploy your version of Tahi to Heroku
+   ```
    git push heroku master
+   ```
 
 Use the existing OxGarage instance.
-Deploy a separate event server for this deployment as well.
-
+[Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku) for this deployment as well.
 
 #### Troubleshooting
 
-I've found that simply restarting Heroku doesn't work - either by changing a Heroku environment variable, or by running 'heroku restart -a <app_name>'.  Instead, be sure to re-push your project to Heroku.
+I've found that simply restarting Heroku doesn't work - either by changing a Heroku environment variable, or by running `heroku restart -a <app_name>`.  Instead, be sure to re-push your project to Heroku.
