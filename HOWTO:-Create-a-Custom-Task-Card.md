@@ -32,5 +32,17 @@ Then, you should see...
 * add your Task/Card to the MMT. save
 
 
-* after running `rails g task <task_name>`, add the engine to the Gemfile, then run `bundle install`
+* after running `rails g task <task_name>`
+* add the engine to the Gemfile
+* run `bundle install`
 * then, mount the engine in the main app's /config/routes.rb file (see upload_manuscript in the routes.rb file as an example)
+* modify the engine's /db/migration with some code (TODO: cite the code)
+
+```ruby
+  initializer :append_migrations do |app|
+      unless app.root.to_s == root.to_s
+        config.paths["db/migrate"].expanded.each do |path|
+          app.config.paths["db/migrate"].push(path)
+        end
+      end
+    end
