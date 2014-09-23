@@ -30,3 +30,6 @@ Then, you should see...
 * rake data:create_default_task_types
 * go into a Journal. go to its Manuscript Manager Template then edit it.
 * add your Task/Card to the MMT. save
+
+
+* after running `rails g task <task_name>`, add the engine to the Gemfile, then run `bundle install`
