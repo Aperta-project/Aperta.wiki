@@ -75,3 +75,13 @@ The validation message from Rubygems was:
 ### Weird Troubleshooting Things
 
 When a custom Task is installed, it can create records in the "Tasks" table.  Be sure that "type" field has the correct value.  If not, you might Rails STI (Single Table Inheritance) errors, or Ember model errors.
+
+
+
+### After installing a Tahi Custom Task .gem
+
+* add the gem to Gemfile
+* restart your server
+* modify application.js.erb of the main application
+*
+* 
