@@ -49,3 +49,8 @@ Then, you should see...
 ```
 
 * require the `<task_name>/application` javascript into your main app's javascript, `app/assets/javascripts/application.js.erb` (so the engine's client-side ember models will be picked up.
+
+
+### Weird Troubleshooting Things
+
+When a custom Task is installed, it can create records in the "Tasks" table.  Be sure that "type" field has the correct value.  If not, you might Rails STI (Single Table Inheritance) errors, or Ember model errors.
