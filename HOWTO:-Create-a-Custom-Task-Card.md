@@ -28,16 +28,16 @@ And, you should see...
     create  engines/standard_tasks/app/assets/javascripts/standard_tasks/templates/overlays/<task_name>_overlay.hbs
     insert  app/services/task_services/create_task_types.rb
 
-## Notes
+## Instructions
 
+* run the Tahi Custom Task generator `rails g task <task_name>`
+  be sure to specify the folder! Note: using 'standard_tasks' is easiest
+* run rake data:create_default_task_types
 * need to be an admin to add the Task to a Card
-* need to run a generator
-* rake data:create_default_task_types
-* go into a Journal. go to its Manuscript Manager Template then edit it.
-* add your Task/Card to the MMT. save
+  * go into a Journal. go to its Manuscript Manager Template then edit it.
+  * add your Task/Card to the MMT. save
 
 
-* after running `rails g task <task_name>`
 * add the engine to the Gemfile
 * run `bundle install`
 * then, mount the engine in the main app's /config/routes.rb file (see upload_manuscript in the routes.rb file as an example)
