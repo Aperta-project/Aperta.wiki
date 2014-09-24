@@ -64,6 +64,7 @@ The validation message from Rubygems was:
     end
 ```
 * require the `<task_name>/application` javascript into your main app's javascript, `app/assets/javascripts/application.js.erb` (so the engine's client-side ember models will be picked up.
+`//= require tashi_custom/application`
 * need to be an admin to add the Task to a Card
   * go into a Journal. go to its Manuscript Manager Template then edit it.
   * add your Task/Card to the MMT. save
