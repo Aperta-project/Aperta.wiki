@@ -46,3 +46,6 @@ Then, you should see...
         end
       end
     end
+```
+
+* require the `<task_name>/application` javascript into your main app's javascript, `app/assets/javascripts/application.js.erb` (so the engine's client-side ember models will be picked up.
