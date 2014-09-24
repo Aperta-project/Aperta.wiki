@@ -51,6 +51,7 @@ The validation message from Rubygems was:
 
 
 * then, mount the engine in the main app's /config/routes.rb file (see upload_manuscript in the routes.rb file as an example)
+`mount TahiCustom::Engine => '/', as: 'TODO: ????'`
 * modify the engine's /db/migration with some code (TODO: cite the code)
 
 ```ruby
