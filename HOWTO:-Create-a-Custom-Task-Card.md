@@ -40,6 +40,16 @@ And, you should see...
 * add the engine to the Gemfile
 `gem 'tahi_custom',            path: 'engines/tahi_custom'`
 * run `bundle install`
+You will get the following error if you don't edit the .gemspec file that is in your new Engine, but its okay... Just wanted to make you aware.
+
+
+tashi_custom at /Users/neo/workspace/tahi/engines/tashi_custom did not have a valid gemspec.
+This prevents bundler from installing bins or native extensions, but that may not affect its functionality.
+The validation message from Rubygems was:
+  "FIXME" or "TODO" is not an author
+
+
+
 * then, mount the engine in the main app's /config/routes.rb file (see upload_manuscript in the routes.rb file as an example)
 * modify the engine's /db/migration with some code (TODO: cite the code)
 
