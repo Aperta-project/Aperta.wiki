@@ -81,7 +81,7 @@ When a custom Task is installed, it can create records in the "Tasks" table.  Be
 ### After installing a Tahi Custom Task .gem
 
 * add the gem to Gemfile
-* restart your server
 * modify application.js.erb of the main application
-*
-* 
+* mount the custom .gem (engine) in /config/routes.rb as `mount TashiCustom::Engine => '/', as: 'standard_tasks2'`
+
+* restart your server 
