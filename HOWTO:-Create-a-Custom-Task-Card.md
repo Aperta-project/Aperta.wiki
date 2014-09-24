@@ -32,12 +32,11 @@ And, you should see...
 
 * run the Tahi Custom Task generator `rails g task <task_name>`
   be sure to specify the folder! Note: using 'standard_tasks' is easiest
+  This creates a new Rails engine at /app/engines/<custom_engine_folder> if you specify anything besides 'standard_tasks".
+  It will also copy the basic Tahi files into the engine (mostly Ember)
+  And, it will add a line to 'create_task_types.rb' file with information about your Custom Task. Tahi needs this for the next step.
 * run rake data:create_default_task_types
-* need to be an admin to add the Task to a Card
-  * go into a Journal. go to its Manuscript Manager Template then edit it.
-  * add your Task/Card to the MMT. save
-
-
+  This runs through the 'create_task_types.rb' file and creates your custom Task in the database's `Task` table.
 * add the engine to the Gemfile
 * run `bundle install`
 * then, mount the engine in the main app's /config/routes.rb file (see upload_manuscript in the routes.rb file as an example)
@@ -52,8 +51,12 @@ And, you should see...
       end
     end
 ```
-
 * require the `<task_name>/application` javascript into your main app's javascript, `app/assets/javascripts/application.js.erb` (so the engine's client-side ember models will be picked up.
+* need to be an admin to add the Task to a Card
+  * go into a Journal. go to its Manuscript Manager Template then edit it.
+  * add your Task/Card to the MMT. save
+    Now you will see the Custom Card in the next Paper that you create that uses the MMT.  So make sure the MMT that you modify is in the correct Journal.
+
 
 
 ### Weird Troubleshooting Things
