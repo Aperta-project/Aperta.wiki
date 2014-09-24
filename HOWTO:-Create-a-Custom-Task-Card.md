@@ -38,6 +38,7 @@ And, you should see...
 * run rake data:create_default_task_types
   This runs through the 'create_task_types.rb' file and creates your custom Task in the database's `Task` table.
 * add the engine to the Gemfile
+`gem 'tahi_custom',            path: 'engines/tahi_custom'`
 * run `bundle install`
 * then, mount the engine in the main app's /config/routes.rb file (see upload_manuscript in the routes.rb file as an example)
 * modify the engine's /db/migration with some code (TODO: cite the code)
