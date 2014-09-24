@@ -8,8 +8,9 @@ From the command line, within your Tahi project, type:
 
     rails generate task <task_name>
 
-    # Always leave this blank for now
-    What engine are you using? (leave blank for StandardTasks):
+    # You will be prompted with:
+    What engine would you like to create? (To add to an existing engine, use the folder name, e.g. "standard_tasks") 
+    # Be sure to enter a folder name! This is the directory where your custom engine will live. `/app/engines/<custom_engine_folder>`
 
 Then, you should see...
 
