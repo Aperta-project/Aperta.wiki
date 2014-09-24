@@ -12,7 +12,11 @@ From the command line, within your Tahi project, type:
     What engine would you like to create? (To add to an existing engine, use the folder name, e.g. "standard_tasks") 
     # Be sure to enter a folder name! This is the directory where your custom engine will live. `/app/engines/<custom_engine_folder>`
 
+
 Then, you should see...
+   a bunch of files generated as part of generating a Rails engine (TODO: Cite the files)
+
+And, you should see...
 
     create  engines/standard_tasks/app/models/standard_tasks/<task_name>_task.rb
     create  engines/standard_tasks/app/serializers/standard_tasks/<task_name>_task_serializer.rb
