@@ -1,7 +1,6 @@
-The purpose of this document is to not all the steps necessary to deploy Tahi to Heroku so a non-technical person can follow them.
+The purpose of this document is to not all the steps necessary to deploy the Tahi application on Heroku.com.
 
-This is a great place to start:
-https://github.com/Tahi-project/tahi/blob/master/README.md
+Please ensure you have read the Tahi project [README](https://github.com/Tahi-project/tahi/blob/master/README.md) file before proceeding.
 
 ## What is Tahi?
 
