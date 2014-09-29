@@ -1,14 +1,25 @@
-The purpose of this document is to not all the steps necessary to deploy the Tahi application on Heroku.com.
+The purpose of this document is to note all the steps necessary to deploy the Tahi application on Heroku.com.
 
 Please ensure you have read the Tahi project [README](https://github.com/Tahi-project/tahi/blob/master/README.md) file before proceeding.
 
 ## What is Tahi?
 
-Tahi is an academic research and editing platform designed around collaboration to support open science.
+Tahi is a web-based academic research, editing, and publishing platform designed to support open science through collaboration.
 
 #### High-level Technical Overview
 
-Tahi is a web-application that requires the following: Web Server on Heroku, running Ruby 2.1.2 and Rails 4.x, with Sidekiq, using Postgres, and Sengrid for mail. Tahi also relies on Redis, OxGarage for document conversion, Amazon S3 for storing attachments, and an Event Server written in Go to distribute events to many clients who are using web-browsers.
+Tahi is a web-application that requires the following: 
+
+* Heroku for web-application hosting
+* Ruby 2.1.2 and Rails 4.x for the web application and API
+* Sidekiq for background jobs
+* Ember.js for the web-applications front-end
+* Postgres to store data
+* Sengrid for email
+* Redis for distributing data to end-users
+* OxGarage for document conversion
+* Amazon S3 for storing file attachments
+* Event Server written in Go to distribute events to many clients who are using web-browsers
 
 #### Setting up the Tahi stack
 
@@ -40,16 +51,16 @@ Tahi is a web-application that requires the following: Web Server on Heroku, run
    ```
 
 1. Get the Tahi code from Github
-   ```
-   git clone https://github.com/Tahi-project/tahi.git
-   git remote add heroku https://github.com/<yourUserName>/tahi.git
-   ```
+
+    git clone https://github.com/Tahi-project/tahi.git
+    git remote add heroku https://github.com/<yourUserName>/tahi.git
+
 1. Configure Amazon S3 (see README.md)
    Be sure you have the proper credentials for a KEY and SECRET_KEY - http://docs.aws.amazon.com/general/latest/gr/getting-aws-sec-creds.html
 1. Deploy your version of Tahi to Heroku
-   ```
-   git push heroku master
-   ```
+
+    git push heroku master
+
 
 Use the existing OxGarage instance.
 [Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku) for this deployment as well.
