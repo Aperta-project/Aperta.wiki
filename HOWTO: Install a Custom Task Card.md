@@ -10,8 +10,19 @@ Also see [HOWTO: Create a Custom Card](https://github.com/Tahi-project/tahi/wiki
 #### Steps
 
 1. add the .gem to your Gemfile
-1. run the rake task 'custom_cards:install', which updates create_task_types.rb with a definition of the card, and then loads the new task into the "TaskTypes" table in the database.
-1. Manually, go to any Journal's MMT /admin -> select a journal -> select an MMT -> add the custom task in any phase you'd like - Save the Template
-1. Then... when you create your next paper in the Journal, it will inherit the MMT with the new task on it, and thus be available for you to use.
-1. Enjoy!
+  ```
+  gem 'tahi-custom-card'
+  ```
 
+1. run `rake custom_cards:install`, which updates the `create_task_types.rb` file with a definition of the card,
+   and then loads the new task into the `TaskTypes` database table.
+1. Within the application, perform the following steps: 
+ 1. go to any Journal's MMT /admin
+ 1. select a journal
+ 1. select an MMT
+ 1. add the custom task in any phase you'd like
+ 1. Save the Template
+ 
+After saving the updated template... 
+when you create your next paper in the Journal, 
+it will inherit the MMT with the new task on it, and will be available to use.
