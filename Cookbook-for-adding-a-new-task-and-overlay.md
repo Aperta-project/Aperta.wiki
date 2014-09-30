@@ -2,7 +2,7 @@ Most new tasks will be part of an engine.  We'll use the `EthicsTask` in the `St
 ## Rails
 * new task model at `engines/standard_tasks/app/models/standard_tasks/ethics_task.rb`
 ```ruby
-module StandardTasks 
+module StandardTasks
   class EthicsTask < Task
   end
 end

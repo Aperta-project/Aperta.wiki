@@ -1,14 +1,18 @@
-Welcome to the tahi wiki!
+Welcome to the Tahi wiki!
 
-* [Setting up the CAS Server in Development](Setting up the CAS server in Development)
+## HOWTO
 
-## to create a new task with the generator
+ * [README]()
+ * [Setup Tahi on Heroku]()
+ * [Install the Go Server]()
+ * [Setting up the CAS Server in Development](Setting up the CAS server in Development)
+ * [Create a Custom Task Card]()
+ * [Install a Custom Task Card]()
 
-* `rails g task <task name>`, i.e. `rails g task mail` will make a `MailTask` and all the accompanying files.
+## About
 
-* when prompted for an engine name, leave it blank and hit enter
+* [Visual Editor]()
 
-* you'll have to run `rake data:create_task_types` after you're finished.
+## TODO
 
-
-
+* [Things to Document Better](WIP:-Things-to-Document-Better)
