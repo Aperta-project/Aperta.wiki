@@ -8,7 +8,7 @@ Tahi is a web-based academic research, editing, and publishing platform designed
 
 #### High-level Technical Overview
 
-Tahi is a web-application that requires the following: 
+Tahi is a web-application that requires the following:
 
 * Heroku for web-application hosting
 * Ruby 2.1.2 and Rails 4.x for the web application and API
@@ -25,8 +25,10 @@ Tahi is a web-application that requires the following:
 
 1. Create a new App in Heroku
    - Enable the following Add-ons: Postgres, Redis Cloud, and Sendgrid
-   - Enable a worker thread for Sidekiq
-1. Set Heroku ENV variables   
+   - Enable a 'worker' Dyno for Sidekiq
+
+   !['What Heroku should look like'](images/heroku.png)
+1. Set Heroku ENV variables
    ```
    Set ENV variables for OX GARAGE
    AWS_ACCESS_KEY_ID
@@ -67,4 +69,7 @@ Use the existing OxGarage instance.
 
 #### Troubleshooting
 
-I've found that simply restarting Heroku doesn't work - either by changing a Heroku environment variable, or by running `heroku restart -a <app_name>`.  Instead, be sure to re-push your project to Heroku.
+I've found that simply restarting Heroku doesn't work -
+either by changing a Heroku environment variable, 
+or by running `heroku restart -a <app_name>`.  
+Instead, be sure to re-push your project to Heroku.
