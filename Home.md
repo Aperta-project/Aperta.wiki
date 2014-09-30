@@ -1,8 +1,10 @@
 Welcome to the Tahi wiki!
 
-## HOWTO
+## About Tahi
 
- * [README](https://github.com/Tahi-project/tahi/blob/master/README.md)
+See the [README](https://github.com/Tahi-project/tahi/blob/master/README.md)
+
+## HOWTO
  * [HOWTO: Setup Tahi on Heroku](wiki/HOWTO:-Setup-Tahi-on-Heroku)
  * [HOWTO: Install the Go Server](wiki/HOWTO:-Install-the-Go-Server-on-Heroku)
  * [Setting up the CAS Server in Development](wiki/Setting-up-the-CAS-server-in-Development)
