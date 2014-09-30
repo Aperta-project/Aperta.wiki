@@ -54,18 +54,18 @@ Tahi is a web-application that requires the following:
 
 1. Get the Tahi code from Github
 
-
+    ```
     git clone https://github.com/Tahi-project/tahi.git
-
     git remote add heroku https://github.com/<yourUserName>/tahi.git
+    ```
 
 1. Configure Amazon S3 (see README.md)
    Be sure you have the proper credentials for a KEY and SECRET_KEY - http://docs.aws.amazon.com/general/latest/gr/getting-aws-sec-creds.html
 1. Deploy your version of Tahi to Heroku
 
-
+    ```
     git push heroku master
-
+    ```
 
 Use the existing OxGarage instance.
 [Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku) for this deployment as well.
