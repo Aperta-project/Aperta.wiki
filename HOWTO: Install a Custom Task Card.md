@@ -14,7 +14,7 @@ Also see [HOWTO: Create a Custom Card](https://github.com/Tahi-project/tahi/wiki
   gem 'tahi-custom-card'
   ```
 
-1. run `rake custom_cards:install`, which updates the `create_task_types.rb` file with a definition of the card,
+1. run `rake custom_cards:install[card_name]`, which updates the `create_task_types.rb` file with a definition of the card,
    and then loads the new task into the `TaskTypes` database table.
 1. Within the application, perform the following steps: 
  1. go to any Journal's MMT /admin
