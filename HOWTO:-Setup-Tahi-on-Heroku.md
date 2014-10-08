@@ -30,7 +30,10 @@ Tahi is a web-application that requires the following:
    - Enable a 'worker' Dyno for Sidekiq
 
    !['What Heroku should look like'](images/heroku.png)
-1. Set Heroku ENV variables
+1. Set Heroku Environment (ENV) variables
+
+In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal Variables', and make the changes below, then click 'Save'.
+
    ```
    Set ENV variables for OX GARAGE
    AWS_ACCESS_KEY_ID
