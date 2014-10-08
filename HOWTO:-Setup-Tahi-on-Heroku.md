@@ -72,8 +72,9 @@ From within your application's directory. (Get to the directory from the Termina
 
     git push heroku master
 
+### Notes
 
-Use the existing OxGarage instance.
+We are currently using an existing OxGarage instance.
 [Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku) for this deployment as well.
 
 ### Troubleshooting
