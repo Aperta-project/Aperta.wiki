@@ -70,10 +70,8 @@ In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal
 
 From within your application's directory. (Get to the directory from the Terminal using `cd tahi`)
 
-
-    ```
     git push heroku master
-    ```
+
 
 Use the existing OxGarage instance.
 [Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku) for this deployment as well.
