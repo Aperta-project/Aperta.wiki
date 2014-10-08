@@ -68,6 +68,8 @@ In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal
    Be sure you have the proper credentials for a KEY and SECRET_KEY - http://docs.aws.amazon.com/general/latest/gr/getting-aws-sec-creds.html
 1. Deploy your version of Tahi to Heroku
 
+From within your application's directory. (Get to the directory from the Terminal using `cd tahi`)
+
     ```
     git push heroku master
     ```
