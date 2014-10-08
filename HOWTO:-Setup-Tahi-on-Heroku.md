@@ -70,6 +70,7 @@ In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal
 
 From within your application's directory. (Get to the directory from the Terminal using `cd tahi`)
 
+
     ```
     git push heroku master
     ```
