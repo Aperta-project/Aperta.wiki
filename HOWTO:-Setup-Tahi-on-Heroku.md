@@ -16,6 +16,7 @@ Tahi is a web-application that requires the following:
 * Ember.js for the web-applications front-end
 * Postgres to store data
 * Sengrid for email
+* Solr for search
 * Redis for distributing data to end-users
 * OxGarage for document conversion
 * Amazon S3 for storing file attachments
