@@ -18,7 +18,8 @@ Tahi is a web-application that requires the following:
 * Sengrid for email
 * Solr for search
 * Redis for distributing data to end-users
-* OxGarage for document conversion
+* IHAT for managing document conversions
+ * OxGarage for document conversion
 * Amazon S3 for storing file attachments
 * Event Server written in Go to distribute events to many clients who are using web-browsers
 
