@@ -1,7 +1,5 @@
 The purpose of this document is to note all the steps necessary to deploy the Tahi application on Heroku.com.
 
-Please ensure you have read the Tahi project [README](https://github.com/Tahi-project/tahi/blob/master/README.md) file before proceeding.
-
 ## What is Tahi?
 
 Tahi is a web-based academic research, editing, and publishing platform designed to support open science through collaboration.
@@ -74,8 +72,12 @@ From within your application's directory. (Get to the directory from the Termina
 
 ### Notes
 
-We are currently using an existing OxGarage instance.
+We are currently using an existing OxGarage instance with IHAT.
 [Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku) for this deployment as well.
+
+### References
+
+Please ensure you have read the Tahi project [README](https://github.com/Tahi-project/tahi/blob/master/README.md) file before proceeding.
 
 ### Troubleshooting
 
