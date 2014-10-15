@@ -30,6 +30,11 @@ Tahi is a web-application that requires the following:
     ```
     git clone https://github.com/Tahi-project/tahi.git
     ```
+
+At this point, you should have the Tahi codebase downloaded locally.
+
+## Deployment
+
 1. Create a new App in Heroku
    - Enable the following Add-ons: Postgres, Redis Cloud, and Sendgrid
    - Enable a 'worker' Dyno for Sidekiq
