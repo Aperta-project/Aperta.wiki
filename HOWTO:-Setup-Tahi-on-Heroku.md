@@ -9,19 +9,19 @@ Tahi is a web-based academic research, editing, and publishing platform designed
 Tahi is a web-application that requires the following:
 
 * Heroku for web-application hosting
-* Ruby 2.1.2 and Rails 4.x for the web application and API
-* Sidekiq for background jobs
+* Ruby 2.x and Rails 4.x for the web application and API
+* Sidekiq for background jobs (eg: image and attachment uploads)
 * Ember.js for the web-applications front-end
-* Postgres to store data
-* Sengrid for email
+* PostgreSQL to store data (eg: Users, Journals, Papers, Comments)
+* Sendgrid for email
 * Solr for search
 * Redis for distributing data to end-users
-* IHAT for managing document conversions
+* (Our Project) [IHAT](https://github.com/Tahi-project/iHat) for managing document conversions
  * OxGarage for document conversion
 * Amazon S3 for storing file attachments
-* Event Server written in Go to distribute events to many clients who are using web-browsers
+* (Our Project) [Event Server written in Go](https://github.com/Tahi-project/golang-eventsource) to distribute real-time events to many clients who are using web-browsers
 
-#### Setting up the Tahi stack
+#### Set up all the pieces for the Tahi Application to run
 
 1. Create a new App in Heroku
    - Enable the following Add-ons: Postgres, Redis Cloud, and Sendgrid
