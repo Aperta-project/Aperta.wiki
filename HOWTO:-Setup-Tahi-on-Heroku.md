@@ -21,13 +21,35 @@ Tahi is a web-application that requires the following:
 * Amazon S3 for storing file attachments
 * (Our Project) [Event Server written in Go](https://github.com/Tahi-project/golang-eventsource) to distribute real-time events to many clients who are using web-browsers
 
-#### Set up all the pieces for the Tahi Application to run
+### Set up all the pieces for the Tahi Application to run
 
+1. Install Git if you haven't already: http://git-scm.com/downloads (you may have to update/install Xcode)
+1. Install the [Heroku Toolbelt](https://toolbelt.heroku.com/)
+1. Get the Tahi code from Github
+
+    ```
+    git clone https://github.com/Tahi-project/tahi.git
+    ```
 1. Create a new App in Heroku
    - Enable the following Add-ons: Postgres, Redis Cloud, and Sendgrid
    - Enable a 'worker' Dyno for Sidekiq
 
    !['What Heroku should look like'](images/heroku.png)
+
+1. Add a Git remote for Heroku (so you can push Tahi code out to Heroku)
+
+    # find the Git URL on the Heroku App 'Settings' page
+    git remote add heroku <YOUR-GIT-URL> 
+
+1. Deploy your version of Tahi to Heroku
+
+From within your application's directory. (Get to the directory from the Terminal using `cd tahi`)
+
+    git push heroku master
+
+1. Configure Amazon S3 (see README.md)
+   Be sure you have the proper credentials for a KEY and SECRET_KEY - http://docs.aws.amazon.com/general/latest/gr/getting-aws-sec-creds.html
+
 1. Set Heroku Environment (ENV) variables
 
 In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal Variables', and make the changes below, then click 'Save'.
@@ -54,21 +76,6 @@ In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal
    SENDGRID_PASSWORD (Set by Heroku's Sengrid Add-on)
    SENDGRID_USERNAME (Set by Heroku's Sengrid Add-on)
    ```
-
-1. Get the Tahi code from Github
-
-    ```
-    git clone https://github.com/Tahi-project/tahi.git
-    git remote add heroku https://github.com/<yourUserName>/tahi.git
-    ```
-
-1. Configure Amazon S3 (see README.md)
-   Be sure you have the proper credentials for a KEY and SECRET_KEY - http://docs.aws.amazon.com/general/latest/gr/getting-aws-sec-creds.html
-1. Deploy your version of Tahi to Heroku
-
-From within your application's directory. (Get to the directory from the Terminal using `cd tahi`)
-
-    git push heroku master
 
 ### Notes
 
