@@ -31,10 +31,7 @@ Tahi is a web-application that requires the following:
 1. Install the [Heroku Toolbelt](https://toolbelt.heroku.com/)
 1. [Configure a SSH key for Heroku](https://devcenter.heroku.com/articles/keys)
 1. Get the Tahi code from Github
-
-    ```
-    git clone https://github.com/Tahi-project/tahi.git
-    ```
+       git clone https://github.com/Tahi-project/tahi.git
 
 At this point, you should have the Tahi codebase downloaded locally.
 
@@ -49,12 +46,12 @@ At this point, you should have the Tahi codebase downloaded locally.
 
 1. Deploy your version of Tahi to Heroku
 
-From within your application's directory. (Get to the directory from the
-Terminal using `cd tahi`)
+  From within your application's directory. (Get to the directory from the
+  Terminal using `cd tahi`)
 
-    cd tahi
-    git push heroku master
-    # this can take a few minutes because it is ~50mb
+        cd tahi
+        git push heroku master
+        # this can take a few minutes because it is ~50mb
 
 1. Configure your Heroku App
    - Enable the following Add-ons: Postgres, Redis Cloud, Sendgrid, and WebSolr
@@ -64,49 +61,59 @@ Terminal using `cd tahi`)
 
    [!['What Heroku should look like'](images/heroku.png)](images/heroku.png)
 
-1. Configure Amazon S3 (see README.md)
-   Be sure you have the proper credentials for a KEY and SECRET_KEY:
-   http://docs.aws.amazon.com/general/latest/gr/getting-aws-sec-creds.html
+1. Configure Amazon S3
+   - Follow the instructions in the "Configuring S3 direct uploads" section of
+    [README.md](https://github.com/tahi-project/tahi#configuring-s3-direct-uploads)
+   - Be sure you have the [proper credentials](http://docs.aws.amazon.com/general/latest/gr/getting-aws-sec-creds.html) for a KEY and SECRET_KEY:
+   - And create an S3-bucket for this deployment.
 
 1. Set Heroku Environment (ENV) variables
 
-In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal
-Config Vars', and make the changes below, then click 'Save'.
+  In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal
+  Config Vars', and make the changes below, then click 'Save'.
 
-*Note*: You may want to copy & paste these names - a typo for any of these
-variables can prevent the App from running.
+  *Note*: You may want to copy & paste these names - a typo for any of these
+  variables can prevent the App from running. We also recommend that you print
+  this guide.
 
-   ```
-   Set ENV variables for OX GARAGE
-   AWS_ACCESS_KEY_ID=your_aws_access_key_id
-   AWS_REGION=us-west-1  # or us-east-1
-   AWS_SECRET_ACCESS_KEY=your_aws_secret_access_key
-   BASIC_HTTP_PASSWORD= (only use for 'Staging' environments)
-   BASIC_HTTP_USER= (only use for 'Staging' environments)
-   DATABASE_URL (Set by Heroku.  If not, grab this from your the PostgreSQL Add-on page in Heroku)
-   DEFAULT_MAILER_URL=tahi-demo.herokuapp.com (Set by Heroku - This matches your Heroku domain)
-   ES_URL=http://tahi-eventsource.herokuapp.com (Pointed at an existing Event Server URL for now)
-   FROM_EMAIL=tahi-demo+no-reply@example.com (Required)
-   HEROKU_POSTGRESQL_ROSE_URL (Setup by Heroku's Postgres Add-on)
-   IHAT_URL=http://ec2-54-193-185-100.us-west-1.compute.amazonaws.com:3000/
-   LANG= (Set by Heroku)
-   MAILSAFE_REPLACEMENT_ADDRESS=tahi-howto@example.com
-   NEW_RELIC_LICENSE_KEY=(optional. Set by Heroku if you use New Relic)
-   NEW_RELIC_LOG=(optional. Set by Heroku if you use New Relic)
-   RACK_ENV=staging or production (caution: know what you're doing here, or ask for help)
-   RAILS_ENV=staging or production (caution: know what you're doing here, or ask for help)
-   RAILS_SECRET_TOKEN (generate from your local/dev machine with 'rake secret')
-   REDISCLOUD_URL (Set by Heroku's Redis Cloud Add-on)
-   REDIS_PROVIDER=REDISCLOUD_URL (Note: Set this yourself. Redis requires it, and Heroku doesn't set it)
-   S3_BUCKET (See Amazon S3 Setup(README))
-   S3_URL (See Amazon S3 Setup(README))
-   SEGMENT_IO_WRITE_KEY=(optional, if you use Segment.io for Analytics)
-   SENDGRID_PASSWORD (Set by Heroku's Sendgrid Add-on)
-   SENDGRID_USERNAME (Set by Heroku's Sendgrid Add-on)
-   ```
+       Set ENV variables for OX GARAGE
+       AWS_ACCESS_KEY_ID=your_aws_access_key_id
+       AWS_REGION=us-west-1  # or us-east-1
+       AWS_SECRET_ACCESS_KEY=your_aws_secret_access_key
+       BASIC_HTTP_PASSWORD= (only use for 'Staging' environments)
+       BASIC_HTTP_USER= (only use for 'Staging' environments)
+       DATABASE_URL (Set by Heroku.  If not, grab this from your the PostgreSQL Add-on page in Heroku)
+       DEFAULT_MAILER_URL=tahi-demo.herokuapp.com (Set by Heroku - This matches your Heroku domain)
+       ES_URL=https://tahi-eventsource.herokuapp.com (Pointed at an existing Event Server URL for now. Be sure to use 'https')
+       FROM_EMAIL=tahi-demo+no-reply@example.com (Required)
+       HEROKU_POSTGRESQL_ROSE_URL (Setup by Heroku's Postgres Add-on)
+       IHAT_URL=http://ec2-54-193-185-100.us-west-1.compute.amazonaws.com:3000/
+       LANG= (Set by Heroku)
+       MAILSAFE_REPLACEMENT_ADDRESS=tahi-howto@example.com
+       NEW_RELIC_LICENSE_KEY=(optional. Set by Heroku if you use New Relic)
+       NEW_RELIC_LOG=(optional. Set by Heroku if you use New Relic)
+       RACK_ENV=staging or production (caution: know what you're doing here, or ask for help)
+       RAILS_ENV=staging or production (caution: know what you're doing here, or ask for help)
+       RAILS_SECRET_TOKEN (generate a secret from your local/dev machine with 'rake secret')
+       REDISCLOUD_URL (Set by Heroku's Redis Cloud Add-on)
+       REDIS_PROVIDER=REDISCLOUD_URL (Note: Set this yourself. Redis requires it, and Heroku doesn't set it)
+       S3_BUCKET (See Amazon S3 Setup(README))
+       S3_URL (See Amazon S3 Setup(README))
+       SEGMENT_IO_WRITE_KEY=(optional, if you use Segment.io for Analytics)
+       SENDGRID_PASSWORD (Set by Heroku's Sendgrid Add-on)
+       SENDGRID_USERNAME (Set by Heroku's Sendgrid Add-on)
 
-1. To setup the Tahi database, run `rake db:setup` on Heroku, which looks like:
+1. [Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku)
+  for this deployment.
+
+1. To setup the Tahi database, do the following:
+ * run `rake db:setup` on Heroku, which looks like:
 `heroku run rake db:setup -a <HEROKU_APP_NAME>`
+ * run `heroku run rake data:create_task_types`
+ * run `heroku run rake journal:create_default_templates`
+
+1. Verify installation by logging into your Tahi instance hosted at
+  `https://<YOUR-APP-NAME>.herokuapp.com`
 
 ### Notes
 
@@ -127,22 +134,3 @@ either by changing a Heroku environment variable,
 or by running `heroku restart -a <app_name>`.
 To get your changes to show, push new code to Heroku. "restart" does not work.
 To make an empty commit, do `git commit --allow-empty -m "Trigger deploy"`
-
-1. Deploy your version of Tahi to Heroku
-
-From within your application's directory. (Get to the directory from the
-Terminal using `cd tahi`)
-
-    git push heroku master
-
-1. Configure Amazon S3 (see [README.md][tahi-readme])
-   Be sure you have the proper credentials for a KEY and SECRET_KEY:
-   http://docs.aws.amazon.com/general/latest/gr/getting-aws-sec-creds.html
-
-[tahi-readme]:https://github.com/Tahi-project/tahi/blob/master/README.md
-
-1. [Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku)
-  for this deployment as well.
-
-1. Verify installation by logging into your Tahi instance hosted at
-  `https://<YOUR-APP-NAME>.herokuapp.com`
