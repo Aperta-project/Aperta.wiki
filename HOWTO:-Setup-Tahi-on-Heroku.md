@@ -1,8 +1,10 @@
-The purpose of this document is to note all the steps necessary to deploy the Tahi application on Heroku.com.
+The purpose of this document is to note all the steps necessary to deploy the
+Tahi application on Heroku.com.
 
 ## What is Tahi?
 
-Tahi is a web-based academic research, editing, and publishing platform designed to support open science through collaboration.
+Tahi is a web-based academic research, editing, and publishing platform designed
+to support open science through collaboration.
 
 #### High-level Technical Overview
 
@@ -19,11 +21,13 @@ Tahi is a web-application that requires the following:
 * (Our Project) [IHAT](https://github.com/Tahi-project/iHat) for managing document conversions
  * OxGarage for document conversion
 * Amazon S3 for storing file attachments
-* (Our Project) [Event Server written in Go](https://github.com/Tahi-project/golang-eventsource) to distribute real-time events to many clients who are using web-browsers
+* (Our Project) [Event Server written in Go](https://github.com/Tahi-project/golang-eventsource)
+  to distribute real-time events to many clients who are using web-browsers
 
 ### Set up all the pieces for the Tahi Application to run
 
-1. Install Git if you haven't already: http://git-scm.com/downloads (you may have to update/install Xcode)
+1. Install Git if you haven't already: http://git-scm.com/downloads
+  (you may have to update/install Xcode)
 1. Install the [Heroku Toolbelt](https://toolbelt.heroku.com/)
 1. [Configure a SSH key for Heroku](https://devcenter.heroku.com/articles/keys)
 1. Get the Tahi code from Github
@@ -34,7 +38,7 @@ Tahi is a web-application that requires the following:
 
 At this point, you should have the Tahi codebase downloaded locally.
 
-## Deployment
+### Deployment
 
 1. Create a new App in Heroku
 
@@ -45,7 +49,8 @@ At this point, you should have the Tahi codebase downloaded locally.
 
 1. Deploy your version of Tahi to Heroku
 
-From within your application's directory. (Get to the directory from the Terminal using `cd tahi`)
+From within your application's directory. (Get to the directory from the
+Terminal using `cd tahi`)
 
     cd tahi
     git push heroku master
@@ -65,9 +70,11 @@ From within your application's directory. (Get to the directory from the Termina
 
 1. Set Heroku Environment (ENV) variables
 
-In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal Config Vars', and make the changes below, then click 'Save'. 
+In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal
+Config Vars', and make the changes below, then click 'Save'.
 
-*Note*: You may want to copy & paste these names - a typo for any of these variables can prevent the App from running.
+*Note*: You may want to copy & paste these names - a typo for any of these
+variables can prevent the App from running.
 
    ```
    Set ENV variables for OX GARAGE
@@ -98,16 +105,20 @@ In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal
    SENDGRID_USERNAME (Set by Heroku's Sendgrid Add-on)
    ```
 
-1. To setup the Tahi database, run `rake db:setup` on Heroku, which looks like: `heroku run rake db:setup -a <HEROKU_APP_NAME>`
+1. To setup the Tahi database, run `rake db:setup` on Heroku, which looks like:
+`heroku run rake db:setup -a <HEROKU_APP_NAME>`
 
 ### Notes
 
 We are currently using an existing OxGarage instance with IHAT.
-[Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku) for this deployment as well.
+[Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku)
+for this deployment as well.
 
 ### References
 
-Please ensure you have read the Tahi project [README](https://github.com/Tahi-project/tahi/blob/master/README.md) file before proceeding.
+Please ensure you have read the Tahi project
+[README](https://github.com/Tahi-project/tahi/blob/master/README.md) file before
+proceeding.
 
 ### Troubleshooting
 
@@ -119,15 +130,19 @@ To make an empty commit, do `git commit --allow-empty -m "Trigger deploy"`
 
 1. Deploy your version of Tahi to Heroku
 
-From within your application's directory. (Get to the directory from the Terminal using `cd tahi`)
+From within your application's directory. (Get to the directory from the
+Terminal using `cd tahi`)
 
     git push heroku master
 
 1. Configure Amazon S3 (see [README.md][tahi-readme])
-   Be sure you have the proper credentials for a KEY and SECRET_KEY - http://docs.aws.amazon.com/general/latest/gr/getting-aws-sec-creds.html
+   Be sure you have the proper credentials for a KEY and SECRET_KEY:
+   http://docs.aws.amazon.com/general/latest/gr/getting-aws-sec-creds.html
 
 [tahi-readme]:https://github.com/Tahi-project/tahi/blob/master/README.md
 
-1. [Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku) for this deployment as well.
+1. [Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku)
+  for this deployment as well.
 
-1. Verify installation by logging into your Tahi instance hosted at <YOUR-APP-NAME>.herokuapp.com
+1. Verify installation by logging into your Tahi instance hosted at
+  `https://<YOUR-APP-NAME>.herokuapp.com`
