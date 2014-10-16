@@ -52,8 +52,9 @@ From within your application's directory. (Get to the directory from the Termina
     # this can take a few minutes because it is ~50mb
 
 1. Configure your Heroku App
-   - Enable the following Add-ons: Postgres, Redis Cloud, and Sendgrid
+   - Enable the following Add-ons: Postgres, Redis Cloud, Sendgrid, and WebSolr
    - Enable a 'worker' Dyno for Sidekiq
+   - Specify a 2x Dyno (not 2 Dynos, but a 2x, instead of a 1x)
    - Your Heroku App should like:
 
    !['What Heroku should look like'](images/heroku.png)
@@ -64,20 +65,28 @@ From within your application's directory. (Get to the directory from the Termina
 
 1. Set Heroku Environment (ENV) variables
 
-In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal Config Vars', and make the changes below, then click 'Save'.
+In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal Config Vars', and make the changes below, then click 'Save'. 
+
+*Note*: You may want to copy & paste these names - a typo for any of these variables can prevent the App from running.
 
    ```
    Set ENV variables for OX GARAGE
    AWS_ACCESS_KEY_ID=your_aws_access_key_id
+   AWS_REGION=us-west-1  # or us-east-1
    AWS_SECRET_ACCESS_KEY=your_aws_secret_access_key
-   DATABASE_URL (Set by Heroku)
+   BASIC_HTTP_PASSWORD= (only use for 'Staging' environments)
+   BASIC_HTTP_USER= (only use for 'Staging' environments)
+   DATABASE_URL (Set by Heroku.  If not, grab this from your the PostgreSQL Add-on page in Heroku)
    DEFAULT_MAILER_URL=tahi-demo.herokuapp.com (Set by Heroku - This matches your Heroku domain)
    ES_URL=http://tahi-eventsource.herokuapp.com (Pointed at an existing Event Server URL for now)
    FROM_EMAIL=tahi-demo+no-reply@example.com (Required)
    HEROKU_POSTGRESQL_ROSE_URL (Setup by Heroku's Postgres Add-on)
    IHAT_URL=http://ec2-54-193-185-100.us-west-1.compute.amazonaws.com:3000/
+   LANG= (Set by Heroku)
    MAILSAFE_REPLACEMENT_ADDRESS=tahi-howto@example.com
-   NEW_RELIC_LICENSE_KEY=(optional, if you use New Relic)
+   NEW_RELIC_LICENSE_KEY=(optional. Set by Heroku if you use New Relic)
+   NEW_RELIC_LOG=(optional. Set by Heroku if you use New Relic)
+   RACK_ENV=staging or production (caution: know what you're doing here, or ask for help)
    RAILS_ENV=staging or production (caution: know what you're doing here, or ask for help)
    RAILS_SECRET_TOKEN (generate from your local/dev machine with 'rake secret')
    REDISCLOUD_URL (Set by Heroku's Redis Cloud Add-on)
@@ -88,6 +97,8 @@ In Heroku, click the project's Settings. Under 'Config Variables', click 'Reveal
    SENDGRID_PASSWORD (Set by Heroku's Sendgrid Add-on)
    SENDGRID_USERNAME (Set by Heroku's Sendgrid Add-on)
    ```
+
+1. To setup the Tahi database, run `rake db:setup` on Heroku, which looks like: `heroku run rake db:setup -a <HEROKU_APP_NAME>`
 
 ### Notes
 
