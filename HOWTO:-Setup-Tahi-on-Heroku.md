@@ -85,6 +85,7 @@ At this point, you should have the Tahi codebase downloaded locally.
        DATABASE_URL (Set by Heroku.  If not, grab this from your the PostgreSQL Add-on page in Heroku)
        DEFAULT_MAILER_URL=tahi-demo.herokuapp.com (Set by Heroku - This matches your Heroku domain)
        ES_URL=https://tahi-eventsource.herokuapp.com (Pointed at an existing Event Server URL for now. Be sure to use 'https')
+       ES_TOKEN=(a random string that matches the 'TOKEN' env variable of the Event Stream server. Use 'rake secret' to generate)
        FROM_EMAIL=tahi-demo+no-reply@example.com (Required)
        HEROKU_POSTGRESQL_ROSE_URL (Setup by Heroku's Postgres Add-on)
        IHAT_URL=http://ec2-54-193-185-100.us-west-1.compute.amazonaws.com:3000/
