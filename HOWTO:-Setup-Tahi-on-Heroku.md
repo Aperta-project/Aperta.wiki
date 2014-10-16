@@ -25,6 +25,7 @@ Tahi is a web-application that requires the following:
 
 1. Install Git if you haven't already: http://git-scm.com/downloads (you may have to update/install Xcode)
 1. Install the [Heroku Toolbelt](https://toolbelt.heroku.com/)
+1. [Configure a SSH key for Heroku](https://devcenter.heroku.com/articles/keys)
 1. Get the Tahi code from Github
 
     ```
@@ -35,7 +36,7 @@ At this point, you should have the Tahi codebase downloaded locally.
 
 ## Deployment
 
-1. Create a new App in Heroku (Note: be sure you have pushed your repo to Github
+1. Create a new App in Heroku
 
 1. Add a Git remote for Heroku (so you can push Tahi code out to Heroku)
 
@@ -48,6 +49,7 @@ From within your application's directory. (Get to the directory from the Termina
 
     cd tahi
     git push heroku master
+    # this can take a few minutes because it is ~50mb
 
 1. Configure your Heroku App
    - Enable the following Add-ons: Postgres, Redis Cloud, and Sendgrid
