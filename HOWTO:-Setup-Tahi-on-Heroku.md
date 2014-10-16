@@ -62,7 +62,7 @@ Terminal using `cd tahi`)
    - Specify a 2x Dyno (not 2 Dynos, but a 2x, instead of a 1x)
    - Your Heroku App should like:
 
-   !['What Heroku should look like'](images/heroku.png)
+   [!['What Heroku should look like'](images/heroku.png)](images/heroku.png)
 
 1. Configure Amazon S3 (see README.md)
    Be sure you have the proper credentials for a KEY and SECRET_KEY:
