@@ -135,7 +135,7 @@ At this stage, your Heroku app should look like this when viewed on the web:
 
   - set the iHat URL (used for document conversion)
 
-          heroku config:set IHAT_URL=http://ec2-54-193-185-100.us-west-1.compute.amazonaws.com:3000/
+          heroku config:set IHAT_URL=http://ec2-54-172-242-201.compute-1.amazonaws.com
 
   - the following must be set manually so the app knows how to access REDIS (just copy the command)
 
