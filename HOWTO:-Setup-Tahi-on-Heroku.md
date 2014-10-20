@@ -58,6 +58,8 @@ Tahi is a web-application that requires the following:
 
 The following steps use Heroku Toolbelt commands. Many of them can also be accomplished using the web-based dashboard.
 
+For each command below, remember to append `-a $APP_NAME` (if necessary).
+
 1. Get the Tahi code from Github, then move into the tahi directory. In this guide we clone the code into `${HOME}/src`:
 
         cd ${HOME}/src
@@ -77,28 +79,28 @@ The following steps use Heroku Toolbelt commands. Many of them can also be accom
 1. Add addons to the Heroku app
 
         # PostgreSQL is the main datastore
-        heroku addons:add heroku-postgresql -a $APP_NAME
+        heroku addons:add heroku-postgresql
 
         # REDIS is used for coordinating background jobs
-        heroku addons:add rediscloud -a $APP_NAME
+        heroku addons:add rediscloud
 
         # Sendgrid is used to distribute emails
-        heroku addons:add sendgrid -a $APP_NAME
+        heroku addons:add sendgrid
 
         # Websolr provides Solr, used for in-app search
-        heroku addons:add websolr -a $APP_NAME
+        heroku addons:add websolr
 
   Most of the addons above have a free option available. Websolr does not; the cheapest offering they have is $20/month as of this writing.
 
 1. Enable a worker
 
-        heroku ps:scale worker=1 -a $APP_NAME
+        heroku ps:scale worker=1
 
   The worker is used to do work too expensive to do during a web request, such as processing uploads.
 
 1. Use a 2x dyno
 
-        heroku ps:resize web=2x -a $APP_NAME
+        heroku ps:resize web=2x
 
   Tahi quickly exhausts the memory available on a 1x web dyno.
 
@@ -111,7 +113,7 @@ At this stage, your Heroku app should look like this when viewed on the web:
   Apps on Heroku rely on environment variables for configuration. Any third party API keys, service URLs, or configurable email addresses are stored in environment variables.
 
   *Note*: You may want to copy & paste the commands below - a typo for any of these
-  variables can prevent the app from running. Also append `-a $APP_NAME` to each command if necessary.
+  variables can prevent the app from running.
 
   - set a few environment variables which deal with the S3 bucket configured earlier
 
@@ -147,9 +149,9 @@ At this stage, your Heroku app should look like this when viewed on the web:
 
 1. Set up the Tahi database
 
-      heroku run rake db:setup -a $APP_NAME
-      heroku run rake data:create_task_types -a $APP_NAME
-      heroku run rake journal:create_default_templates -a $APP_NAME
+      heroku run rake db:setup
+      heroku run rake data:create_task_types
+      heroku run rake journal:create_default_templates
 
 1. Deploy your version of Tahi to Heroku
 
@@ -158,7 +160,7 @@ At this stage, your Heroku app should look like this when viewed on the web:
   This can take a few minutes.
 
 1. Verify installation by logging into your Tahi instance hosted at
-  `https://<YOUR-APP-NAME>.herokuapp.com`
+  `https://$APP_NAME.herokuapp.com`
 
 
 ### References
@@ -181,4 +183,3 @@ At this stage, your Heroku app should look like this when viewed on the web:
 
         # all emails are sent to this address in staging
         heroku config:set MAILSAFE_REPLACEMENT_ADDRESS=tahi-howto@example.com
-
