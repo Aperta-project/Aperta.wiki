@@ -52,7 +52,7 @@ Tahi is a web-application that requires the following:
 
 #### Configure an Event Server
 
-1. [Deploy a separate event server](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-the-Go-Server-on-Heroku) for this deployment.
+1. [Deploy a separate event server](https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Install-the-Go-Server-on-Heroku) for this deployment.
 
 #### Create and Configure a Heroku App
 
