@@ -120,7 +120,7 @@ For each command below, remember to append `-a $APP_NAME` (if necessary).
           heroku config:set S3_BUCKET=$S3_BUCKET_NAME AWS_REGION=us-west-1 # or us-east-1
 
           # the URL at which the bucket can be accessed
-          heroku config:set S3_URL=http://$S3_BUCKET_NAME.amazonaws.com
+          heroku config:set S3_URL=https://$S3_BUCKET_NAME.s3.amazonaws.com
 
   - the URL and token for the event source server configured earlier
 
