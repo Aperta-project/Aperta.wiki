@@ -104,10 +104,6 @@ For each command below, remember to append `-a $APP_NAME` (if necessary).
 
   Tahi quickly exhausts the memory available on a 1x web dyno.
 
-At this stage, your Heroku app should look like this when viewed on the web:
-
-   [!['What Heroku should look like'](images/heroku.png)](images/heroku.png)
-
 1. Set required Heroku Environment (ENV) variables
 
   Apps on Heroku rely on environment variables for configuration. Any third party API keys, service URLs, or configurable email addresses are stored in environment variables.
@@ -162,6 +158,9 @@ At this stage, your Heroku app should look like this when viewed on the web:
 1. Verify installation by logging into your Tahi instance hosted at
   `https://$APP_NAME.herokuapp.com`
 
+At this stage, your Heroku app should look like this when viewed on the web:
+
+   [!['What Heroku should look like'](images/heroku.png)](images/heroku.png)
 
 ### References
 
