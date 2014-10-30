@@ -5,7 +5,7 @@ and you want to install one or more Custom Task .gems into your instance.
 
 #### Prerequisite
 
-* Read [HOWTO: Create a Custom Task Card](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Create-a-Custom-Task-Card)
+* Read [HOWTO: Create a Custom Task Card](https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Create-a-Custom-Task-Card)
 
 #### Instructions
 
