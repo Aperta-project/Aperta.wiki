@@ -1,4 +1,4 @@
-## Tahi Card Generator
+## Tahi Custom Task Generator
 
 ### Description
 
@@ -9,63 +9,68 @@ This Rails Generator helps you create a custom Task easily.
 From the command line, within your Tahi project, type:
 
     rails generate task <task_name>
+
+For this example, let's assume our custom task is named `custom_card`, so our command looks like:
+
+    rails generate task hello_world
     
 This creates a new Rails engine at `/app/engines/<custom_engine_folder>`.
-The naming convention for the Task is `<task_name>Task` (eg: 'TestTask' would result in TestTaskTask... so leave off "Task").
-If you specify anything besides `standard_tasks`.
-It will also copy the basic Tahi files into the engine (mostly Ember.js files).    
+The naming convention for the Task is `<task_name>Task`. Our example Task will be named `HelloWorldTask`.  This generate task will copy the necessary Tahi files into the engine (mostly Ember.js files). This contains all the boilerplate code you need to get a 'Hello World' card up and going.    
 
 You will be prompted with:
     
     What engine would you like to create? (To add to an existing engine, use the folder name, e.g. "standard_tasks") 
+
+Accept the default location, unless you want to modify an existing engine (this is for advanced users and developers).
     
-Important: Be sure to enter a folder name. This is the directory where your custom engine will live:
-
-    /app/engines/<custom_engine_folder>
-
-
 Then, you should see a bunch of files generated as part of generating a Rails engine:
    
 ```
 create  README.rdoc
 create  Rakefile
-create  test_task.gemspec
+create  hello_world.gemspec
 create  MIT-LICENSE
 create  .gitignore
 create  Gemfile
 create  app
-create  app/controllers/test_task/application_controller.rb
-create  app/helpers/test_task/application_helper.rb
+create  app/controllers/hello_world/application_controller.rb
+create  app/helpers/hello_world/application_helper.rb
 create  app/mailers
 create  app/models
-create  app/views/layouts/test_task/application.html.erb
-create  app/assets/images/test_task
-create  app/assets/images/test_task/.keep
+create  app/views/layouts/hello_world/application.html.erb
+create  app/assets/images/hello_world
+create  app/assets/images/hello_world/.keep
 create  config/routes.rb
-create  lib/test_task.rb
-create  lib/tasks/test_task_tasks.rake
-create  lib/test_task/version.rb
-create  lib/test_task/engine.rb
-create  app/assets/stylesheets/test_task/application.css
-create  app/assets/javascripts/test_task/application.js
+create  lib/hello_world.rb
+create  lib/tasks/hello_world_tasks.rake
+create  lib/hello_world/version.rb
+create  lib/hello_world/engine.rb
+create  app/assets/stylesheets/hello_world/application.css
+create  app/assets/javascripts/hello_world/application.js
 create  bin
 create  bin/rails
+run  bundle install
 ```
    
 and,
 
 ```
-create  engines/standard_tasks/app/models/standard_tasks/<task_name>_task.rb
-create  engines/standard_tasks/app/serializers/standard_tasks/<task_name>_task_serializer.rb
-create  engines/standard_tasks/app/assets/javascripts/standard_tasks/models/<task_name>_task.js
-create  engines/standard_tasks/app/assets/javascripts/standard_tasks/views/overlays/<task_name>_overlay_view.js
-create  engines/standard_tasks/app/assets/javascripts/standard_tasks/controllers/overlays/<task_name>_overlay_controller.js
-create  engines/standard_tasks/app/assets/javascripts/standard_tasks/serializers/<task_name>_task_serializer.js
-create  engines/standard_tasks/app/assets/javascripts/standard_tasks/adapters/<task_name>_task_adapter.js
-create  engines/standard_tasks/app/assets/javascripts/standard_tasks/templates/overlays/<task_name>_overlay.hbs
+create  engines/hello_world/app/models/hello_world/hello_world_task.rb
+create  engines/hello_world/app/serializers/hello_world/hello_world_task_serializer.rb
+create  engines/hello_world/app/assets/javascripts/hello_world/models/hello_world_task.js
+create  engines/hello_world/app/assets/javascripts/hello_world/views/overlays/hello_world_overlay_view.js
+create  engines/hello_world/app/assets/javascripts/hello_world/controllers/overlays/hello_world_overlay_controller.js
+create  engines/hello_world/app/assets/javascripts/hello_world/serializers/hello_world_task_serializer.js
+create  engines/hello_world/app/assets/javascripts/hello_world/adapters/hello_world_task_adapter.js
+create  engines/hello_world/app/assets/javascripts/hello_world/templates/overlays/hello_world_overlay.hbs
 ```   
 
 The files for the custom task card have now been created.
+
+
+### Develop your Gem
+
+This is up to you! Build the custom functionality for your custom Tahi Task. And, be sure to add tests/specs!
 
 ### Build your Gem
 
@@ -79,7 +84,7 @@ Be sure to update your .gemspec file Author, Email, Description, and Summary. Th
     gem push test_task
 
 
-And you're set.
+If you've made it this far, you've published a Ruby .gem and contributed to the Tahi Project :+1: 
 
 
 [1]:http://guides.rubygems.org/command-reference
