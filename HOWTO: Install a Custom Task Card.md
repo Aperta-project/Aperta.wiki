@@ -9,7 +9,7 @@ and you want to install one or more Custom Task .gems into your instance.
 
 #### Instructions
 
-Developing the .gem is slightly different than installing a third-party .gem.
+The process of developing the .gem is slightly different than installing an existing .gem.
 
 ###### While Developing the .gem
 
