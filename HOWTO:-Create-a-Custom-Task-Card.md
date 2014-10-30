@@ -67,7 +67,7 @@ The files for the custom task card have now been created.
 
 Now, run the rake task to install your custom card into the database:
 
-    rake data:create_default_task_types
+    rake data:create_task_types
 
 This runs through the 'create_task_types.rb' file and creates your custom Task in the database's `Task` table.
 
