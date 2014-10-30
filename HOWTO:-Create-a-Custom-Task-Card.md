@@ -11,6 +11,7 @@ From the command line, within your Tahi project, type:
     rails generate task <task_name>
     
 This creates a new Rails engine at `/app/engines/<custom_engine_folder>`.
+The naming convention for the Task is `<task_name>Task` (eg: 'TestTask' would result in TestTaskTask... so leave off "Task").
 If you specify anything besides `standard_tasks`.
 It will also copy the basic Tahi files into the engine (mostly Ember.js files).    
 
