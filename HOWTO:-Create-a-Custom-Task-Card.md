@@ -73,10 +73,12 @@ Be sure to update your .gemspec file Author, Email, Description, and Summary. Th
     gem build test_task.gemspec
     # test_task-0.1.1.gem is created in this directory
 
-#### Publish your .gem on (Rubygems.org)[http://guides.rubygems.org/command-reference]
+#### Publish your .gem on [Rubygems.org][1]
 
     gem push test_task
 
 
 And you're set.
 
+
+[1]:http://guides.rubygems.org/command-reference
