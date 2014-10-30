@@ -27,28 +27,28 @@ Then, you should see a bunch of files generated as part of generating a Rails en
    
 ```
 create  README.rdoc
-      create  Rakefile
-      create  test_task.gemspec
-      create  MIT-LICENSE
-      create  .gitignore
-      create  Gemfile
-      create  app
-      create  app/controllers/test_task/application_controller.rb
-      create  app/helpers/test_task/application_helper.rb
-      create  app/mailers
-      create  app/models
-      create  app/views/layouts/test_task/application.html.erb
-      create  app/assets/images/test_task
-      create  app/assets/images/test_task/.keep
-      create  config/routes.rb
-      create  lib/test_task.rb
-      create  lib/tasks/test_task_tasks.rake
-      create  lib/test_task/version.rb
-      create  lib/test_task/engine.rb
-      create  app/assets/stylesheets/test_task/application.css
-      create  app/assets/javascripts/test_task/application.js
-      create  bin
-      create  bin/rails
+create  Rakefile
+create  test_task.gemspec
+create  MIT-LICENSE
+create  .gitignore
+create  Gemfile
+create  app
+create  app/controllers/test_task/application_controller.rb
+create  app/helpers/test_task/application_helper.rb
+create  app/mailers
+create  app/models
+create  app/views/layouts/test_task/application.html.erb
+create  app/assets/images/test_task
+create  app/assets/images/test_task/.keep
+create  config/routes.rb
+create  lib/test_task.rb
+create  lib/tasks/test_task_tasks.rake
+create  lib/test_task/version.rb
+create  lib/test_task/engine.rb
+create  app/assets/stylesheets/test_task/application.css
+create  app/assets/javascripts/test_task/application.js
+create  bin
+create  bin/rails
 ```
    
 and,
