@@ -65,6 +65,15 @@ and,
 
 The files for the custom task card have now been created.
 
+
+### Build your Gem
+
+Be sure to update your .gemspec file Author, Email, Description, and Summary. Then build the .gem.
+
+    gem build test_task.gemspec
+
+----------
+
 Now, run the rake task to install your custom card into the database:
 
     rake data:create_task_types
