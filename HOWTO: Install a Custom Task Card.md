@@ -5,7 +5,7 @@ and you want to install one or more Custom Task .gems into your instance.
 
 #### Prerequisite
 
-* Read [HOWTO: Create a Custom Task Card](https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Create-a-Custom-Task-Card)
+* Read [HOWTO: Create a Custom Task Card][1]
 
 #### Instructions
 
@@ -13,15 +13,21 @@ The process of developing the .gem is slightly different than installing an exis
 
 ###### While Developing the .gem
 
-    gem 'tahi_hello_world',      path: 'engines/tahi_hello_world'
+```
+gem 'tahi_hello_world',      path: 'engines/tahi_hello_world'
+```
+
+If you [generated a custom card][1], the .gem should be created by default in the `/app/engines/` directory. The `path` argument specifies the location of your custom .gem. 
 
 ###### For installing a third party .gem
+
+When working with a .gem that is installed locally, or available on Rubygems.org...
 
 1. add the .gem to your Gemfile
 
     gem 'tahi_hello_world'
 
-1. run `bundle install` to install the .gem (the .gem must be installed locally, or available on Rubygems.org)
+1. run `bundle install` to install the .gem. 
 
 Then, be sure to restart your server to ensure the changes to the Gemfile take effect.
 
@@ -43,3 +49,6 @@ When a custom Task is installed,
 it can create records in the "Tasks" table.  
 Be sure that "type" field has the correct value.  
 If not, you might get Rails STI (Single Table Inheritance) errors, or Ember model errors.
+
+
+[1]:https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Create-a-Custom-Task-Card
