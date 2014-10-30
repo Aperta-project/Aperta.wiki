@@ -1,7 +1,7 @@
 #### Scope
 
 The scope of this document assumes that you have a running instance of Tahi, 
-and you want to install one or more Custom Task .gems into your instance.
+and you want to install one or more Custom Task .gems into your instance.  The .gem could be A) one that you are developing, or B) an existing Tahi Task .gem.
 
 #### Prerequisite
 
@@ -9,9 +9,9 @@ and you want to install one or more Custom Task .gems into your instance.
 
 #### Instructions
 
-The process of developing the .gem is slightly different than installing an existing .gem.
+The process of developing and installing the .gem is slightly different than installing an existing .gem.
 
-###### While Developing the .gem
+###### While Developing the .gem (A)
 
 ```
 gem 'tahi_hello_world',      path: 'engines/tahi_hello_world'
@@ -19,19 +19,22 @@ gem 'tahi_hello_world',      path: 'engines/tahi_hello_world'
 
 If you [generated a custom card][1], the .gem should be created by default in the `/app/engines/` directory. The `path` argument specifies the location of your custom .gem. 
 
-###### For installing a third party .gem
+###### For installing an existing/third-party .gem (B)
 
-When working with a .gem that is installed locally, or available on Rubygems.org...
+1. add the .gem to your Gemfile, eg:
 
-1. add the .gem to your Gemfile
-
-    gem 'tahi_hello_world'
+    `gem 'tahi_hello_world'`
 
 1. run `bundle install` to install the .gem. 
 
-Then, be sure to restart your server to ensure the changes to the Gemfile take effect.
+Then, be sure to restart the Rails server to ensure the changes to the Gemfile take effect.
 
-###### In any case
+###### Install the custom Task into Tahi
+
+At this point, you should:
+
+* A) be developing a custom Task, and it is located in `/app/engines/<your_task_directory>`
+* B) using an existing Tahi Task .gem
 
 1. run `rake custom_cards:install[card_name]`, which creates the new task in the `task_types` database table and updates `routes.rb`, `application.js.erb`, and `application.css.scss`.
 1. Add the custom Task to a Journal in the system, by performing the following steps: 
