@@ -71,4 +71,12 @@ The files for the custom task card have now been created.
 Be sure to update your .gemspec file Author, Email, Description, and Summary. Then build the .gem.
 
     gem build test_task.gemspec
+    # test_task-0.1.1.gem is created in this directory
+
+#### Publish your .gem on (Rubygems.org)[http://guides.rubygems.org/command-reference]
+
+    gem push test_task
+
+
+And you're set.
 
