@@ -73,7 +73,7 @@ The files for the custom task card have now been created at `/app/engines/hello_
 
 ### Install the .gem into Tahi
 
-[See the Install Docs][2]
+[See the Install Docs][2] to learn how to install the custom Task .gem for development.
 
 ### Develop your Gem
 
