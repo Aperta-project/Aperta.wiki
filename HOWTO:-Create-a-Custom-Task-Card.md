@@ -10,14 +10,17 @@ From the command line, within your Tahi project, type:
 
     rails generate task <task_name>
 
-For this example, let's assume our custom task is named `custom_card`, so our command looks like:
+For this example, let's assume our custom task is named `hello_world`, so our command looks like:
 
     rails generate task hello_world
     
-This creates a new Rails engine at `/app/engines/<custom_engine_folder>`.
-The naming convention for the Task is `<task_name>Task`. Our example Task will be named `HelloWorldTask`.  This generate task will copy the necessary Tahi files into the engine (mostly Ember.js files). This contains all the boilerplate code you need to get a 'Hello World' card up and going.    
+This creates a new Rails engine at `/app/engines/<custom_engine_folder>`.  
+For our example, this is `/app/engines/hello_world`.  
+The naming convention for the Task is `<task_name>Task`. 
+Our example Task will be named `HelloWorldTask`.  
+This generator task copies the necessary Tahi files into the Rails engine. The engine contains all the boilerplate code (mostly Ember.js files) you need to get a 'Hello World' card up and going.
 
-You will be prompted with:
+After typing the command above, you will be prompted with:
     
     What engine would you like to create? (To add to an existing engine, use the folder name, e.g. "standard_tasks") 
 
@@ -65,12 +68,17 @@ create  engines/hello_world/app/assets/javascripts/hello_world/adapters/hello_wo
 create  engines/hello_world/app/assets/javascripts/hello_world/templates/overlays/hello_world_overlay.hbs
 ```   
 
-The files for the custom task card have now been created.
+The files for the custom task card have now been created at `/app/engines/hello_world`.
 
+
+### Install the .gem into Tahi
+
+[See the Install Docs][2]
 
 ### Develop your Gem
 
-This is up to you! Build the custom functionality for your custom Tahi Task. And, be sure to add tests/specs!
+Build out the custom functionality for your custom Tahi Task, 
+and, be sure to add tests/specs!
 
 ### Build your Gem
 
@@ -88,3 +96,4 @@ If you've made it this far, you've published a Ruby .gem and contributed to the 
 
 
 [1]:http://guides.rubygems.org/command-reference
+[2]:https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Install-a-Custom-Task-Card#while-developing-the-gem-a
