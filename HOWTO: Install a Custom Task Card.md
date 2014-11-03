@@ -1,7 +1,6 @@
 #### Scope
 
-The scope of this document assumes that you have a running instance of Tahi, 
-and you want to install one or more Custom Task .gems into your instance.  The .gem could be A) one that you are developing, or B) an existing Tahi Task .gem.
+The scope of this document assumes that you have a running instance of Tahi, and you want to install one or more Custom Task gems into your instance.  The gem could be A) one that you are developing, or B) an existing Tahi Task gem.
 
 #### Prerequisite
 
@@ -9,23 +8,23 @@ and you want to install one or more Custom Task .gems into your instance.  The .
 
 #### Instructions
 
-The process of developing and installing a custom .gem is slightly different than installing an existing .gem.
+The process of developing and installing a custom gem is slightly different than installing an existing gem.
 
-###### (A) While Developing the .gem
+###### (A) While Developing the gem
 
-1. add the .gem to your Gemfile, eg:
+1. add the gem to your Gemfile, eg:
 
     `gem 'tahi_hello_world', path: 'engines/tahi_hello_world'`
 
-If you [generated a custom card][1], the .gem should be created by default in the `/app/engines/` directory. The `path` argument specifies the location of your custom .gem. 
+If you [generated a custom card][1], the gem should be created by default in the `app/engines/` directory. The `path` argument specifies the location of your custom gem. 
 
-###### (B) For installing an existing/third-party .gem
+###### (B) For installing an existing/third-party gem
 
-1. add the .gem to your Gemfile, eg:
+1. add the gem to your Gemfile, eg:
 
     `gem 'tahi_hello_world'`
 
-1. run `bundle install` to install the .gem. 
+1. run `bundle install` to install the gem. 
 
 Then, be sure to restart the Rails server to ensure the changes to the Gemfile take effect.
 
@@ -35,11 +34,10 @@ Then, be sure to restart the Rails server to ensure the changes to the Gemfile t
 
 At this point, you should:
 
-* A) be developing a custom Task, and it is located in `/app/engines/<your_task_directory>`
-* or
-* B) using an existing Tahi Task .gem
+* be developing a custom Task, and it is located in `app/engines/<your_task_directory>`; or
+* using an existing Tahi Task gem
 
-1. run `rake custom_cards:install[card_name]`, which creates the new task in the `task_types` database table and updates `routes.rb`, `application.js.erb`, and `application.css.scss`, which are necessary for the custom task to work properly.
+1. run `rake custom_cards:install[card_name]`, which updates `routes.rb`, `application.js.erb`, and `application.css.scss`, which are necessary for the custom task to work properly.
 1. Add the custom Task to a Journal in the system, by performing the following steps: 
  1. navigate to the Admin section, which is the `/admin` path
  1. select a Journal
@@ -53,10 +51,7 @@ Give it a try! Create a new Paper in a Journal above. Your custom Task should no
 
 ### Troubleshooting
 
-When a custom Task is installed, 
-it can create records in the "Tasks" table.  
-Be sure that "type" field has the correct value.  
-If not, you might get Rails STI (Single Table Inheritance) errors, or Ember model errors.
+When a custom Task is installed, it can create records in the "Tasks" table. Be sure that "type" field has the correct value. If not, you might get Rails STI (Single Table Inheritance) errors, or Ember model errors.
 
 
 [1]:https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Create-a-Custom-Task-Card
