@@ -96,4 +96,4 @@ If you've made it this far, you've published a Ruby gem and contributed to the T
 
 
 [1]:http://guides.rubygems.org/command-reference
-[2]:https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Install-a-Custom-Task-Card#while-developing-the-gem-a
+[2]:https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Install-a-Custom-Task-Card#a-while-developing-the-gem
