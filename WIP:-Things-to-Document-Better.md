@@ -4,3 +4,4 @@
 * 50,000ft overview (Tahi, Plugins, Go Server, Ember, Rails) 
 * Data Model
 * Project conventions (Sub-classed cards, Ember patterns)
+* iHat server configuration
