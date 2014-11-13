@@ -111,6 +111,10 @@ For each command below, remember to append `-a $APP_NAME` (if necessary).
   *Note*: You may want to copy & paste the commands below - a typo for any of these
   variables can prevent the app from running.
 
+  - make sure that only `production` gems will be installed
+
+          heroku config:set BUNDLE_WITHOUT="development test performance"
+
   - set a few environment variables which deal with the S3 bucket configured earlier
 
           # the credentials for the AWS account with access to the bucket
