@@ -25,3 +25,15 @@
  * Create an Account
  * Login
 
+
+### High-level Features
+
+* Paper Creation & Editing
+* Kanban Workflow (MMTs & Flows & Phases & Tasks)
+* Admin Permission-ings
+
+### Tech Stack
+
+* iHat
+* Event Streaming
+* Segment.io
