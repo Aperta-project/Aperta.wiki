@@ -9,6 +9,8 @@
  * Use the Flow Manager to manage Tasks for multiple Papers
 * Author
  * Create a new Paper
+ * Add Contributors to a Paper
+ * Download a Paper (as .pdf, .docx, .epub, .latex)
  * Complete cards for a Paper
  * Submit a Paper
  * Use the Paper's Flow Manager to manage Tasks for 1 Paper
