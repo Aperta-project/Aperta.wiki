@@ -11,7 +11,7 @@
  * Create a new Paper
  * Add Contributors to a Paper
  * Download a Paper (as .pdf, .docx, .epub, .latex)
- * Complete cards for a Paper
+ * Complete cards for a Paper [Supporting Info, Figures, Authors]
  * Submit a Paper
  * Use the Paper's Flow Manager to manage Tasks for 1 Paper
 * Editor
