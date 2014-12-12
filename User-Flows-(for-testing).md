@@ -2,6 +2,10 @@
 ### Personas
 
 * Admin
+ * Create a New Journal
+ * Create a new Role
+ * Create a new MMT
+ * Specify a DOI for a Journal
 * Author
 * Editor
 * Review
