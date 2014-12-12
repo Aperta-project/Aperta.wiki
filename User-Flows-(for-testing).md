@@ -6,10 +6,19 @@
  * Create a new Role
  * Create a new MMT
  * Specify a DOI for a Journal
+ * Use the Flow Manager to manage Tasks for multiple Papers
 * Author
+ * Create a new Paper
+ * Complete cards for a Paper
+ * Submit a Paper
+ * Use the Paper's Flow Manager to manage Tasks for 1 Paper
 * Editor
-* Review
+ * Complete Tech Check Task
+ * Complete Financial Review Task
+* Reviewer
+ * Complete a Reviewer Card
 * Collaborator
+ * Comment on a Task
 * All Users
  * Create an Account
  * Login
