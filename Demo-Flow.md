@@ -1,3 +1,5 @@
+TODO: A script should be written to exercise and screenshot this flow:
+
 * show dash (plus nav)
 * create paper
 * upload docx
