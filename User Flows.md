@@ -2,8 +2,20 @@
 ### What is the Surface Area of Tahi?
 
 The app exposes a set of fixed and dynamic URL's.
+
 Fixed URL's can be listed in an array.
+
 Dynamic URL's often follow common patterns like RESTful resource paths or variances due to query-strings.
+
+### Auto Screenshot
+
+1. Navigate across pages.
+1. Perform actions on pages. 
+1. Capture Screenshots of sub-states.
+
+Cross Reference with `User Flows`.
+
+`User Flows` span across one or more pages and states.  (Could be different interactions on 1 page, or it could be interactions across pages, or any combination - but it should be clearly annotated.
 
 ------
 
