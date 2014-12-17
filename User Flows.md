@@ -1,4 +1,24 @@
 
+### What is the Surface Area of Tahi?
+
+The app exposes a set of fixed and dynamic URL's.
+Fixed URL's can be listed in an array.
+Dynamic URL's often follow common patterns like RESTful resource paths or variances due to query-strings.
+
+------
+
+### UI Elements
+
+### UI Components
+
+### Layouts & Sections
+
+### Behavior
+
+
+------
+
+
 ### Personas
 
 * Admin
