@@ -1,8 +1,8 @@
-## Tahi Custom Task Generator
+## Tahi Custom Card Generator
 
 ### Description
 
-This Rails Generator helps you create a custom Task easily.
+This Rails Generator helps you create a custom Card easily.
 
 ## Instructions
 
@@ -16,8 +16,8 @@ For this example, let's assume our custom task is named `hello_world`, so our co
     
 This creates a new Rails engine at `app/engines/<custom_engine_folder>`.  
 For our example, this is `app/engines/hello_world`.  
-The naming convention for the Task is `<task_name>Task`. 
-Our example Task will be named `HelloWorldTask`.  
+The naming convention for the Card is `<task_name>Task`. 
+Our example Card will be named `HelloWorldTask`.  
 This generator task copies the necessary Tahi files into the Rails engine. The engine contains all the boilerplate code you need to get a 'Hello World' card up and going.
 
 After typing the command above, you will be prompted with:
@@ -68,32 +68,32 @@ create  engines/hello_world/app/assets/javascripts/hello_world/adapters/hello_wo
 create  engines/hello_world/app/assets/javascripts/hello_world/templates/overlays/hello_world_overlay.hbs
 ```   
 
-The files for the custom task card have now been created at `app/engines/hello_world`.
+The files for the custom card have now been created at `app/engines/hello_world`.
 
 
 ### Install the gem into Tahi
 
-[See the Install Docs][2] to learn how to install the custom Task gem for development.
+[See the Install Docs][2] to learn how to install the custom Card gem for development.
 
 ### Develop your Gem
 
-Build out the custom functionality for your custom Tahi Task, 
+Build out the custom functionality for your custom Tahi Card, 
 and be sure to add tests/specs!
 
 ### Build your Gem
 
 Be sure to update your `.gemspec` file Author, Email, Description, and Summary. Then build the gem.
 
-    gem build test_task.gemspec
-    # test_task-0.1.1.gem is created in this directory
+    gem build test_card.gemspec
+    # test_card-0.1.1.gem is created in this directory
 
 #### Publish your gem on [Rubygems.org][1]
 
-    gem push test_task
+    gem push test_card
 
 
 If you've made it this far, you've published a Ruby gem and contributed to the Tahi Project :+1: 
 
 
 [1]:http://guides.rubygems.org/command-reference
-[2]:https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Install-a-Custom-Task-Card#a-while-developing-the-gem
+[2]:https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Install-a-Custom-Card#a-while-developing-the-gem
