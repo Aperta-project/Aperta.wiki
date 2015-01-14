@@ -7,6 +7,41 @@
 1. Update a field in an existing database table
 1. Accessing metadata of a Paper (or any attr on an Ember Object)
 
+#### Adding a new database table to Tahi
+
+Create a migration within the Engine. `cd` into the engines directory `/engines/your_card`
+
+```
+cd engines/card_name
+
+rails g migration migration_name
+```
+
+
+Update your migration file with the fields you want to create
+
+```
+class CreateSlackMessages < ActiveRecord::Migration
+  def change
+    create_table :slack_messages do |t|
+      t.string :username
+      t.text :message
+      t.belongs_to :slack_task
+      t.timestamps
+    end
+  end
+end
+```
+
+Then, run the migration from the **Tahi Directory** (`cd` back up to /tahi)
+
+```
+rake db:migrate
+```
+
+
+#### Update a field in an existing database table
+#### Accessing metadata of a Paper (or any attr on an Ember Object)
 
 
 ### Advanced Stuff
