@@ -38,6 +38,7 @@ At this point, you should:
 * using an existing Tahi Card gem
 
 1. run `rake custom_cards:install[card_name]`, which updates `routes.rb`, `application.js.erb`, and `application.css.scss`, which are necessary for the custom card to work properly.
+1. restart the server
 1. Add the custom Card to a Journal in the system, by performing the following steps: 
  1. navigate to the Admin section, which is the `/admin` path
  1. select a Journal
