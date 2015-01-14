@@ -17,7 +17,7 @@ For this example, let's assume our custom task is named `hello_world`, so our co
 This creates a new Rails engine at `app/engines/<custom_engine_folder>`.  
 For our example, this is `app/engines/hello_world`.  
 The naming convention for the Card is `<task_name>Task`. The task_name gets [camel-cased](http://en.wikipedia.org/wiki/CamelCase), so
-Our example Card will be named `HelloWorldTask`. 
+the example Card will be named `HelloWorldTask`. 
  
 This generator task copies the necessary Tahi files into the Rails engine. The engine contains all the boilerplate code you need to get a 'Hello World' card up and going.
 
