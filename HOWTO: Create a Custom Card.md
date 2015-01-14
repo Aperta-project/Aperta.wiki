@@ -6,7 +6,7 @@ This Rails Generator helps you create a custom Card easily.
 
 ## Instructions
 
-From the command line, within your Tahi project, type:
+From the command line, within your Tahi project directory, type:
 
     rails generate task <task_name>
 
