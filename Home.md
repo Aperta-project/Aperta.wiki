@@ -2,4 +2,4 @@ Welcome to the Tahi Project Wiki!
 
 ## About Tahi
 
-See the [README](https://github.com/Tahi-project/tahi/blob/master/README.md)
+See the Tahi Project [README](https://github.com/Tahi-project/tahi/blob/master/README.md)
