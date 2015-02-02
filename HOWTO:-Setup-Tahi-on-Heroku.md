@@ -186,3 +186,25 @@ At this stage, your Heroku app should look like this when viewed on the web:
 
         # all emails are sent to this address in staging
         heroku config:set MAILSAFE_REPLACEMENT_ADDRESS=tahi-howto@example.com
+
+
+## When tearing down an Environment
+
+Things to be sure to stop/wind-down when terminating an environment - taking it offline forever.
+Basically, this is a list of dependencies.
+
+* Heroku or EC2
+* S3 Bucket
+* IHAT
+* Event Source (the Go! Server)
+* PostGres
+* Redis
+* Sendgrid
+
+Optional Services that may or may not exist in your Instance of Tahi.
+
+* Google Analytics
+* Bugsnag
+* Mixpanel
+* Segment.IO
+
