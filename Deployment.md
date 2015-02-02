@@ -1,5 +1,3 @@
-Deployment Steps
-
 # Tahi Deployment
 
 We currently deploy to 3 environments regularly.
@@ -15,6 +13,16 @@ This gets deployed every Week by the team
 ## Plos-Currents
 
 This gets deployed every Week by the team
+
+### How to deploy
+
+For example:
+
+```
+git push tahi-demo master
+
+git push currents master
+```
 
 ### Things to Keep in Mind
 
