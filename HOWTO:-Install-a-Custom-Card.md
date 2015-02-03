@@ -48,6 +48,8 @@ After saving the updated template, the Custom Card will be available for the nex
 
 Give it a try! Create a new Paper in a Journal above. Your custom Card should now be available.
 
+To develop beyond this `HelloWorld` example, consider checking out the Tahi Sample Card Tutorial/Repo at  https://github.com/Tahi-project/tahi-sample-card.
+
 ### Troubleshooting
 
 When a custom Card is installed, it can create records in the "Tasks" table. Be sure that "type" field has the correct value. If not, you might get Rails STI (Single Table Inheritance) errors, or Ember model errors.
