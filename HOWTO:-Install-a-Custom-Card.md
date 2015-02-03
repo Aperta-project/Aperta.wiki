@@ -24,9 +24,7 @@ If you [generated a custom card][1], the gem should be created by default in the
 
     `gem 'tahi_hello_world'`
 
-1. run `bundle install` to install the gem. 
-
-Then, be sure to restart the Rails server to ensure the changes to the Gemfile take effect.
+1. run `bundle install` to install the gem.
 
 -------
 
