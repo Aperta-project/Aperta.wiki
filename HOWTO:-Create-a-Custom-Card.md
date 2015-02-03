@@ -13,19 +13,19 @@ From the command line, within your Tahi project directory, type:
 For this example, let's assume our custom task is named `hello_world`, so our command looks like:
 
     rails generate task hello_world
-    
-This creates a new Rails engine at `app/engines/<custom_engine_folder>`.  
-For our example, this is `app/engines/hello_world`.  
-The naming convention for the Card is `<task_name>Task`. The task_name gets [camel-cased](http://en.wikipedia.org/wiki/CamelCase), so
-the example Card will be named `HelloWorldTask`. 
- 
-This generator task copies the necessary Tahi files into the Rails engine. The engine contains all the boilerplate code you need to get a 'Hello World' card up and going.
 
 After typing the command above, you will be prompted with:
     
     What engine would you like to create? (To add to an existing engine, use the folder name, e.g. "standard_tasks") 
 
 Accept the default location, unless you want to modify an existing engine (this is for advanced users and developers).
+
+This creates a new Rails engine at `app/engines/<custom_engine_folder>`.  
+For our example, this is `app/engines/hello_world`.  
+The naming convention for the Card is `<task_name>Task`. The task_name gets [camel-cased](http://en.wikipedia.org/wiki/CamelCase), so
+the example Card will be named `HelloWorldTask`. 
+ 
+The generator task copies the necessary Tahi files into the Rails engine. The engine contains all the boilerplate code you need to get a 'Hello World' card up and going.
     
 Then, you should see a bunch of files generated as part of generating a Rails engine:
    
