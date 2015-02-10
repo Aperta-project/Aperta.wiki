@@ -31,4 +31,4 @@ git push currents master
   or ensure it is being backed up.
   Heroku can make backups of data daily.  
   For a Production deployment like PLOS-Currents, be sure a recent backup exists (recent as in `yesterday`).
-1. update the (Tahi Deployments)[https://docs.google.com/a/neo.com/spreadsheets/d/1Fsr7Ykl88TAyfAivKzc_WnqXv_k0fOHuxv_B1oPbM8Y/edit#gid=0](spreadsheet) after a deploy with the SHA that was deployed, so we know exactly which one to revert to
+1. update the [Tahi Deployments])(https://docs.google.com/a/neo.com/spreadsheets/d/1Fsr7Ykl88TAyfAivKzc_WnqXv_k0fOHuxv_B1oPbM8Y/edit#gid=0) spreadsheet after a deploy with the SHA that was deployed, so we know exactly which one to revert to, if necessary.
