@@ -126,3 +126,10 @@ TODO: A script should be written to exercise and screenshot this flow:
 * show flow manager
 * add column to flow manager
 
+
+### Things to Document
+
+* 50,000ft overview (Tahi, Plugins, Go Server, Ember, Rails)
+* Data Model
+* Project conventions (Sub-classed cards, Ember patterns)
+* iHat server configuration
