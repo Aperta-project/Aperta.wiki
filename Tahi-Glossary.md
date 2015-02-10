@@ -1,6 +1,8 @@
 The purpose of this document is to outline the general vocabulary and concepts of the Tahi Project.
 
-#### Tahi Concepts
+#### Tahi Data Models
+
+The canonical list of models is available in [/app/models](https://github.com/Tahi-project/tahi/tree/master/app/models)
 
 * Journal
 * Paper
@@ -9,6 +11,22 @@ The purpose of this document is to outline the general vocabulary and concepts o
   * Editor
   * Reviewer
   * Custom Roles
+* Journal Role
+* Paper Role
+* Participant
+
+`JournalRole` has the following responsibilities:
+
+- Access Saved Searches (that become flows)
+- Access to Flow Manager, Workflow
+- Adds to lists in “Assign Role” card's dropdown for the journal, if one exists.
+
+`PaperRole` has direct relationship to the paper. And is created via the `Assign...` cards
+
+`Participant` has the following responsibilities:
+
+- Access to the task she's a participant of.
+- Access the paper
 
 #### Sections of the Tahi Application
 
