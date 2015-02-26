@@ -54,6 +54,6 @@ The "cascading" part of CSS and nesting of selectors makes for a bad time. Think
 .comment-board-action-buttons {}
 ```
 
-`--` is taking from BEM CSS. Dash dash means that class is a modifier.
+`--` is taken from BEM CSS. Dash dash means that class is a modifier.
 
 ![Guidelines](http://www.perpetuallydaydreaming.com/wp-content/uploads/2014/06/tumblr_m0w9a1IhKu1qjhjdwo1_500.gif)
