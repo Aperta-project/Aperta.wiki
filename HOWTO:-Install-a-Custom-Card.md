@@ -55,4 +55,4 @@ To develop beyond this `HelloWorld` example, consider checking out the Tahi Samp
 When a custom Card is installed, it can create records in the "Tasks" table. Be sure that "type" field has the correct value. If not, you might get Rails STI (Single Table Inheritance) errors, or Ember model errors.
 
 
-[1]:https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Create-a-Custom-Card
+[1]:https://github.com/Tahi-project/tahi/wiki/HOWTO:-Create-a-Custom-Card
