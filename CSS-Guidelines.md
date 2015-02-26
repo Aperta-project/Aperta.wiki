@@ -15,7 +15,7 @@ stylesheets/
   ui/
 ```
 
-Each of these sub-directories have an `_base.scss` file. Base should @import all files in that directory. `application.scss` @imports all the Base files.
+Each of these sub-directories have a `_base.scss` file. Base should @import all files in that directory. `application.scss` @imports all the Base files.
 
 `animations/` For CSS keyframes and the classes that implement them.
 
