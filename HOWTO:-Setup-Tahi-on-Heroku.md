@@ -19,7 +19,7 @@ Tahi is a web-application that requires the following:
 * Redis for distributing data to end-users
 * [Event Server written in Go][2]
   to distribute real-time events to many clients who are using web-browsers (Our Project)
-* [IHAT](https://github.com/Tahi-project/iHat) for managing document conversions (Our Project)
+* [iHat][5] for managing document conversions (Our Project)
  * OxGarage for document conversion
 * Amazon S3 for storing file attachments
 
@@ -27,14 +27,12 @@ Tahi is a web-application that requires the following:
 
 1. Install Git if you haven't already: http://git-scm.com/downloads
   (you may have to update/install Xcode)
-1. Install the [Heroku Toolbelt](https://toolbelt.heroku.com/), a CLI tool for interacting with Heroku applications
-1. [Configure a SSH key for Heroku](https://devcenter.heroku.com/articles/keys)
-
-### Deployment
+1. Install the [Heroku Toolbelt][4], a CLI tool for interacting with Heroku applications
+1. [Configure a SSH key for Heroku][3]
 
 #### Configure S3 Bucket
 
-1. The app uses S3 to store uploads such as images, attachments, and so on. Tahi uploads to S3 directly from the browser, which requires the S3 bucket to have [CORS configured](http://docs.aws.amazon.com/AmazonS3/latest/dev/cors.html). Use the AWS Management Console to [add/edit the CORS configuration](http://docs.aws.amazon.com/AmazonS3/latest/UG/EditingBucketPermissions.html) for the bucket. Here's the XML with the CORS settings we need:
+1. The app uses S3 to store uploads such as images, attachments, and so on. Tahi uploads to S3 directly from the browser, which requires the S3 bucket to have [CORS configured][6]. Use the AWS Management Console to [add/edit the CORS configuration](http://docs.aws.amazon.com/AmazonS3/latest/UG/EditingBucketPermissions.html) for the bucket. Here's the XML with the CORS settings we need:
 
         <?xml version="1.0" encoding="UTF-8"?>
         <CORSConfiguration xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
@@ -51,7 +49,7 @@ Tahi is a web-application that requires the following:
 
 #### Configure an Event Server
 
-1. [Deploy a separate event server](https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Install-the-Go-Server-on-Heroku) for this deployment.
+1. [Deploy a separate event server][7] for this deployment.
 
 #### Create and Configure a Heroku App
 
@@ -152,11 +150,14 @@ For each command below, remember to append `-a $APP_NAME` (if necessary).
       heroku run rake data:create_task_types
       heroku run rake journal:create_default_templates
 
+
+### Deployment
+
 1. Deploy your version of Tahi to Heroku
 
         git push heroku master
 
-  This can take a few minutes.
+  This can take a few minutes. (~20 minutes as of March 2015)
 
 1. Verify installation by logging into your Tahi instance hosted at
   `https://$APP_NAME.herokuapp.com`
@@ -203,10 +204,15 @@ Basically, this is a list of dependencies.
 Optional Services that may or may not exist in your Instance of Tahi.
 
 * Google Analytics
+* Segment.IO
 * Bugsnag
 * Mixpanel
-* Segment.IO
 
 
 [1]:https://github.com/Tahi-project/tahi/blob/master/README.md
 [2]:https://github.com/Tahi-project/golang-eventsource
+[3]:https://devcenter.heroku.com/articles/keys
+[4]:https://toolbelt.heroku.com/
+[5]:https://github.com/Tahi-project/iHat
+[6]:http://docs.aws.amazon.com/AmazonS3/latest/dev/cors.html
+[7]:https://github.com/Tahi-project/tahi-wiki/wiki/HOWTO:-Install-the-Go-Server-on-Heroku
