@@ -38,9 +38,12 @@ responsible for the data model and system triggers behind a Card.
 
 What files are necessary? And where does the code live?
 
+See [Creating a Custom Card][1] for more info on the files that are necessary (and created) for a Card, for now.
+
 ### Tools
 
 `rake generate task custom_task_name` is the primary tool related to Cards,
 and is responsible for creating the boilerplate necessary to build a new card.
 
 
+[1]:https://github.com/Tahi-project/tahi/wiki/HOWTO:-Create-a-Custom-Card
