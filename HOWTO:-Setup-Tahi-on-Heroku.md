@@ -12,16 +12,16 @@ Tahi is a web-application that requires the following:
 * Heroku for web-application hosting
 * Ruby 2.x and Rails 4.x for the web application and API
 * Sidekiq for background jobs (eg: processing uploads, sending emails)
-* Ember.js for the web-applications front-end
-* PostgreSQL to store data (eg: Users, Journals, Papers, Comments)
+* Ember.js for the web-application's front-end
+* PostgreSQL to store data (Users, Journals, Papers, Comments, etc.)
 * Sendgrid for email
 * Solr for search
 * Redis for distributing data to end-users
+* [Event Server written in Go][2]
+  to distribute real-time events to many clients who are using web-browsers (Our Project)
 * [IHAT](https://github.com/Tahi-project/iHat) for managing document conversions (Our Project)
  * OxGarage for document conversion
 * Amazon S3 for storing file attachments
-* [Event Server written in Go](https://github.com/Tahi-project/golang-eventsource)
-  to distribute real-time events to many clients who are using web-browsers (Our Project)
 
 ### Set up all the pieces for the Tahi Application to run
 
@@ -209,3 +209,4 @@ Optional Services that may or may not exist in your Instance of Tahi.
 
 
 [1]:https://github.com/Tahi-project/tahi/blob/master/README.md
+[2]:https://github.com/Tahi-project/golang-eventsource
