@@ -3,8 +3,7 @@ Tahi application on Heroku.com.
 
 ## What is Tahi?
 
-Tahi is a web-based academic research, editing, and publishing platform designed
-to support open science through collaboration.
+see the project [README][1]
 
 #### High-level Technical Overview
 
@@ -208,3 +207,5 @@ Optional Services that may or may not exist in your Instance of Tahi.
 * Mixpanel
 * Segment.IO
 
+
+[1]:https://github.com/Tahi-project/tahi/blob/master/README.md
