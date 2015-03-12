@@ -4,13 +4,17 @@ We currently deploy to 3 environments regularly.
 
 ## Tahi-Staging
 
-This deploys from Semaphore automatically, after a Green Master build.
+This deploys from CircleCI automatically, after a green build of the `master` branch.
 
 ## Tahi-Demo
 
 This gets deployed every Week by the team
 
 ## Plos-Currents
+
+This gets deployed every Week by the team
+
+## Tahi-Lean-Demo
 
 This gets deployed every Week by the team
 
@@ -31,4 +35,8 @@ git push currents master
   or ensure it is being backed up.
   Heroku can make backups of data daily.  
   For a Production deployment like PLOS-Currents, be sure a recent backup exists (recent as in `yesterday`).
-1. update the [Tahi Deployments](https://docs.google.com/a/neo.com/spreadsheets/d/1Fsr7Ykl88TAyfAivKzc_WnqXv_k0fOHuxv_B1oPbM8Y/edit#gid=0) spreadsheet after a deploy with the SHA that was deployed, so we know exactly which one to revert to, if necessary.
+1. update the [Tahi Deployments][1] spreadsheet after a deploy with the SHA that was deployed, so we know exactly which one to revert to, if necessary.
+
+
+
+[1]:https://docs.google.com/a/neo.com/spreadsheets/d/1Fsr7Ykl88TAyfAivKzc_WnqXv_k0fOHuxv_B1oPbM8Y/edit#gid=0
