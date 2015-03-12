@@ -1,5 +1,3 @@
-# Anatomy of a Card in Tahi
-
 ### Context
 
 Cards are central to Tahi's Design.
