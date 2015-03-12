@@ -1,6 +1,6 @@
 # Tahi Deployment
 
-We currently deploy to 3 environments regularly.
+We currently deploy to 4 environments regularly.
 
 ## Tahi-Staging
 
