@@ -23,8 +23,10 @@ This gets deployed every Week by the team
 For example:
 
 ```
+# To deploy to tahi-demo
 git push tahi-demo master
 
+# To deploy to plos-currents
 git push currents master
 ```
 
