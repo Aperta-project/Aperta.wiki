@@ -6,7 +6,7 @@ First, do not throw strings, e.g. `throw "hello";` (see http://www.devthought.co
 
 The backtrace will be lost when the error is caught & rethrown.
 
-Second, Firefox does not work properly at the moment with rethrown error backtraces (see #897). So for the moment, use Chrome.
+Second, Firefox does not work properly at the moment with rethrown error backtraces (see https://github.com/Tahi-project/tahi/issues/897). So for the moment, use Chrome.
 
 ### Chrome
 
