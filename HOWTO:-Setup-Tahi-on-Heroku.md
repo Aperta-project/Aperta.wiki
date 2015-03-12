@@ -23,7 +23,7 @@ Tahi is a web-application that requires the following:
  * OxGarage for document conversion
 * Amazon S3 for storing file attachments
 
-### Prerequisities before setting up all the pieces for the Tahi Application to run
+### Prerequisites before setting up all the pieces for the Tahi Application to run
 
 1. Install Git if you haven't already: http://git-scm.com/downloads
   (you may have to update/install Xcode)
