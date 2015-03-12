@@ -146,9 +146,9 @@ For each command below, remember to append `-a $APP_NAME` (if necessary).
 
 1. Set up the Tahi database
 
-      heroku run rake db:setup
-      heroku run rake data:create_task_types
-      heroku run rake journal:create_default_templates
+    heroku run rake db:setup
+    heroku run rake data:create_task_types
+    heroku run rake journal:create_default_templates
 
 
 ### Deployment
