@@ -18,6 +18,9 @@ The process of developing and installing a custom gem is slightly different than
 
 If you [generated a custom card][1], the gem should be created by default in the `app/engines/` directory. The `path` argument specifies the location of your custom gem. 
 
+
+### NPM Link your Tahi Card during Development
+
 To install the Ember-CLI side of a card, like Tahi-Standard-Cards, you can do the following:
 
 1. download the git repo
