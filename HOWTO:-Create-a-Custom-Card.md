@@ -1,10 +1,18 @@
-## Tahi Custom Card Generator
+## Tahi Custom Plugin and Task Generators
 
 ### Description
 
-This Rails Generator helps you create a custom Card easily.
+These two Rails Generators helps you create a custom Plugin and/or Tasks easily. A Plugin must have one or more Tasks, and a Task must belong to a Plugin.
 
 ## Instructions
+
+See /lib/generators/tahi/plugins/USAGE
+See /lib/generators/tahi/task/USAGE
+
+
+
+----------
+OLD STUFF BELOW
 
 From the command line, within your Tahi project directory, type:
 
