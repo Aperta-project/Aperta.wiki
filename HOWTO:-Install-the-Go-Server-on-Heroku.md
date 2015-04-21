@@ -9,10 +9,12 @@
    this clones the repo into $GOPATH/src
 1. `heroku create -b https://github.com/kr/heroku-buildpack-go.git`
    this creates a new Heroku App with a random name.  Note! Do this step instead of creating an app through Heroku's UI and specifying BUILDPACK_URL manually.
-1. `cd $GOPATH/src/<github_user>/<repo_name>`
+1. `cd $GOPATH/src/github.com/tahi-project/golang-eventsource/
+1. `git remote add heroku HEROKU_GIT_URL`
 1. `git push heroku master`
+1. `heroku config:set ES_TOKEN=token123`
 
-Then, be sure to set the `ES_URL` environment variable to the Heroku URL for this Event Server.
+Then, be sure to set the `ES_URL` environment variable to the Heroku URL for this Event Server *minus the trailing slash*, e.g. `https://silly.herokuapp.com`
 
 ### Reference
 
