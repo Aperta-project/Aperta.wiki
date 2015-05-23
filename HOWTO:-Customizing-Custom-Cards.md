@@ -44,6 +44,11 @@ rake db:migrate
 #### Accessing metadata of a Paper (or any attr on an Ember Object)
 
 
+### [Custom Card Styles](#custom-card-styles)
+
+
+
+
 ### Advanced Stuff
 
 1. Permissions
