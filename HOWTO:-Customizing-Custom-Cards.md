@@ -46,6 +46,9 @@ rake db:migrate
 
 ### [Custom Card Styles](#custom-card-styles)
 
+* ensure your styles in your Engine's Ember-CLI app or Ember-CLI  Addon are in `/app/styles/engine-name`
+* ensure your scripts in your Engine's Ember-CLI app or Ember-CLI Addon are n `/app/Brocfile.js`
+* Include styles from Custom Cards by adding the card to the `addons` array in `/client/Brocfile.js`
 
 
 
