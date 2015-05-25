@@ -50,10 +50,10 @@ When running `rake custom_cards`, you will be directed to this section.
 This section provides more instruction about how to include styles from Custom Cards in Tahi. 
 
 
-* add the card to the `addons` array in `/client/Brocfile.js`.
-* ensure your styles in your Engine's Ember-CLI app or Ember-CLI  Addon are in `/app/styles/engine-name`
-* ensure your scripts in your Engine's Ember-CLI app or Ember-CLI Addon are n `/app/Brocfile.js`
-* Include styles from Custom Cards by adding the card to the `addons` array in `/client/Brocfile.js`
+* add the card to the `addons` array in `/client/Brocfile.js` to include styles from Custom Cards.
+* place the Engine's Ember-CLI app or Ember-CLI Addon styles in `/app/styles/engine-name`
+* place the Engine's Ember-CLI app or Ember-CLI Addon script dependencies in `/app/Brocfile.js`
+
 
 
 
