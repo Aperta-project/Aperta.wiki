@@ -28,4 +28,10 @@ rails g tahi:plugin hello_world ../hello_world
 
 ```
 rake tahi:install_plugin\[../hello_world\]
+
+No migration task found for this card. If you add migrations for hello_world in in the future, you can install migrations with hello_world:install:migrations.
+bundle exec rake data:create_task_types
+updated config/routes.rb
+updated app/assets/stylesheets/application.scss
+For more information on how to Customize Tahi Cards, visit: https://github.com/Tahi-project/tahi/wiki/HOWTO:-Customizing-Custom-Cards#custom-card-styles
 ```
