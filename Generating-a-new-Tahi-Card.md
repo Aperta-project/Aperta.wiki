@@ -25,3 +25,7 @@ rails g tahi:plugin hello_world ../hello_world
       create  bin
       create  bin/rails
 ```
+
+```
+rake tahi:install_plugin\[../hello_world\]
+```
