@@ -1,10 +1,9 @@
 # Table of Contents
 
 1. [Documentation Compass](#documentation-compass)
-2. [Summary](#summary)
-3. [Development Basics](#development-basics)
-4. [Architectural Overview](#architectural-overview)
-5. [Testing Overview](#testing-overview)
+1. [Summary](#summary)
+1. [Architectural Overview](#architectural-overview)
+1. [Testing Overview](#testing-overview)
 
 
 # Documentation Compass
@@ -22,11 +21,6 @@ Basic setup and usage information should go in the [README](https://github.com/T
 Tahi is a platform for submitting and revising academic manuscripts. It is owned by the Public Library of Science (PLOS) and developed by a variety of consultants, including Neo (located in NYC and SF), MutuallyHuman (located in Columbus), and a few others.
 
 Tahi's users are not only non-technical employees at PLOS and its constituent journals, but also their developers, who will have access to the open-source Tahi codebase, making them able to tweak and write their own journal-specific extensions.
-
-
-# Development Basics
-
-See the  for instructions on how to get up and running.
 
 
 # Architectural Overview
