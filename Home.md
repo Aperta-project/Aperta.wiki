@@ -1,4 +1,11 @@
-[[_TOC_]]
+# Table of Contents
+
+1. [Documentation Compass](#documentation-compass)
+2. [Summary](#summary)
+3. [Development Basics](#development-basics)
+4. [Architectural Overview](#architectural-overview)
+5. [Testing Overview](#testing-overview)
+
 
 # Documentation Compass
 ### AKA "What goes here?"
