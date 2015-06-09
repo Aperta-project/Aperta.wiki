@@ -1,8 +1,8 @@
-1. [Documentation Compass](#Documentation Compass)
-2. [Summary](#Summary)
-3. [Development Basics](#Development Basics)
-4. [Architectural Overview](#Architectural Overview)
-5. [Testing Overview](#Testing Overview)
+1. [Documentation Compass](#documentation-compass)
+2. [Summary](#summary)
+3. [Development Basics](#development-basics)
+4. [Architectural Overview](#architectural-overview)
+5. [Testing Overview](#testing-overview)
 
 # Documentation Compass
 ### AKA "What goes here?"
