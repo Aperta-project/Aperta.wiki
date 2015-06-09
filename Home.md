@@ -25,6 +25,8 @@ Tahi's users are not only non-technical employees at PLOS and its constituent jo
 
 # Architectural Overview
 
+[[images/tahi_architecture.png|alt=Tahi architecture diagram]]
+
 ## Core
 
 The core Tahi application is built with **Rails** 4.2 and **EmberJS** 1.12.
