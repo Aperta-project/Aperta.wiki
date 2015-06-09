@@ -26,6 +26,7 @@ Tahi's users are not only non-technical employees at PLOS and its constituent jo
 # Architectural Overview
 
 [[images/tahi_architecture.png|alt=Tahi architecture diagram]]
+[[Enlarge|images/tahi_architecture.png]]
 
 ## Core
 
