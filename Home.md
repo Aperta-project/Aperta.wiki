@@ -25,11 +25,15 @@ Tahi's users are not only non-technical employees at PLOS and its constituent jo
 
 # Architectural Overview
 
+## Core
+
 The core Tahi application is built with **Rails** 4.2 and **EmberJS** 1.12.
 
 The Rails asset pipeline has been eschewed in favor of `ember-cli`'s `include_ember_script_tags()`.
 
 Ember-specific code lives in the `client/` subdirectory.
+
+## Data Dependencies
 
 **PostgreSQL** is the **ActiveRecord** store of choice in all environments.
 
@@ -39,13 +43,19 @@ Ember-specific code lives in the `client/` subdirectory.
 
 **Redis** is a dependency of both Slanger and Sidekiq, and must be running for the app server to function.
 
+## Modularization
+
 Most Tahi interface functionality is implemented in the form of [Rails **plugins**](http://guides.rubyonrails.org/plugins.html).
 
 Right now, most standard functionality is stored in the same repository in the `engines/` subdirectory, but it will be transitioned to external repos and still installed via Gemfile.
 
+
+## Doc Translation
+
 One of Tahi's core features is the ability to upload `doc` files (the [lingua franca](http://www.oxforddictionaries.com/us/definition/american_english/lingua-franca) of academic publishing) and automatically translate them to HTML editable within Tahi itself.
 
 Since manuscripts can contain everything from images to complex mathematical formulae, this is a more complex operation than you might expect. It is handled by a separate tool called [**iHat**](https://github.com/Tahi-project/ihat).
+
 
 # Testing Overview
 
