@@ -31,30 +31,34 @@ See the  for instructions on how to get up and running.
 
 # Architectural Overview
 
-The core Tahi application is built with Rails 4.2 and EmberJS 1.12.
+The core Tahi application is built with **Rails** 4.2 and **EmberJS** 1.12.
 
 The Rails asset pipeline has been eschewed in favor of `ember-cli`'s `include_ember_script_tags()`.
 
-Ember-specific code lives in the `client` subdirectory.
+Ember-specific code lives in the `client/` subdirectory.
 
-PostgreSQL is the ActiveRecord store of choice in all environments.
+**PostgreSQL** is the **ActiveRecord** store of choice in all environments.
 
-[Slanger](https://github.com/stevegraham/slanger) and web sockets are used to perform live updates for conversations and workflow updates.
+[**Slanger**](https://github.com/stevegraham/slanger) and web sockets are used to perform live updates for conversations and workflow updates.
 
-[Sidekiq](https://github.com/mperham/sidekiq) is used for background jobs such as generating `epub` and `pdf` files, and sending e-mails.
+[**Sidekiq**](https://github.com/mperham/sidekiq) is used for background jobs such as generating `epub` and `pdf` files, and sending e-mails.
 
-Redis is a dependency of both Slanger and Sidekiq, and must be running for the app server to function.
+**Redis** is a dependency of both Slanger and Sidekiq, and must be running for the app server to function.
 
-Most Tahi interface functionality is implemented in the form of [Rails plugins](http://guides.rubyonrails.org/plugins.html). Right now, most standard functionality is stored in the same repository in the `engines` subdirectory, but it will be transitioned to external repos and still installed via Gemfile.
+Most Tahi interface functionality is implemented in the form of [Rails **plugins**](http://guides.rubyonrails.org/plugins.html).
 
-One of Tahi's core features is the ability to upload `doc` files (the [lingua franca](http://www.oxforddictionaries.com/us/definition/american_english/lingua-franca) of academic publishing) and automatically translate them to HTML editable within Tahi itself. Since manuscripts can contain everything from images to complex mathematical formulae, this is a more complex operation than you might expect. It is handled by a separate tool called [iHat](https://github.com/Tahi-project/ihat).
+Right now, most standard functionality is stored in the same repository in the `engines/` subdirectory, but it will be transitioned to external repos and still installed via Gemfile.
+
+One of Tahi's core features is the ability to upload `doc` files (the [lingua franca](http://www.oxforddictionaries.com/us/definition/american_english/lingua-franca) of academic publishing) and automatically translate them to HTML editable within Tahi itself.
+
+Since manuscripts can contain everything from images to complex mathematical formulae, this is a more complex operation than you might expect. It is handled by a separate tool called [**iHat**](https://github.com/Tahi-project/ihat).
 
 # Testing Overview
 
 Standard `rspec-rails` is used for testing Rails components.
 
-Capybara is used for browser tests, which live in the `spec/features` folder.
+**Capybara** is used for browser tests, which live in the `spec/features/` folder.
 
-QUnit is used for Ember tests, which live in the `client/tests` folder.
+**QUnit** is used for Ember tests, which live in the `client/tests/` folder.
 
 Capybara tests are older, and will be mostly eventually phased out in favor of QUnit integration tests.
