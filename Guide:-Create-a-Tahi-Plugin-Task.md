@@ -5,7 +5,7 @@ _WARNING: the flow is currently broken. Refer to [this bug](https://www.pivotalt
 - task: lives inside of a plugin. `register_decision_task` is a task in the `tahi_standard_tasks` plugin.
 
 ### Step by step to generating a plugin and a task
-1. `rails g tahi:plugin tahi_plugin_name ../tahi_plugin_name`
+1. `rails g tahi:plugin tahi_plugin_name tahi_plugin_name` (tahi_plugin_name does not require a path. The rake task determines where the .gem is, per the Gemfile)
 2. `rake tahi:install_plugin\[../tahi_plugin_name\]`
   - _make sure to escape the square brackets in z shell._
 3. `rails g tahi:task task_name tahi_plugin_name`
