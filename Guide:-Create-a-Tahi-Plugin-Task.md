@@ -4,7 +4,7 @@ _WARNING: the flow is currently broken. Refer to [this bug](https://www.pivotalt
 * Plugin: a Rails Engine that contains one or more Tasks. `tahi_standard_tasks` is a plugin. It is installed as a .gem.
 * Task: lives inside of a Plugin. `register_decision_task` is a Task in the `tahi_standard_tasks` Plugin.
 
-### Step by step to generating a Plugin and a Task
+### Generate a Plugin and a Task
 1. `rails g tahi:plugin tahi_plugin_name tahi_plugin_name` 
   (tahi_plugin_name does not require a path. The rake task determines where the .gem is, per the Gemfile)
 2. `rake tahi:install_plugin\[../tahi_plugin_name\]`
