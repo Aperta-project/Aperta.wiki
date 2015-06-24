@@ -3,11 +3,11 @@
 Cards are central to Tahi's Design.
 Cards are designed for chunkable work, 
 and are designed to be a light-touch overlay
-for users to complete Jobs to be Done.
+for users to complete Jobs-to-be-Done.
 
 ### UI
 
-Card UI is built with Ember.js as an ember-cli addon.
+Tahi Card UI is built with Ember.js as an ember-cli addon.
 
 Cards in Tahi share a basic template,
 and the body of a Card contains
@@ -20,13 +20,14 @@ Cards have the following items in their Templates:
   * with card title
   * close button
 * body (where custom stuff goes)
+* discussion section
 * footer
   * with Following component
   * close button
 
 ### Backend
 
-Cards inherit from the base Task class (to be changed to Card class).  The backend is Rails, and is
+Cards inherit from the base Task class (to be changed to Card class) and follows the [single-table-inheritance](http://api.rubyonrails.org/classes/ActiveRecord/Inheritance.html) pattern.  The backend is a Rails engine, and is
 responsible for the data model and system triggers behind a Card.
 
 ### API
@@ -42,8 +43,7 @@ See [Creating a Custom Card][1] for more info on the files that are necessary (a
 
 ### Tools
 
-`rake generate task custom_task_name` is the primary tool related to Cards,
-and is responsible for creating the boilerplate necessary to build a new card.
+We've created specific generators to generate tahi plugins and cards. It's a good idea to use the generator for creating the boilerplate necessary to build a new card.
 
 
 [1]:https://github.com/Tahi-project/tahi/wiki/HOWTO:-Create-a-Custom-Card
