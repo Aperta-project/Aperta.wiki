@@ -18,18 +18,18 @@ _The above command won't work if you don't have the gem in the Gemfile or it doe
 After typing the command above, you will see the following output:
 
 ```
-      create  hello_world/app/models/tahi/hello_world/hello_science_task.rb
-      create  hello_world/app/serializers/tahi/hello_world/hello_science_task_serializer.rb
-      create  hello_world/app/policies/tahi/hello_world/hello_science_tasks_policy.rb
-      ...
-         run  ember generate tahi-task hello_science /Users/rizwanreza/code/tahi-hello_world from "./client"
-      ...
-      create ../../tahi-hello_world/client/app/adapters/hello-science-task.js
-      create ../../tahi-hello_world/client/app/controllers/overlays/hello-science.js
-      create ../../tahi-hello_world/client/app/models/hello-science-task.js
-      ...
-        rake  data:create_task_types
-      ...
+  create  hello_world/app/models/tahi/hello_world/hello_science_task.rb
+  create  hello_world/app/serializers/tahi/hello_world/hello_science_task_serializer.rb
+  create  hello_world/app/policies/tahi/hello_world/hello_science_tasks_policy.rb
+  ...
+  run  ember generate tahi-task hello_science /Users/rizwanreza/code/tahi-hello_world from "./client"
+  ...
+  create ../../tahi-hello_world/client/app/adapters/hello-science-task.js
+  create ../../tahi-hello_world/client/app/controllers/overlays/hello-science.js
+  create ../../tahi-hello_world/client/app/models/hello-science-task.js
+  ...
+  rake  data:create_task_types
+  ...
 ```
 
 The naming convention for the Card is `<task_name>Task`. The task_name gets [camel-cased](http://en.wikipedia.org/wiki/CamelCase), so the example Card will be named `HelloScienceTask`. 
