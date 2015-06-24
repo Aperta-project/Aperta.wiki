@@ -19,6 +19,8 @@ From the root of tahi, execute the following command:
 
 `rails generate tahi:plugin tahi-hello_world ../tahi-hello_world`
 
+As you may have noticed, we are generating the plugin outside of the Tahi directory. This keeps the plugin separate from the Tahi application. 
+
 After you run the command, you should see the following output: 
 
 ```
@@ -61,6 +63,8 @@ adding the following to the end of our `Gemfile`:
 gem 'tahi-hello_world', path: "~/code/tahi-hello_world"
 ```
 
+We are using Bundler's path option here to point to our plugin locally. This helps immensely in development as you can continue you to make changes in the plugin and have them appear in the browser. We'll talk about how you can publish the plugin below.
+
 Since the plugin doesn't have any cards, nothing will visibly change in Tahi yet. 
 
 ### Include the stylesheet
@@ -82,3 +86,17 @@ Add the following in Tahi's `config/routes.rb`:
 ```
 
 You can omit adding the above line if you don't intend to add to have custom routes specifically for your engines. You only need it if you wish to have custom API endpoints for your plugin.
+
+### Publishing your Tahi plugin
+
+Once you're at a point where you want to publish your gem, you can choose to make your plugin a repository and push to Github or other hosted service. Though since we have hardcoded our path in the Gemfile, you'll need to change it to one of the following:
+
+```ruby
+# Github
+gem 'tahi-hello_world', github: "your-username/tahi-hello_world"
+
+# Any Git repository
+gem 'tahi-hello_world', git: 'https://github.com/tahi-project/tahi-hello_world'
+```
+
+You can keep changing this back and forth as you move between development and production.
