@@ -1,7 +1,7 @@
-A Tahi plugin consists of a Rails engine and an Ember add-on. It doesn't have any card by default as it just creates a Rails engine and an Ember add-on in a single directory. This is the generator used to generate a new Tahi plugin:
+A Tahi plugin consists of a Rails engine and an Ember add-on. It doesn't have any cards by default as it just creates a Rails engine and an Ember add-on in a single directory. This is the generator used to generate a new Tahi plugin:
 
 ```sh
-rails g tahi:plugin tahi-<plugin_name> ../tahi-<plugin_name>
+rails generate tahi:plugin tahi-<plugin_name> ../tahi-<plugin_name>
 ```
 
 Observe two things here: 
@@ -48,7 +48,7 @@ Using tahi-hello_world 0.0.1 from source at .
 The generator here does the following three things:
 
 1. It generates a Rails engine in the given path. Internally, it uses the generator that Rails provides. 
-2. It bundles the gems in that engine.
+2. It installs the gems in that engine by running `bundle install`.
 3. It generates a barebones Ember add-on. This is the last section of the output above. The ember app lives in the client directory.
 
 After generating, we'll finish installing the engine by adding it to `Gemfile`, the Rails router, and stylesheet.
