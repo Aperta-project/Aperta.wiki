@@ -49,9 +49,9 @@ The generator here does the following three things:
 2. It bundles the gems in that engine.
 3. It generates a barebones Ember add-on. This is the last section of the output above. The ember app lives in the client directory.
 
-After generating, we'll install the plugin by:
+After generating, we'll finish installing the engine by adding it to `Gemfile`, the Rails router, and stylesheet.
 
-1. Installing the gem:
+### Install the gem
 
 adding the following to the end of our `Gemfile`:
 
@@ -61,7 +61,7 @@ gem 'tahi-hello_world', path: "~/code/tahi-hello_world"
 
 Since the plugin doesn't have any cards, nothing will visibly change in Tahi yet. 
 
-2. Include the stylesheet:
+### Include the stylesheet
 
 Add the following to Tahi's `app/assets/stylesheets/application.scss`:
 
@@ -71,7 +71,7 @@ Add the following to Tahi's `app/assets/stylesheets/application.scss`:
 
 You can omit including the above if you don't intend to have custom styling in your plugin. It's recommended to use the existing style guide as much as possible.
 
-3. Mounting the Engine's router:
+### Mount the Engine's router
 
 Add the following in Tahi's `config/routes.rb`:
 
