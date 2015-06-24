@@ -6,6 +6,7 @@ A Tahi plugin can have one or more tasks. You can repeat the following instructi
 rails generate tahi:task <card-name> tahi-<plugin-name>
 ```
 
+### Generate a sample task
 
 Since we're continuing from the previous guide, we are assuming you have a `tahi-hello_world` plugin installed as a gem. Our custom task is named `hello_science`, so our command looks like:
 
@@ -13,9 +14,7 @@ Since we're continuing from the previous guide, we are assuming you have a `tahi
 rails generate tahi:task hello_science tahi-hello_world
 ```
 
-_The above command won't work if you don't have the gem in the Gemfile or it doesn't use the path option._
-
-After typing the command above, you will see the following output:
+The above command won't work if you don't have the gem in the Gemfile or it doesn't use the path option. After typing the command above, you will see the following output:
 
 ```
   create  hello_world/app/models/tahi/hello_world/hello_science_task.rb
