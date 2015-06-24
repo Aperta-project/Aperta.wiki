@@ -73,7 +73,7 @@ It's preferred to make a separate repository for plugins. Right now, some standa
 
 ## Doc Translation
 
-One of Tahi's core features is the ability to upload `doc` files (the [lingua franca](http://www.oxforddictionaries.com/us/definition/american_english/lingua-franca) of academic publishing) and automatically translate them to HTML editable within Tahi itself.
+One of Tahi's core features is the ability to upload `DocX` files (the [lingua franca](http://www.oxforddictionaries.com/us/definition/american_english/lingua-franca) of academic publishing) and automatically translate them to HTML editable within Tahi itself.
 
 Since manuscripts can contain everything from images to complex mathematical formulae, this is a more complex operation than you might expect. It is handled by a separate tool called [**iHat**](https://github.com/Tahi-project/ihat).
 
