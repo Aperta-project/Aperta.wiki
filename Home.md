@@ -1,19 +1,37 @@
 # Table of Contents
 
-1. [Documentation Compass](#documentation-compass)
+1. [Documentation Map](#documentation-map)
 1. [Summary](#summary)
 1. [Architectural Overview](#architectural-overview)
 1. [Testing Overview](#testing-overview)
 
 
-# Documentation Compass
-### AKA "What goes here?"
+# Documentation Map
+### AKA "What goes where?"
 
-This is the Tahi Project Wiki.
+- GitHub/**Wiki** (YOU ARE HERE)
 
-Anything that is mostly relevant to engineers, and only engineers, should go here.
+  Anything that is mostly relevant to engineers, and only engineers.
 
-Basic setup and usage information should go in the [README](https://github.com/Tahi-project/tahi/blob/master/README.md).
+- GitHub/[README](https://github.com/Tahi-project/tahi/blob/master/README.md)
+
+  Basic setup and usage information.
+
+- GitHub/[Issues](https://github.com/Tahi-project/tahi/issues)
+
+  Engineering-related discussion.
+
+- [Pivotal](https://www.pivotaltracker.com/n/projects/880854)
+
+  Features and bugs for progress tracking, with occasional cross-links to Basecamp for specs.
+
+- [Basecamp](https://basecamp.com/1931459/projects/2331079)
+
+  Business- and design-related discussion.
+
+- [Trello](https://trello.com/neotahi)
+
+  Roadmaps and retrospective voting.
 
 
 # Summary
