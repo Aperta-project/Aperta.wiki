@@ -48,7 +48,7 @@ Tahi's users are not only non-technical employees at PLOS and its constituent jo
 
 ## Core
 
-The core Tahi application is built with **Rails** 4.2 and **EmberJS** 1.12.
+The core Tahi application is built with **Rails** and **EmberJS**.
 
 The Rails asset pipeline has been eschewed in favor of `ember-cli`'s `include_ember_script_tags()`.
 
