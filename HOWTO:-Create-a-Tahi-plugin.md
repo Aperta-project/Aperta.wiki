@@ -1,15 +1,15 @@
 # Introduction
 
-A Tahi plugin consists of a Rails engine and an Ember add-on. It doesn't have any card by default as it just creates a Rails engine and an Ember add-on in a single directory. 
+A Tahi plugin consists of a Rails engine and an Ember add-on. It doesn't have any card by default as it just creates a Rails engine and an Ember add-on in a single directory. This is the generator used to generate a new Tahi plugin:
+
+```sh
+rails g tahi:plugin tahi-<plugin_name> ../tahi-<plugin_name>
+```
 
 Observe two things here: 
 
 1. The last argument takes a path. It's recommended that you create new plugins in a separate directory.
 2. Prefix your plugins with `tahi-`. Tahi plugins are detected by initializers so it's important that the gems are prefixed with `tahi-`. This helps in identifying all tahi plugins since they're prefixed by name. 
-
-```sh
-rails g tahi:plugin tahi-<plugin_name> ../tahi-<plugin_name>
-```
 
 ### Generate a Hello World Tahi Plugin
 
