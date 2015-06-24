@@ -1,5 +1,3 @@
-# Introduction
-
 A Tahi plugin consists of a Rails engine and an Ember add-on. It doesn't have any card by default as it just creates a Rails engine and an Ember add-on in a single directory. This is the generator used to generate a new Tahi plugin:
 
 ```sh
