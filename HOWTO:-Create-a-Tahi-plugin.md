@@ -100,3 +100,7 @@ gem 'tahi-hello_world', git: 'https://github.com/tahi-project/tahi-hello_world'
 ```
 
 You can keep changing this back and forth as you move between development and production.
+
+### Moving On
+
+Now that we've the Tahi Plugin set up and ready to go, let's add a card to it. You may follow the [guide](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Create-a-Tahi-Card) here.
