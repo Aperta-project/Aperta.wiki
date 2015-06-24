@@ -1,66 +1,40 @@
-## Tahi Custom Plugin and Task Generators
+By this point, you have created a plugin, and now want to add a card. If you haven't yet done so, follow the [guide here](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Create-a-Tahi-plugin) first.
 
-### Description
+A Tahi plugin can have one or more tasks. You can repeat the following instructions to create multiple cards in the same plugin. Here's the command you'd run to create a card:
 
-These two Rails Generators helps you create a custom Plugin and/or Tasks easily. A Tahi Plugin can have one or more Tasks, and a Task lives in the plugin.
+```
+rails generate tahi:task <card-name> tahi-<plugin-name>
+```
 
-## Instructions
 
-See /lib/generators/tahi/plugins/USAGE
-See /lib/generators/tahi/task/USAGE
+Since we're continuing from the previous guide, we are assuming you have a `tahi-hello_world` plugin installed as a gem. Our custom task is named `hello_science`, so our command looks like:
 
-----------
-OLD STUFF BELOW
+```
+rails generate tahi:task hello_science tahi-hello_world
+```
 
-From the command line, within your Tahi project directory, type:
+_The above command won't work if you don't have the gem in the Gemfile or it doesn't use the path option._
 
-    rails generate task <task_name>
+After typing the command above, you will see the following output:
 
-For this example, let's assume our custom task is named `hello_world`, so our command looks like:
+```
+      create  hello_world/app/models/tahi/hello_world/hello_science_task.rb
+      create  hello_world/app/serializers/tahi/hello_world/hello_science_task_serializer.rb
+      create  hello_world/app/policies/tahi/hello_world/hello_science_tasks_policy.rb
+      ...
+         run  ember generate tahi-task hello_science /Users/rizwanreza/code/tahi-hello_world from "./client"
+      ...
+  create ../../tahi-hello_world/client/app/adapters/hello-science-task.js
+  create ../../tahi-hello_world/client/app/controllers/overlays/hello-science.js
+  create ../../tahi-hello_world/client/app/models/hello-science-task.js
+      ...
+        rake  data:create_task_types
+      ...
+```
 
-    rails generate task hello_world
-
-After typing the command above, you will be prompted with:
-    
-    What engine would you like to create? (To add to an existing engine, use the folder name, e.g. "standard_tasks") 
-
-Accept the default location, unless you want to modify an existing engine (this is for advanced users and developers).
-
-This creates a new Rails engine at `app/engines/<custom_engine_folder>`.  
-For our example, this is `app/engines/hello_world`.  
-The naming convention for the Card is `<task_name>Task`. The task_name gets [camel-cased](http://en.wikipedia.org/wiki/CamelCase), so
-the example Card will be named `HelloWorldTask`. 
+The naming convention for the Card is `<task_name>Task`. The task_name gets [camel-cased] http://en.wikipedia.org/wiki/CamelCase), so the example Card will be named `HelloScienceTask`. 
  
-The generator task copies the necessary Tahi files into the Rails engine. The engine contains all the boilerplate code you need to get a 'Hello World' card up and going.
-    
-Then, you should see a bunch of files generated as part of generating a Rails engine:
-   
-```
-create  README.rdoc
-create  Rakefile
-create  hello_world.gemspec
-create  MIT-LICENSE
-create  .gitignore
-create  Gemfile
-create  app
-create  app/controllers/hello_world/application_controller.rb
-create  app/helpers/hello_world/application_helper.rb
-create  app/mailers
-create  app/models
-create  app/views/layouts/hello_world/application.html.erb
-create  app/assets/images/hello_world
-create  app/assets/images/hello_world/.keep
-create  config/routes.rb
-create  lib/hello_world.rb
-create  lib/tasks/hello_world_tasks.rake
-create  lib/hello_world/version.rb
-create  lib/hello_world/engine.rb
-create  app/assets/stylesheets/hello_world/application.css
-create  app/assets/javascripts/hello_world/application.js
-create  bin
-create  bin/rails
-run  bundle install
-```
+The generator copies the necessary files into the Rails engine. The engine contains all the boilerplate code you need to get the card up and going. 
    
 and,
 
