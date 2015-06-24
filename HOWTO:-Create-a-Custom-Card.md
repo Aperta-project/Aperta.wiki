@@ -2,14 +2,12 @@
 
 ### Description
 
-These two Rails Generators helps you create a custom Plugin and/or Tasks easily. A Plugin must have one or more Tasks, and a Task must belong to a Plugin.
+These two Rails Generators helps you create a custom Plugin and/or Tasks easily. A Tahi Plugin can have one or more Tasks, and a Task lives in the plugin.
 
 ## Instructions
 
 See /lib/generators/tahi/plugins/USAGE
 See /lib/generators/tahi/task/USAGE
-
-
 
 ----------
 OLD STUFF BELOW
