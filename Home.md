@@ -68,7 +68,7 @@ Ember-specific code lives in the `client/` subdirectory.
 
 Most Tahi interface functionality is implemented in the form of [Rails **plugins**](http://guides.rubyonrails.org/plugins.html).
 
-Right now, most standard functionality is stored in the same repository in the `engines/` subdirectory, but it will be transitioned to external repos and still installed via Gemfile.
+It's preferred to make a separate repository for plugins. Right now, some standard functionality is stored in the Tahi repository in the `engines/` subdirectory, but it will be transitioned to external repos.
 
 
 ## Doc Translation
