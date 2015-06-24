@@ -11,6 +11,8 @@ Observe two things here:
 rails g tahi:plugin tahi-<plugin_name> ../tahi-<plugin_name>
 ```
 
+### Generate a Hello World Tahi Plugin
+
 For this example, we're going to create a custom Tahi plugin called `tahi-hello_world`. Again, by prefixing `tahi-`, we make sure that the plugin is detected correctly when we install this plugin as a gem.
 
 From the root of tahi, execute the following command:
