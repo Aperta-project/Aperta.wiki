@@ -35,3 +35,5 @@ After typing the command above, you will see the following output:
 The naming convention for the Card is `<task_name>Task`. The task_name gets [camel-cased] http://en.wikipedia.org/wiki/CamelCase), so the example Card will be named `HelloScienceTask`. 
  
 The generator copies the necessary files into the Rails engine. The engine contains all the boilerplate code you need to get the card up and going. It generates a Rails model, serializer, and policy, along with Ember adapter, controller, and model. It also adds the task you're creating as a task type in all journals in your Tahi database.
+
+At this point, start a server for Tahi and you should be able to add a new card in the Workflow page. Upon opening the card, you'll see sample text from `../tahi-hello_world/client/app/templates/overlays/hello-science.hbs`. 
