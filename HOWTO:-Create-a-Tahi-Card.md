@@ -1,6 +1,6 @@
 By this point, you have created a plugin, and now want to add a card. If you haven't yet done so, follow the [guide here](https://github.com/Tahi-project/tahi/wiki/HOWTO:-Create-a-Tahi-plugin) first.
 
-A Tahi plugin can have one or more tasks. You can repeat the following instructions to create multiple cards in the same plugin. Here's the command you'd run to create a card:
+A Tahi plugin can have one or more cards. You can repeat the following instructions to create multiple cards in the same plugin. Here's the command you'd run to create a card:
 
 ```
 rails generate tahi:task <card-name> tahi-<plugin-name>
