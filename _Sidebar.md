@@ -3,7 +3,6 @@
 1. [Anatomy of a Tahi Plugin][5]
 1. [Create a Tahi Plugin][6]
 1. [Create a Tahi Card][1]
-1. [Install a Tahi Card][2]
 1. [Customizing Tahi Cards][3]
 1. [List of Tahi Cards][4]
 
