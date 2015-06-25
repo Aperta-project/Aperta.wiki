@@ -7,7 +7,7 @@
 1. [Customizing Tahi Cards][3]
 1. [List of Tahi Cards][4]
 
-[1]:https://github.com/Tahi-project/tahi/wiki/HOWTO:-Create-a-Custom-Card
+[1]:https://github.com/Tahi-project/tahi/wiki/HOWTO:-Create-a-Tahi-Card
 [2]:https://github.com/Tahi-project/tahi/wiki/HOWTO:-Install-a-Custom-Card
 [3]:https://github.com/Tahi-project/tahi/wiki/HOWTO:-Customizing-Custom-Cards
 [4]:https://github.com/Tahi-project/tahi/wiki/List-of-Tahi-Cards
