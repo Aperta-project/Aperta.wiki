@@ -2,9 +2,17 @@
 * [[Home]]
 * [[Deployment]]
 
+# Links
+* [Pivotal](https://www.pivotaltracker.com/n/projects/880854)
+* [Basecamp](https://basecamp.com/1931459/projects/2331079)
+* [Trello](https://trello.com/neotahi)
+
+## For Developers
+* [README](https://github.com/Tahi-project/tahi/blob/master/README.md)
+* [CircleCI](https://circleci.com/gh/Tahi-project)
+* [BugSnag](https://bugsnag.com/tahi-project/tahi-lean/errors)
 
 # Tahi Cards
-
 1. [Anatomy of a Tahi Plugin][5]
 1. [Create a Tahi Plugin][6]
 1. [Create a Tahi Card][1]
