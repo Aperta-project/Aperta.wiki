@@ -11,6 +11,10 @@
 * `plos-currents` has been decommissioned.
   * Manual deployment by push to `master`.
 
+# Security
+
+All instances are protected by HTTP Basic Authentication. You can find the username & password by running `heroku config` on the desired application.
+
 # Things to Keep in Mind
 
 1. For production deployments, make sure a recent backup exists (recent as in yesterday).
