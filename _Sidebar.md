@@ -11,6 +11,7 @@
 * [README](https://github.com/Tahi-project/tahi/blob/master/README.md)
 * [CircleCI](https://circleci.com/gh/Tahi-project)
 * [BugSnag](https://bugsnag.com/tahi-project/tahi-lean/errors)
+* [Tahi Ember 1.13 Transition Guide](https://github.com)
 
 # Tahi Cards
 1. [Anatomy of a Tahi Plugin][5]
