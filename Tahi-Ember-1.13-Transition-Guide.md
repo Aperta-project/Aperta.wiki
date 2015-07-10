@@ -79,7 +79,9 @@ test('it renders', function(assert) {
   assert.expect(1);
 
   this.render(hbs`
-    {{radio-button}}
+    {{radio-button value="blue"
+                   selection=color
+                   action=(action "changeColor")}}
   `);
 
   assert.equal(this.$('input[type=radio]').length, 1);
