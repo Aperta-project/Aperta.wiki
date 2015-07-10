@@ -99,7 +99,7 @@ this.render('overlays/someOverlay', {
 this.send('closeOverlay');
 ```
 
-There is now an `openOverlay` action (for consistency). `into` is defaulted to 'application` and `outlet` name is defaulted to 'overlay'.
+There is now an `openOverlay` action (for consistency and a wrapper around the low level render method). `into` is defaulted to 'application` and `outlet` name is defaulted to 'overlay'.
 
 ``` javascript
 this.send('openOverlay', {
