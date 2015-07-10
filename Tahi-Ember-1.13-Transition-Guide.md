@@ -3,6 +3,8 @@ Coming soon...
 
 http://emberjs.com/blog/2015/06/12/ember-1-13-0-released.html
 
+--
+--
 # Deprecations
 
 ## RadioButtonAction Component
@@ -34,6 +36,8 @@ It expects an action to be passed in with the Handlebars action helper. `RadioBu
 </label>
 ```
 
+--
+--
 # Testing Components
 
 It's not so bad! You can run individual modules and the tests will refresh on file change:
