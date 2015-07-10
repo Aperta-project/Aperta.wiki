@@ -40,6 +40,10 @@ It expects an action to be passed in with the Handlebars action helper. `RadioBu
 </label>
 ```
 
+## ShowIfParent
+
+As noted in QuestionCheck and QuestionRadio notes, this component is no longer needed and should be removed. ShowIfParent depends on the `parentView` property to work. It is more reliable and easier to reason when the parent component yields the property to a template.
+
 --
 --
 # Testing Components
