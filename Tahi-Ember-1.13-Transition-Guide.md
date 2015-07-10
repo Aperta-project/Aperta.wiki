@@ -11,10 +11,13 @@ http://emberjs.com/blog/2015/06/12/ember-1-13-0-released.html
 
 **Deprecated** in favor of RadioButton. The only difference between the two is what happens on-change:
 
-* `RadioButtonAction` will mutate the state of the `selection` property *and* send an action.
+* `RadioButtonAction` will mutate the state of the `selection` property *and* send an action
 
 * `RadioButton` expects an action to be passed in with the Handlebars action helper. It *does not* mutate state. See [RadioButton](#radiobutton-component) for an example
 
+What ended up happening was a property would be mutated more than once per change.
+
+![Much mutation](http://i.imgur.com/oniZT33.png)
 
 ## RadioButton Component
 
