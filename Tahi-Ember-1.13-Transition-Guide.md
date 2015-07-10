@@ -33,3 +33,39 @@ It expects an action to be passed in with the Handlebars action helper. `RadioBu
   Nopes
 </label>
 ```
+
+# Testing Components
+
+It's not so bad! When using `moduleForComponent`, passing the `integration: true` flag makes `this` the rendering context for the component.
+
+``` javascript
+import {
+  moduleForComponent,
+  test
+} from 'ember-qunit';
+
+import hbs from 'htmlbars-inline-precompile';
+
+moduleForComponent('radio-button', 'RadioButtonComponent', {
+  integration: true,
+
+  beforeEach() {
+    this.set('color', null);
+    this.actions = {
+      changeColor(color) {
+        this.set('color', color);
+      }
+    };
+  }
+});
+
+test('it renders', function(assert) {
+  assert.expect(1);
+
+  this.render(hbs`
+    {{radio-button}}
+  `);
+
+  assert.equal(this.$('input[type=radio]').length, 1);
+});
+```
