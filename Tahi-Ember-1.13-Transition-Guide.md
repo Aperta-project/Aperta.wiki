@@ -1,5 +1,8 @@
 http://emberjs.com/blog/2015/06/12/ember-1-13-0-released.html
 
+* [Tahi Deprecations](https://github.com/Tahi-project/tahi/wiki/Tahi-Ember-1.13-Transition-Guide#tahi-deprecations)
+* [Testing Components](https://github.com/Tahi-project/tahi/wiki/Tahi-Ember-1.13-Transition-Guide#testing-components)
+
 --
 --
 # Tahi Deprecations
