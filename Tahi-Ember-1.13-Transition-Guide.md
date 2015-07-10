@@ -43,7 +43,7 @@ It expects an action to be passed in with the Handlebars action helper. `RadioBu
 It's not so bad! You can run individual modules and the tests will refresh on file change:
 `ember test --module="RadioButtonComponent" --server`
 
-When using `moduleForComponent`, passing the `integration: true` flag makes `this` the rendering context for the component, tests are template-driven, giving you full and intuitive access to all features of components, including passing them block templates, yielding block params, and action handling.
+When using `moduleForComponent`, passing the `integration: true` flag makes `this` the rendering context for the component. The tests are template-driven, giving you full and intuitive access to all features of components, including passing them block templates, yielding block params, and action handling.
 
 ``` javascript
 import {
