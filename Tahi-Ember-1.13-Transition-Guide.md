@@ -11,7 +11,7 @@ http://emberjs.com/blog/2015/06/12/ember-1-13-0-released.html
 
 * `RadioButtonAction` will mutate the state of the `selection` property *and* send an action.
 
-* `RadioButton` expects an action to be passed in with the Handlebars action helper. `RadioButton` *does  not* mutate state. See [RadioButton](#radiobutton-component) for an example
+* `RadioButton` expects an action to be passed in with the Handlebars action helper. It *does not* mutate state. See [RadioButton](#radiobutton-component) for an example
 
 
 ## RadioButton Component
