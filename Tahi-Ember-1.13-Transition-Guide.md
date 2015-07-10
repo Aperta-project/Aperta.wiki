@@ -25,7 +25,7 @@ What ended up happening was a property would be mutated more than once per chang
 
 It expects an action to be passed in with the Handlebars action helper. `RadioButton` *does not* mutate state. On change, `RadioButton` will execute the action, passing in its `value` property.
 
-``` Handlebars
+``` handlebars
 <h1>Are you hungry?</h1>
 <label>
   {{radio-button name="hungry" value="yes" selection=hungry
@@ -77,5 +77,32 @@ test('it renders', function(assert) {
   `);
 
   assert.equal(this.$('input[type=radio]').length, 1);
+});
+```
+
+--
+--
+# Opening Overlays
+
+Before, overlays were being opened by calling the `render` method from a Route and closing them with the `closeOverlay` action:
+
+``` javascript
+this.render('overlays/someOverlay', {
+  into: 'application',
+  outlet: 'overlay',
+  controller: 'overlays/someOverlay'
+});
+```
+
+``` javascript
+this.send('closeOverlay');
+```
+
+There is now an `openOverlay` action (for consistency).
+
+``` javascript
+this.send('openOverlay', {
+  template: 'overlays/some-overlay',
+  controller: 'overlays/some-overlay'
 });
 ```
