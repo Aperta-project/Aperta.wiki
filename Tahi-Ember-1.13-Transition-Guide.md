@@ -14,7 +14,7 @@ http://emberjs.com/deprecations/v1.x/
 
 ## RadioButtonAction Component
 
-Deprecated in favor of RadioButton. The only difference between the two is what happens on-change:
+Deprecated in favor of `RadioButton`. The only difference between the two is what happens on-change:
 
 * `RadioButtonAction` will mutate the state of the `selection` property *and* send an action
 
