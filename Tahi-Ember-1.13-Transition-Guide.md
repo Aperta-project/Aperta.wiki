@@ -1,3 +1,4 @@
+Please read the 1.13 blog post and 1.x deprecations guide:
 http://emberjs.com/blog/2015/06/12/ember-1-13-0-released.html
 http://emberjs.com/deprecations/v1.x/
 
