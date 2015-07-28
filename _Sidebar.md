@@ -5,6 +5,7 @@
 # Links
 * [Pivotal](https://www.pivotaltracker.com/n/projects/880854)
 * [Basecamp](https://basecamp.com/1931459/projects/2331079)
+* [Slack](https://teamtahi.slack.com)
 * [Trello](https://trello.com/neotahi)
 
 ## For Developers
