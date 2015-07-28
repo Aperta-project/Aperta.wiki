@@ -1,5 +1,5 @@
 
-### Guidelines for Tone of the copy in `Aperta`
+### Proposed Guidelines for Tone
 
 #### Emails
 
