@@ -56,6 +56,9 @@ As noted in QuestionCheck and QuestionRadio notes, this component is no longer n
 It's not so bad! You can run individual modules and the tests will refresh on file change:
 `ember test --module="RadioButtonComponent" --server`
 
+Or you can filter. For example, run all integration tests:
+`ember test --filter="Integration" --server`
+
 When using `moduleForComponent`, passing the `integration: true` flag makes `this` the rendering context for the component. The tests are template-driven, giving you full and intuitive access to all features of components, including passing them block templates, yielding block params, and action handling.
 
 ``` javascript
