@@ -60,6 +60,7 @@ This component is no longer needed and should be removed. ShowIfParent depends o
 # Testing Components
 
 It's not so bad! You can run individual modules and the tests will refresh on file change:
+(from `client` directory)
 `ember test --module="RadioButtonComponent" --server`
 
 Or you can filter. For example, run all integration tests:
