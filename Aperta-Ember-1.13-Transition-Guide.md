@@ -2,12 +2,12 @@ Please read the 1.13 blog post and 1.x deprecations guide:
 http://emberjs.com/blog/2015/06/12/ember-1-13-0-released.html
 http://emberjs.com/deprecations/v1.x/
 
-* [Tahi Deprecations](https://github.com/Tahi-project/tahi/wiki/Tahi-Ember-1.13-Transition-Guide#tahi-deprecations)
-    * [RadioButtonAction Component](https://github.com/Tahi-project/tahi/wiki/Tahi-Ember-1.13-Transition-Guide#radiobuttonaction-component)
-    * [RadioButton Component](https://github.com/Tahi-project/tahi/wiki/Tahi-Ember-1.13-Transition-Guide#radiobutton-component)
-    * [ShowIfParent Component](https://github.com/Tahi-project/tahi/wiki/Tahi-Ember-1.13-Transition-Guide#showifparent-component)
-* [Testing Components](https://github.com/Tahi-project/tahi/wiki/Tahi-Ember-1.13-Transition-Guide#testing-components)
-* [Opening Overlays](https://github.com/Tahi-project/tahi/wiki/Tahi-Ember-1.13-Transition-Guide#opening-overlays)
+* [Tahi Deprecations](https://github.com/Tahi-project/tahi/wiki/Aperta-Ember-1.13-Transition-Guide#tahi-deprecations)
+    * [RadioButtonAction Component](https://github.com/Tahi-project/tahi/wiki/Aperta-Ember-1.13-Transition-Guide#radiobuttonaction-component)
+    * [RadioButton Component](https://github.com/Tahi-project/tahi/wiki/Aperta-Ember-1.13-Transition-Guide#radiobutton-component)
+    * [ShowIfParent Component](https://github.com/Tahi-project/tahi/wiki/Aperta-Ember-1.13-Transition-Guide#showifparent-component)
+* [Testing Components](https://github.com/Tahi-project/tahi/wiki/Aperta-Ember-1.13-Transition-Guide#testing-components)
+* [Opening Overlays](https://github.com/Tahi-project/tahi/wiki/Aperta-Ember-1.13-Transition-Guide#opening-overlays)
 
 --
 --
