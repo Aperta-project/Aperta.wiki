@@ -1,3 +1,12 @@
 Notes on Development Cycle for this project.
 
 image::https://dl.dropboxusercontent.com/u/1186808/work/tahi/aperta-development-ecosystem-v2.png[Development Flow]
+
+
+
+
+## TODO:
+
+* Add New Relic
+* Add Segment.io (or Analytics)
+* Add Code Climate
