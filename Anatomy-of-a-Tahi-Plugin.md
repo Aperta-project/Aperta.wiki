@@ -39,7 +39,7 @@ responsible for the data model and system triggers behind a Card.
 
 What files are necessary? And where does the code live?
 
-See [Creating a Custom Card][1] for more info on the files that are necessary (and created) for a Card, for now.
+See [Creating a Tahi Plugin][1] for more info on the files that are necessary (and created) for a Card, for now.
 
 ### Tools
 
