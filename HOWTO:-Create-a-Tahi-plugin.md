@@ -7,7 +7,7 @@ rails generate tahi:plugin tahi-<plugin_name> ../tahi-<plugin_name>
 Observe two things here: 
 
 1. The last argument takes a path. It's recommended that you create new plugins in a separate directory.
-*  If you are creating a `TahiStandardTask`, use `engines/tahi_standard_tasks/<card-name> as the path
+*If you are creating a `TahiStandardTask`, use `engines/tahi_standard_tasks/<card-name> as the path
 2. Prefix your plugins with `tahi-`. Tahi plugins are detected by initializers so it's important that the gems are prefixed with `tahi-`. This helps in identifying all tahi plugins since they're prefixed by name. 
 
 ### Generate a Hello World Tahi Plugin
