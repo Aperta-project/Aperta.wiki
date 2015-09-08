@@ -46,4 +46,4 @@ See [Creating a Custom Card][1] for more info on the files that are necessary (a
 We've created specific generators to generate tahi plugins and cards. It's a good idea to use the generator for creating the boilerplate necessary to build a new card.
 
 
-[1]:https://github.com/Tahi-project/tahi/wiki/HOWTO:-Create-a-Custom-Card
+[1]:https://github.com/Tahi-project/tahi/wiki/HOWTO:-Create-a-Tahi-Plugin
