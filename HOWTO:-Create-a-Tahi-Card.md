@@ -14,7 +14,7 @@ Since we're continuing from the previous guide, we are assuming you have a `tahi
 rails generate tahi:task hello_science tahi-hello_world
 ```
 
-To create a task within `tahi_standard_tasks`, which will be part of the 'Core' cards, use the command:
+To create our custom task within `tahi_standard_tasks`, which will be part of the 'Core' cards, use the command:
 
 ```
 rails generate tahi:task hello_science tahi_standard_tasks
