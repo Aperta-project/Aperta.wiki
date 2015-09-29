@@ -1,10 +1,10 @@
 This project integrates with other systems at runtime:
 
-#### Core Services
+### Core Services
 
 * iHat
 
-#### Third-party Services
+### Third-party Services
 
 * NED (a PLoS system)
 * Salesforce
