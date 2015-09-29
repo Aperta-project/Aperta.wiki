@@ -19,7 +19,7 @@ a `Case` record is also created in Salesforce.
 
 If the `POST` to Salesforce fails,
 the `Case` record can be re-run with the command,
-`rake plos_billing:retry_salesforce_case_from_paper[@paper_id]`.
+`rake plos_billing:retry_salesforce_case_for_paper[@paper_id]`.
 
 For example:
 
