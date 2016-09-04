@@ -4,6 +4,8 @@
 
 - **New files should prefixed with an underscore.**
 
+- Every selector should have a home. See File Structure below.
+
 ## File Structure
 
 ```
