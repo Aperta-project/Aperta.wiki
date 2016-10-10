@@ -45,7 +45,7 @@ To specify a z-index:
 
 ## Thoughts behind the way the CSS was written
 
-The "cascading" part of CSS and nesting of selectors makes for a bad time. Think about independent components and use the name of that component as a prefix for all your classes. For example, the "comment board" widget.
+Think about independent components and use the name of that component as a prefix for all your classes. For example, the "comment board" widget.
 
 ```
 .comment-board {}
