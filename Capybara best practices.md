@@ -25,7 +25,7 @@ well, but consider the following test:
 
   Expand source
 
-```ruby
+```ruby {.line-numbers}
 require 'rails_helper'
 
 feature 'test let!', js: true do
@@ -76,7 +76,7 @@ Consider the following code:
 
   Expand source
 
-```ruby
+```ruby {.line-numbers}
 require 'rails_helper'
 
 feature 'testing before', js: true do
@@ -117,7 +117,7 @@ each `it` block.
 Another solution would be to override the `user` binding in the second
 context block as` `
 
-```ruby
+```ruby {.line-numbers}
 let(:user) do
   FactoryGirl.create(:user).tap do |u|
     assign_reviewer_role(paper, u)
@@ -137,7 +137,7 @@ will fail:
 
   Expand source
 
-```ruby
+```ruby {.line-numbers}
 require 'rails_helper'
 
 feature 'login as', js: true do
@@ -182,7 +182,7 @@ to set a user. For example:
 
   Expand source
 
-```ruby
+```ruby {.line-numbers}
 require 'rails_helper'
 
 feature 'login as', js: true do
