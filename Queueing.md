@@ -47,7 +47,7 @@ diagram for queue processing.
 <caption> </caption>
 <tbody>
 <tr class="odd">
-<td><img src="attachments/41591843/41591799.png" class="gliffy-macro-image" /></td>
+<td><img src="attachments/41591843/41591841.png" class="gliffy-macro-image" /></td>
 </tr>
 </tbody>
 </table></td>
@@ -58,27 +58,27 @@ diagram for queue processing.
 ## Attachments:
 
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[queueing-diagram](attachments/41591843/41591804)
-(application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[queueing-diagram.png](attachments/41591843/41591805.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[queueing-diagram](attachments/41591843/41591838)
-(application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[queueing-diagram.png](attachments/41591843/41591839.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[queueing-diagram](attachments/41591843/41591840)
+[queueing-diagram](attachments/41591843/41591798)
 (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[queueing-diagram](attachments/41591843/41592186)
+[queueing-diagram](attachments/41591843/41591798)
 (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[queueing-diagram.png](attachments/41591843/41592187.png) (image/png)  
+[queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [queueing-diagram](attachments/41591843/41591798)
 (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[queueing-diagram.png](attachments/41591843/41591799.png) (image/png)  
+[queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[queueing-diagram](attachments/41591843/41591798)
+(application/gliffy+json)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[queueing-diagram](attachments/41591843/41591798)
+(application/gliffy+json)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  

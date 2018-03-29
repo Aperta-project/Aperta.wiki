@@ -120,4 +120,4 @@ affected.
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [seed.png](attachments/37496649/46498811.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[seed.png](attachments/37496649/37750660.png) (image/png)  
+[seed.png](attachments/37496649/46498811.png) (image/png)  

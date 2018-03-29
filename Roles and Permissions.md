@@ -13,7 +13,7 @@ for communicating the original architecture design.
 <caption> </caption>
 <tbody>
 <tr class="odd">
-<td><img src="attachments/37492908/37749988.png" class="gliffy-macro-image" /></td>
+<td><img src="attachments/37492908/37750728.png" class="gliffy-macro-image" /></td>
 </tr>
 </tbody>
 </table></td>
@@ -145,49 +145,7 @@ kinds of filtering we may need to provide in the future.
 ## Attachments:
 
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions](attachments/37492908/37749989)
-(application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions.png](attachments/37492908/37749990.png)
-(image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions](attachments/37492908/37750687)
-(application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions.png](attachments/37492908/37750688.png)
-(image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions](attachments/37492908/37750689)
-(application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions.png](attachments/37492908/37750690.png)
-(image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions](attachments/37492908/37750691)
-(application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions.png](attachments/37492908/37750692.png)
-(image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions](attachments/37492908/37750693)
-(application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions.png](attachments/37492908/37750694.png)
-(image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions](attachments/37492908/37750695)
-(application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions.png](attachments/37492908/37750696.png)
-(image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions](attachments/37492908/37750725)
-(application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions.png](attachments/37492908/37750726.png)
-(image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions](attachments/37492908/37750727)
+[APERTA-Roles-And-Permissions](attachments/37492908/37749987)
 (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [APERTA-Roles-And-Permissions.png](attachments/37492908/37750728.png)
@@ -196,7 +154,49 @@ kinds of filtering we may need to provide in the future.
 [APERTA-Roles-And-Permissions](attachments/37492908/37749987)
 (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-Roles-And-Permissions.png](attachments/37492908/37749988.png)
+[APERTA-Roles-And-Permissions.png](attachments/37492908/37750728.png)
+(image/png)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions](attachments/37492908/37749987)
+(application/gliffy+json)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions.png](attachments/37492908/37750728.png)
+(image/png)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions](attachments/37492908/37749987)
+(application/gliffy+json)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions.png](attachments/37492908/37750728.png)
+(image/png)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions](attachments/37492908/37749987)
+(application/gliffy+json)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions.png](attachments/37492908/37750728.png)
+(image/png)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions](attachments/37492908/37749987)
+(application/gliffy+json)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions.png](attachments/37492908/37750728.png)
+(image/png)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions](attachments/37492908/37749987)
+(application/gliffy+json)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions.png](attachments/37492908/37750728.png)
+(image/png)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions](attachments/37492908/37749987)
+(application/gliffy+json)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions.png](attachments/37492908/37750728.png)
+(image/png)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions](attachments/37492908/37749987)
+(application/gliffy+json)  
+![](images/icons/bullet_blue.gif){width="8" height="8"}
+[APERTA-Roles-And-Permissions.png](attachments/37492908/37750728.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [randp.pdf](attachments/37492908/46501004.pdf) (application/pdf)  

@@ -96,7 +96,7 @@ the HTML file is used to render the PDF.
 <caption> </caption>
 <tbody>
 <tr class="odd">
-<td><img src="attachments/41593600/41593573.png" class="gliffy-macro-image" /></td>
+<td><img src="attachments/41593600/41593579.png" class="gliffy-macro-image" /></td>
 </tr>
 </tbody>
 </table></td>
@@ -262,60 +262,60 @@ transfers. 
 ## Attachments:
 
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[ihat-docx](attachments/41593600/41593547) (application/gliffy+json)  
+[ihat-docx](attachments/41593600/41593539) (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[ihat-docx.png](attachments/41593600/41593548.png) (image/png)  
+[ihat-docx.png](attachments/41593600/41593540.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[ihat-docx](attachments/41593600/41593549) (application/gliffy+json)  
+[ihat-docx](attachments/41593600/41593539) (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[ihat-docx.png](attachments/41593600/41593550.png) (image/png)  
+[ihat-docx.png](attachments/41593600/41593540.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[ihat-docx](attachments/41593600/41593552) (application/gliffy+json)  
+[ihat-docx](attachments/41593600/41593539) (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[ihat-docx.png](attachments/41593600/41593553.png) (image/png)  
+[ihat-docx.png](attachments/41593600/41593540.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[ihat-docx](attachments/41593600/41593561) (application/gliffy+json)  
+[ihat-docx](attachments/41593600/41593539) (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[ihat-docx.png](attachments/41593600/41593562.png) (image/png)  
+[ihat-docx.png](attachments/41593600/41593540.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[ihat-docx](attachments/41593600/41593563) (application/gliffy+json)  
+[ihat-docx](attachments/41593600/41593539) (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[ihat-docx.png](attachments/41593600/41593564.png) (image/png)  
+[ihat-docx.png](attachments/41593600/41593540.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[ihat-docx](attachments/41593600/41593565) (application/gliffy+json)  
+[ihat-docx](attachments/41593600/41593539) (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[ihat-docx.png](attachments/41593600/41593566.png) (image/png)  
+[ihat-docx.png](attachments/41593600/41593540.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [ihat-docx](attachments/41593600/41593539) (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [ihat-docx.png](attachments/41593600/41593540.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [docx
-workflow](attachments/41593600/41593575) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [docx
-workflow.png](attachments/41593600/41593576.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [docx
-workflow](attachments/41593600/41593578) (application/gliffy+json)  
+workflow](attachments/41593600/41593572) (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [docx
 workflow.png](attachments/41593600/41593579.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [docx
-workflow](attachments/41593600/41593580) (application/gliffy+json)  
+workflow](attachments/41593600/41593572) (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [docx
-workflow.png](attachments/41593600/41593581.png) (image/png)  
+workflow.png](attachments/41593600/41593579.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [docx
 workflow](attachments/41593600/41593572) (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [docx
-workflow.png](attachments/41593600/41593573.png) (image/png)  
+workflow.png](attachments/41593600/41593579.png) (image/png)  
+![](images/icons/bullet_blue.gif){width="8" height="8"} [docx
+workflow](attachments/41593600/41593572) (application/gliffy+json)  
+![](images/icons/bullet_blue.gif){width="8" height="8"} [docx
+workflow.png](attachments/41593600/41593579.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[pdf-input-render-pdf](attachments/41593600/41593623)
+[pdf-input-render-pdf](attachments/41593600/41593613)
 (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[pdf-input-render-pdf.png](attachments/41593600/41593624.png)
+[pdf-input-render-pdf.png](attachments/41593600/41593614.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[pdf-input-render-pdf](attachments/41593600/41593627)
+[pdf-input-render-pdf](attachments/41593600/41593613)
 (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[pdf-input-render-pdf.png](attachments/41593600/41593628.png)
+[pdf-input-render-pdf.png](attachments/41593600/41593614.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [pdf-input-render-pdf](attachments/41593600/41593613)
@@ -327,10 +327,10 @@ workflow.png](attachments/41593600/41593573.png) (image/png)
 [pdf-input-html-svg](attachments/41593600/41593645)
 (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[pdf-input-html-svg.png](attachments/41593600/41593646.png)
+[pdf-input-html-svg.png](attachments/41593600/41593642.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[pdf-input-html-svg](attachments/41593600/41593641)
+[pdf-input-html-svg](attachments/41593600/41593645)
 (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [pdf-input-html-svg.png](attachments/41593600/41593642.png)

@@ -75,7 +75,7 @@ their meaning. Remember that each state is per *invitation* sent.
 
   
 
-![](attachments/55543510/55543513.png){height="250"}
+![](attachments/55543510/55543536.png){height="250"}
 
   
 
@@ -175,7 +175,7 @@ green check-mark as shown in Figure
 
   
 
-![](attachments/55543510/55543518.png){height="220"}
+![](attachments/55543510/55543530.png){height="220"}
 
 Besides the current state of a review, there is also the possiblility to
 have a *dash* instead of a checkmark. This indicates that the reviewer
@@ -196,7 +196,7 @@ reviewer involvement captured for earlier manuscript versions.
 
   
 
-![](attachments/55543510/55543519.png){height="250"}
+![](attachments/55543510/55543535.png){height="250"}
 
 Figure [status\_and\_history](#){.unresolved} shows the current status
 and a brief history list. Note that the history of a reviewer reports
@@ -253,7 +253,7 @@ Once the reviewer accepts the invitation, the task comes into existence.
 
   
 
-![](attachments/55543510/55543521.png){height="91"}
+![](attachments/55543510/55543532.png){height="91"}
 
 Figure [confirmation](#){.unresolved} shows the confirmation dialog
 presented when completing a review. After this point, the answers given
@@ -311,7 +311,7 @@ the feedback form.
 
   
 
-![](attachments/55543510/55543527.png){height="250"}
+![](attachments/55543510/55543533.png){height="250"}
 
 The due-date is present on the `ReviewerReportTask` in Figure
 [chasingstatus](#){.unresolved}. This is an administrator view so we
@@ -424,22 +424,22 @@ rake aasm:draw CLASS=ReviewerReport,Invitation
 ## Attachments:
 
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[reviewerreporterd.pdf](attachments/55543510/55543541.pdf)
+[reviewerreporterd.pdf](attachments/55543510/55543511.pdf)
 (application/pdf)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[invitation\_aasm.png](attachments/55543510/55543546.png) (image/png)  
+[invitation\_aasm.png](attachments/55543510/55543512.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [invitation\_list.png](attachments/55543510/55543536.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[invitation\_history.png](attachments/55543510/55543537.png)
+[invitation\_history.png](attachments/55543510/55543514.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[reviewerreport\_aasm.png](attachments/55543510/55543542.png)
+[reviewerreport\_aasm.png](attachments/55543510/55543515.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[completed\_review.png](attachments/55543510/55543539.png) (image/png)  
+[completed\_review.png](attachments/55543510/55543516.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[workflow\_completed\_review.png](attachments/55543510/55543531.png)
+[workflow\_completed\_review.png](attachments/55543510/55543517.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [workflow\_review\_states.png](attachments/55543510/55543530.png)
@@ -448,19 +448,19 @@ rake aasm:draw CLASS=ReviewerReport,Invitation
 [review\_history\_and\_status.png](attachments/55543510/55543535.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[decision\_and\_reviewer\_reports.png](attachments/55543510/55543538.png)
+[decision\_and\_reviewer\_reports.png](attachments/55543510/55543520.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [submission\_confirmation.png](attachments/55543510/55543532.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[reviewernumbererd.pdf](attachments/55543510/55543545.pdf)
+[reviewernumbererd.pdf](attachments/55543510/55543522.pdf)
 (application/pdf)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [review\_status\_with\_due\_date.png](attachments/55543510/55543533.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[invitation\_list.png](attachments/55543510/55543513.png) (image/png)  
+[invitation\_list.png](attachments/55543510/55543536.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [invitation\_history.png](attachments/55543510/55543514.png)
 (image/png)  
@@ -470,19 +470,19 @@ rake aasm:draw CLASS=ReviewerReport,Invitation
 [workflow\_completed\_review.png](attachments/55543510/55543517.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[workflow\_review\_states.png](attachments/55543510/55543518.png)
+[workflow\_review\_states.png](attachments/55543510/55543530.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[review\_history\_and\_status.png](attachments/55543510/55543519.png)
+[review\_history\_and\_status.png](attachments/55543510/55543535.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [decision\_and\_reviewer\_reports.png](attachments/55543510/55543520.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[submission\_confirmation.png](attachments/55543510/55543521.png)
+[submission\_confirmation.png](attachments/55543510/55543532.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[review\_status\_with\_due\_date.png](attachments/55543510/55543527.png)
+[review\_status\_with\_due\_date.png](attachments/55543510/55543533.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [review\_questions.png](attachments/55543510/55543534.png) (image/png)  

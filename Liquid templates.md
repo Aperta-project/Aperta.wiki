@@ -288,7 +288,7 @@ and customizes as needed for the given manuscript. Figure
 
   
 
-![](attachments/55543548/55543552.png){height="250"}
+![](attachments/55543510/55543520.png){height="250"}
 
 The final state for this example is registering a decision. Making a
 decision saves the letter and sends it on. No modification of the
@@ -486,7 +486,7 @@ the template
 ## Attachments:
 
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
-[decision\_and\_reviewer\_reports.png](attachments/55543548/55543552.png)
+[decision\_and\_reviewer\_reports.png](attachments/55543510/55543520.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [available\_merge\_fields.png](attachments/55543548/55543553.png)

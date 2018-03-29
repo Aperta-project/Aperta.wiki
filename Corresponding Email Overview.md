@@ -81,7 +81,7 @@ meeting, but is kept here for historical purposes
 ## Attachments:
 
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [Correspondence
-Email (Current Schema)](attachments/44926406/44926667)
+Email (Current Schema)](attachments/44926406/44926664)
 (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [Correspondence
 Email (Current Schema).png](attachments/44926406/44926668.png)
@@ -92,7 +92,7 @@ Email (Current Schema).html](../44926406/) (text/html)
 Email (Current Schema)](attachments/44926406/44926664)
 (application/gliffy+json)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [Correspondence
-Email (Current Schema).png](attachments/44926406/44926665.png)
+Email (Current Schema).png](attachments/44926406/44926668.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [Correspondence
 Email (Current Schema).html](../44926406/) (text/html)  

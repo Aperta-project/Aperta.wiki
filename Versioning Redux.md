@@ -58,7 +58,7 @@ this diagram (and I believe they are, with the exception of the
 production step that can be addressed with planned work to support
 that):
 
-![](attachments/46498565/46499134.png){height="250"}
+![](attachments/46498565/46499271.png){height="250"}
 
 The main gap not accounted for in the way we do versioning right now is
 that snapshots are taken at submission, but after submission, staff can
@@ -193,5 +193,5 @@ Categories
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [Versioning
 phases.png](attachments/46498565/46499271.png) (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [Versioning
-phases.png](attachments/46498565/46499134.png) (image/png)  
+phases.png](attachments/46498565/46499271.png) (image/png)  
 
