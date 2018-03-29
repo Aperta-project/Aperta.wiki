@@ -23,9 +23,7 @@ The way that `let` works in rspec means that the code between the braces
 is not evaluated until it is first referred to. Usually, this works
 well, but consider the following test:
 
-  Expand source
-
-```ruby {.line-numbers}
+```ruby
 require 'rails_helper'
 
 feature 'test let!', js: true do
@@ -74,9 +72,7 @@ last.
 
 Consider the following code:
 
-  Expand source
-
-```ruby {.line-numbers}
+```ruby
 require 'rails_helper'
 
 feature 'testing before', js: true do
@@ -117,7 +113,7 @@ each `it` block.
 Another solution would be to override the `user` binding in the second
 context block as` `
 
-```ruby {.line-numbers}
+```ruby
 let(:user) do
   FactoryGirl.create(:user).tap do |u|
     assign_reviewer_role(paper, u)
@@ -135,9 +131,8 @@ login\_as's behaviour when used multiple times (e.g. in parent and
 child before blocks is not defined). For instance, the following code
 will fail:
 
-  Expand source
 
-```ruby {.line-numbers}
+```ruby
 require 'rails_helper'
 
 feature 'login as', js: true do
@@ -180,9 +175,7 @@ reviewer is logged in and will fail.
 Instead, use `login_as` only once and use rspecs let binding overriding
 to set a user. For example:
 
-  Expand source
-
-```ruby {.line-numbers}
+```ruby
 require 'rails_helper'
 
 feature 'login as', js: true do
