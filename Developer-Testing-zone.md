@@ -10,8 +10,3 @@
 3.  Do not write Ember acceptance tests.
 4.  Write Capybara happy path tests if you are developing a brand new
     feature.
-
-------------------------------------------------------------------------
-
-See also [Unit
-Tests](https://confluence.plos.org/confluence/display/FUNC/Unit+Tests)
