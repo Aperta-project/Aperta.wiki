@@ -57,7 +57,7 @@ States for an event:
     system error 
 
 ![Scheduled Events
-States](attachments/49972486/51938660.png "Scheduled Events States"){width="600"}
+States](attachments/49972486/51941332.png "Scheduled Events States"){width="600"}
 
   
 
@@ -160,7 +160,7 @@ models.png](attachments/49972486/49972779.png) (image/png)
 Chasing Event States Full.png](attachments/49972486/51941332.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"} [Tahi Automated
-Chasing Event States Full.png](attachments/49972486/51938660.png)
+Chasing Event States Full.png](attachments/49972486/51941332.png)
 (image/png)  
 ![](images/icons/bullet_blue.gif){width="8" height="8"}
 [APERTA-9689\_Classes.png](attachments/49972486/55541989.png)
