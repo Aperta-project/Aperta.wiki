@@ -1,7 +1,3 @@
-# Automated Chasing
-
-Ambassador: Unknown User (bbeckwith)
-
 ## Glossary
 
 **Due Date**: a date when a particular task is the system is due.
