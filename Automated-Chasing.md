@@ -142,25 +142,3 @@ change. They exist as a record of how the event became a "Past Event".
 This diagram shows the proposed change to the Scheduled Event (a.k.a
 active reminders). 
 
-## Attachments:
-
-![](images/icons/bullet_blue.gif){width="8" height="8"} [data
-models](attachments/49972486/49972778) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [data
-models.png](attachments/49972486/49972779.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-9692-OOA.png](attachments/49972486/49972797.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-9692-ERD.png](attachments/49972486/49972798.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Tahi Automated
-Chasing Event States Full.png](attachments/49972486/51941332.png)
-(image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Tahi Automated
-Chasing Event States Full.png](attachments/49972486/51941332.png)
-(image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-9689\_Classes.png](attachments/49972486/55541989.png)
-(image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[APERTA-9689\_States.png](attachments/49972486/55542021.png)
-(image/png)  
