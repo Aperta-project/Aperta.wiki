@@ -285,13 +285,3 @@ Error rendering macro 'code': Invalid value specified for parameter
     ApplicationRoute -> Store : peekRecord('paper', 1)
     Store -> ApplicationRoute : <paper:1>
     ApplicationRoute -> Rails : <paper:1>.reload()
-
-## Attachments:
-
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[overview\_sequence.png](attachments/57999727/57999728.png)
-(image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[diagram2.png](attachments/57999727/57999729.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
-[diagram1.png](attachments/57999727/57999730.png) (image/png)  
