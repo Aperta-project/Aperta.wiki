@@ -252,7 +252,7 @@ involved in custom cards. Here is a brief overview of these models:
 -   **`Repetition`** - represents a tree of `CardContent` that can be
     repeated on a `Card`.
 
-![CardConfigMigrations](attachments/55543417/55543419.pdf)
+[CardConfigMigrations](attachments/55543417/55543419.pdf)
 
 # Repetitions
 
