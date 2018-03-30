@@ -234,8 +234,8 @@ found with the
 
 # Models Involved
 
-Figure [cardmigrationerd](#){.unresolved} shows the models involved in
-custom cards. Here is a brief overview of these models:
+Figure [cardmigrationerd](#CardConfigMigrations) shows the models
+involved in custom cards. Here is a brief overview of these models:
 
 -   **`CardContent`** - each record represents a distinct piece of
     content that is displayed on a `Card`. Often, this manifests itself
@@ -252,7 +252,7 @@ custom cards. Here is a brief overview of these models:
 -   **`Repetition`** - represents a tree of `CardContent` that can be
     repeated on a `Card`.
 
-[![](rest/documentConversion/latest/conversion/thumbnail/55543419/1){height="250"}](/confluence/download/attachments/55543417/cardmigrationerd.pdf?version=1&modificationDate=1512174643000&api=v2)
+![CardConfigMigrations](attachments/55543417/55543419.pdf)
 
 # Repetitions
 
