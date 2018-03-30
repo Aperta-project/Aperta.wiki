@@ -11,7 +11,8 @@ heroku addons:create rediscloud:30
 heroku addons:create heroku-postgresql:hobby-dev --version="9.6"
 ```
 5. Deploy! `git push heroku $YOUR_BRANCH`
-(don't forget to enable your worker dyno!
+
+(don't forget to enable your worker dyno)
 
 # So You Think You Can Deploy? (OBSOLETE, needs updating)
 
