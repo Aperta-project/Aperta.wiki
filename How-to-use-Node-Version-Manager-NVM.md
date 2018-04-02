@@ -26,20 +26,20 @@ Ruby, it's purpose is very similar to RVM, Rbenv, or Chruby.
 
 1.  install nvm 
 
-    ```java
+    ```console
     $brew install nvm
     ```
 
 2.  ensure ~/.nvm exists 
 
-    ```java
+    ```console
     mkdir -p ~/.nvm
     ```
 
 3.  add the following to your ~/.bash\_profile or ~/.zshrc (depending on
     whether you use bash or zsh): 
 
-    ```java
+    ```console
     export NVM_DIR="$HOME/.nvm"
     . "/usr/local/opt/nvm/nvm.sh"
     ```
@@ -54,20 +54,20 @@ You're obviously a smart cookie. I'm sure you can figure it out.
 
 ### Installing a node version
 
-```java
+```console
 nvm install 6.11
 ```
 
 ### Using a node version
 
-```java
+```console
 nvm use 6.11
 ```
 
 or if you're in a directory which has an .nvmrc in or above it. You can
 simply run
 
-```java
+```console
 nvm use
 ```
 
@@ -85,7 +85,7 @@ to forget to type \`nvm use\`
 
 add this to your .zshrc
 
-```java
+```console
 # place this after nvm initialization!
 autoload -U add-zsh-hook
 load-nvmrc() {
@@ -113,7 +113,7 @@ load-nvmrc
 
 Install <https://github.com/wbyoung/avn>
 
-```java
+```console
 $ npm install -g avn avn-nvm
 $ avn setup
 ```

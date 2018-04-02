@@ -126,7 +126,7 @@ As a first step, we would add a new `required_task_incomplete` boolean
 column to the permissions table. This would be set to `true` if the
 permission applied only to incomplete tasks, or `false` otherwise.
 
-```java
+```ruby
   config.filter(Task, :required_task_incomplete) do |query, column, table|
     query.where(column.eq(false).or(table.completed.eq(false)))
   end
