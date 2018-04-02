@@ -1,7 +1,5 @@
 # Development team values
 
-Just a place to collect observances
-
 - All hands on deck for large PRs when they are ready so that the author isn't forced to continually rebase while the PR is awaiting review.
 
 -    Add unit tests when you touch a file (leave it better than you found it).
