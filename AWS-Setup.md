@@ -20,3 +20,12 @@ is not a best practice, but you can delete the key after you use it to
 create the new IAM user.
 
 You will need an active AWS account to get started. Visit https://aws.amazon.com/ to get started.
+
+Next, click on you account name dropdown and select “My Security
+Credentials”
+
+![Screenshot of Security Credentials](attachments/aws_setup_1.png)
+
+Next, click on “Continue to Security Credentials”
+
+![Screenshot of Security Credentials confirmation](attachments/aws_setup_2.png)
