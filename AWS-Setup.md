@@ -21,11 +21,32 @@ create the new IAM user.
 
 You will need an active AWS account to get started. Visit https://aws.amazon.com/ to get started.
 
-Next, click on you account name dropdown and select “My Security
-Credentials”
+To get started, click on you account name dropdown and select “My
+Security Credentials”
 
 ![Screenshot of Security Credentials](attachments/aws_setup_1.png)
 
-Next, click on “Continue to Security Credentials”
+Click on “Continue to Security Credentials”
 
 ![Screenshot of Security Credentials confirmation](attachments/aws_setup_2.png)
+
+Expand the “Access keys”
+
+![Screenshot of Your Security Credentials](attachments/aws_setup_3.png)
+
+Click “Create New Access Key”
+
+![Screenshot of Create new access key](attachments/aws_setup_4.png)
+
+Click “Show Access Key”
+
+![Screenshot of Show access key](attachments/aws_setup_5.png)
+
+Use the displayed access key to answer the prompts when running
+`bin/setup` or `rake s3:create_bucket`
+
+![Screenshot of Access key display](attachments/aws_setup_6.png)
+
+Delete the access key.
+
+![Screenshot of delete key](attachments/aws_setup_7.png)
