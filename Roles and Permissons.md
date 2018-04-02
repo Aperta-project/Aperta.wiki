@@ -303,6 +303,39 @@ works.
     it does not need to make a new request for each `can` check
 5.  The `can` service returns the new Ability with its permissions set.
 
+# Permission filters
+
+We have recently introduced a new concept: permission filters. These are
+configurable additional filters that must be fulfilled for a permission
+to apply. The first use of these is card based filters, but they could
+eventually replace the existing state and STI (single table inheritance
+filters). These configurable filters tie together an AREL query with an
+additional column on the permissions table to provide criterion that
+must match in order for the permission to apply.
+
+As an example, say we wanted to implement a filter that the permission
+applied only to tasks that are not "completed".
+
+As a first step, we would add a new `required_task_incomplete` boolean
+column to the permissions table. This would be set to `true` if the
+permission applied only to incomplete tasks, or `false` otherwise.
+
+```ruby
+  config.filter(Task, :required_task_incomplete) do |query, column, table|
+    query.where(column.eq(false).or(table.completed.eq(false)))
+  end
+```
+
+A configuration block is passed three parameters: the query that is
+currently being constructed to find permissions, the column on the
+permissions table (and its value), in this case
+`permissions.required_task_incomplete`, and the table for the targeted
+permission object (in this case `tasks`).
+
+This system should allow a sufficient level of flexibility to replace
+some existing custom filtering, and provide an entry point for other
+kinds of filtering we may need to provide in the future.
+
 # References
 
 -   <https://confluence.plos.org/confluence/display/TAHI/Roles+and+Permissions>
