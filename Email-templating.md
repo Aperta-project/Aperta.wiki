@@ -1,6 +1,6 @@
 # Email templating
 
--   -   [Introduction](#Emailtemplating-Introduction)
+-   [Introduction](#Emailtemplating-Introduction)
 -   [Domain glossary](#Emailtemplating-Domainglossary)
 -   [Resources](#Emailtemplating-Resources)
 -   [Tickets](#Emailtemplating-Tickets)
