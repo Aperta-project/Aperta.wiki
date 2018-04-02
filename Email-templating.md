@@ -84,14 +84,7 @@ liquid *template* will be rendered.
 -   [Email Template Administration for
     Users](Email_Template_Administration)
 
-## Tickets
-
--   Email Templating 1 Epic  APERTA-8187 - Email Templating 1 Open
--   Email Templating 2 Epic  APERTA-10323 - Email Templating 2 Open
-
 ## First Implementation Considerations
-
-The first implementation in Aperta was completed in APERTA-9857. 
 
 The implementation is broken into two major parts – defining Contexts
 and Scenarios.  The latter are the collections of top-level merge fields
@@ -324,9 +317,7 @@ Appendix
 <li>2</li>
 <li>3</li>
 </ul></td>
-<td><div class="content-wrapper">
-<p>APERTA-10712 - Create email templates for review reminder emails Closed</p>
-</div></td>
+<td>no</td>
 <td><br />
 </td>
 <td>Reviewer Report</td>
@@ -342,9 +333,7 @@ Appendix
 <li>2</li>
 <li>3</li>
 </ul></td>
-<td><div class="content-wrapper">
-<p>APERTA-10712 - Create email templates for review reminder emails Closed</p>
-</div></td>
+<td>no</td>
 <td><br />
 </td>
 <td>Reviewer Report</td>
@@ -360,9 +349,7 @@ Appendix
 <li>2</li>
 <li>3</li>
 </ul></td>
-<td><div class="content-wrapper">
-<p>APERTA-10712 - Create email templates for review reminder emails Closed</p>
-</div></td>
+<td>no</td>
 <td><br />
 </td>
 <td>Reviewer Report</td>
@@ -378,9 +365,7 @@ Appendix
 <li>2</li>
 <li>3</li>
 </ul></td>
-<td><div class="content-wrapper">
-<p>APERTA-11017 - Send an email to reviewers thanking them for the review Closed</p>
-</div></td>
+<td>no</td>
 <td><br />
 </td>
 <td>Reviewer Report</td>
@@ -397,9 +382,7 @@ Appendix
 <li>2</li>
 <li>3</li>
 </ul></td>
-<td><div class="content-wrapper">
-<p>APERTA-10380 - Convert email templates in &quot;Register Decision&quot; scenario Closed</p>
-</div></td>
+<td>no</td>
 <td><p>The body of this one is stored in the database as a decision letter.</p>
 <p>In the Register Decision task, an editor will choose a LetterTemplate associated with the RegisterDecisionScenario. The template is then rendered in the context of the paper and the rendered content is then edited in a TinyMCE editor.</p>
 <p>One of these has already been converted to the Liquid syntax and these are already in the database.</p></td>
@@ -1063,5 +1046,4 @@ __value_type</p></td>
 </table>
 
 **Note: **Newly-created merge fields need to be added to the file
-tahi/config/letter\_templates/dummy\_data.yml ( APERTA-9390 - User can
-preview template with dummy data Closed )
+tahi/config/letter\_templates/dummy\_data.yml
