@@ -1,28 +1,5 @@
 # Roles and Permissions
 
-[Original presentation](attachments/37492908/46501004.pdf) - Slide deck
-for communicating the original architecture design.
-
-<table>
-<colgroup>
-<col style="width: 100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><table>
-<caption> </caption>
-<tbody>
-<tr class="odd">
-<td><img src="attachments/37492908/37750728.png" class="gliffy-macro-image" /></td>
-</tr>
-</tbody>
-</table></td>
-</tr>
-</tbody>
-</table>
-
- 
-
 The goal of roles and permissions is to provide a data model that can
 support the needs of authorization in a consistent, generic, and
 meaningful way.

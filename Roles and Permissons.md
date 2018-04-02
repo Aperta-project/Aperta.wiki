@@ -1,5 +1,8 @@
 # Roles and Permissons
 
+[Original presentation](attachments/37492908/46501004.pdf) - Slide deck
+for communicating the original architecture design.
+
 # Overview
 
 The assignment and enforcement of permissions throughout the Aperta
