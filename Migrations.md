@@ -1,4 +1,3 @@
-# Migrations
 ## Non-data migrations
 
 We use [standard](http://guides.rubyonrails.org/v3.2/migrations.html#creating-a-migration) rails migrations for database needs. Since our can't functionally setup from migrations alone, we load from `db/schema.rb` when setting up a new database.
