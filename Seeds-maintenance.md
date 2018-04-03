@@ -36,20 +36,3 @@ complexity of the app. 
 ## PR checklist
 
 1.  Add -` [ ] If I created a migration, I updated the base data.yml seeds file to the PR checklist`
-
-## QA/PM: Request an updated seed environment
-
-QA and PM's can make the seed environment more robust by tweaking a
-virtual machine on the PLOS network to suit their needs.
-
-1.  Notify a PLOS dev that you plan to update the seeds so they can pull
-    down the freshest version of the repo for you
-2.  Go to 10.136.104.163:6001 and setup the environment to your liking
-3.  Notify the PLOS dev again so that the state of the database can be
-    saved and pushed up to the repo.
-
- 
-
-There is also the ability to save specific seeding "scenarios" See
-data\_seeder.rake for more information on updating specific seeding data
-into scenarios
