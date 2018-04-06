@@ -1,11 +1,11 @@
-h1. Generic
+# Generic
 
 - Bugsnag (bug reporting)
 - Newrelic (Monitoring)
 - CAS (Single sign on, i.e., login)
 - Orcid (Used to verify ORCID for corresponding author)
 
-h2. PLOS Specific
+# PLOS Specific
 
 Because Aperta was written for use at PLOS, there remain a number of integrations with other services that are specific to PLOS's usage.
 
