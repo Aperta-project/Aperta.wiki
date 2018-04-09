@@ -20,4 +20,4 @@ In the meantime, the following integrations should be ignored, as they are speci
 - Router (PLOS's service for publishing articles)
 - Billing
 - JIRA (Issue tracker)
-
+- Fullstory
