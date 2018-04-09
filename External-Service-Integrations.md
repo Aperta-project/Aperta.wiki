@@ -3,6 +3,7 @@
 - Bugsnag (bug reporting)
 - Newrelic (Monitoring)
 - CAS (Single sign on, i.e., login)
+- Google tag manager
 - Orcid (Used to verify ORCID for corresponding author)
 
 # PLOS Specific
