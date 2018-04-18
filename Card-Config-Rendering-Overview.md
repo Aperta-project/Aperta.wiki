@@ -30,7 +30,7 @@ helper](https://guides.emberjs.com/v2.16.0/components/defining-a-component/#toc_
 <caption> </caption>
 <tbody>
 <tr class="odd">
-<td><img src="attachments/55542826/55542882.png" class="gliffy-macro-image" /></td>
+<td><img src="attachments/55542826/55542842.png" class="gliffy-macro-image" /></td>
 </tr>
 </tbody>
 </table></td>

@@ -122,7 +122,7 @@ development team to write a data migration to do so.
 ## Attachments:
 
 [Card
-States](attachments/55544632/55544693) (application/gliffy+json)  
+States](attachments/55544632/55544635) (application/gliffy+json)  
 [Card
 States.png](attachments/55544632/55544694.png) (image/png)  
 [Screen Shot

@@ -518,9 +518,9 @@ and the users decide where to use it.
 existing templates](attachments/49972598/49973037)
 (application/gliffy+json)  
 [converting
-existing templates.png](attachments/49972598/49973038.png) (image/png)  
+existing templates.png](attachments/49972598/49973036.png) (image/png)  
 [converting
-existing templates](attachments/49972598/49973035)
+existing templates](attachments/49972598/49973037)
 (application/gliffy+json)  
 [converting
 existing templates.png](attachments/49972598/49973036.png) (image/png)  
