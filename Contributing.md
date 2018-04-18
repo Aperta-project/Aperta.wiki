@@ -13,6 +13,10 @@ monitoring the issues to ensure that you receive a prompt response.
 If you encounter a bug or issue, please [file a
 ticket](https://github.com/Aperta-project/Aperta/issues)
 
+## Enhancement ideas or suggestions
+
+Please [file an issue](https://github.com/Aperta-project/Aperta/issues).
+
 ## Filing Pull Requests
 
 Aperta is a complex project. If you have an idea for a change, you
