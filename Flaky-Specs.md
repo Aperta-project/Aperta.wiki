@@ -82,31 +82,6 @@ Round 1: searching for 86 non-failing examples (of 172) to ignore: .. (1 minute 
     user\_spec.rb\`s state. Glad I didn't have to figure that out by
     hand . . .
 
-## JIRA Report of flaky specs
-
-1.  
-
-    |                                                                              |                                                                                                                                                          |                         |        |                  |
-    |:-----------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------|:-------|:-----------------|
-    | Key                                                                          | Summary                                                                                                                                                  | Reporter                | Status | Resolution       |
-    | [APERTA-11050](https://jira.plos.org/jira/browse/APERTA-11050?src=confmacro) | [Flaky Spec: /spec/services/journal\_factory\_spec.rb](https://jira.plos.org/jira/browse/APERTA-11050?src=confmacro)                                     | Shawn Gatchell          | Closed | Cannot Reproduce |
-    | [APERTA-10722](https://jira.plos.org/jira/browse/APERTA-10722?src=confmacro) | [Flaky Spec: /spec/models/similarity\_check\_spec.rb:103](https://jira.plos.org/jira/browse/APERTA-10722?src=confmacro)                                  | Shawn Gatchell          | Closed | Fixed            |
-    | [APERTA-9546](https://jira.plos.org/jira/browse/APERTA-9546?src=confmacro)   | [Flaky spec: ./spec/services/journal\_factory\_spec.rb](https://jira.plos.org/jira/browse/APERTA-9546?src=confmacro)                                     | Benjamin Miller         | Closed | Done             |
-    | [APERTA-9435](https://jira.plos.org/jira/browse/APERTA-9435?src=confmacro)   | [Flaky spec: Unable to find css "\#nav-discussions"](https://jira.plos.org/jira/browse/APERTA-9435?src=confmacro)                                        | Benjamin Miller         | Closed | Won't Do         |
-    | [APERTA-6972](https://jira.plos.org/jira/browse/APERTA-6972?src=confmacro)   | [Flaky spec: spec/controllers/tasks\_controller\_spec.rb](https://jira.plos.org/jira/browse/APERTA-6972?src=confmacro)                                   | Jack LaBarba            | Closed | Fixed            |
-    | [APERTA-6961](https://jira.plos.org/jira/browse/APERTA-6961?src=confmacro)   | [Flaky Spec: spec/features/journals\_spec.rb:38](https://jira.plos.org/jira/browse/APERTA-6961?src=confmacro)                                            | Jack LaBarba            | Closed | Fixed            |
-    | [APERTA-6261](https://jira.plos.org/jira/browse/APERTA-6261?src=confmacro)   | [Flaky Spec: engines/tahi\_standard\_tasks/spec/features/invite\_new\_reviewer\_spec.rb](https://jira.plos.org/jira/browse/APERTA-6261?src=confmacro)    | Matt Mercieca (c) \[X\] | Closed | Cannot Reproduce |
-    | [APERTA-6024](https://jira.plos.org/jira/browse/APERTA-6024?src=confmacro)   | [Flaky Spec: engines/tahi\_standard\_tasks/spec/features/invite\_new\_reviewer\_spec.rb:45](https://jira.plos.org/jira/browse/APERTA-6024?src=confmacro) | Glenn Carroll \[X\]     | Closed | Cannot Reproduce |
-    | [APERTA-6023](https://jira.plos.org/jira/browse/APERTA-6023?src=confmacro)   | [Flaky Spec: spec/features/publishing\_related\_questions\_card\_spec.rb:34](https://jira.plos.org/jira/browse/APERTA-6023?src=confmacro)                | Glenn Carroll \[X\]     | Closed | Fixed            |
-    | [APERTA-6022](https://jira.plos.org/jira/browse/APERTA-6022?src=confmacro)   | [Flaky Spec: spec/controllers/resource\_proxy\_controller\_spec.rb](https://jira.plos.org/jira/browse/APERTA-6022?src=confmacro)                         | Glenn Carroll \[X\]     | Closed | Cannot Reproduce |
-    | [APERTA-6021](https://jira.plos.org/jira/browse/APERTA-6021?src=confmacro)   | [Flaky Spec: spec/features/event\_streaming\_spec.rb](https://jira.plos.org/jira/browse/APERTA-6021?src=confmacro)                                       | Glenn Carroll \[X\]     | Closed | Won't Do         |
-    | [APERTA-5757](https://jira.plos.org/jira/browse/APERTA-5757?src=confmacro)   | [Flaky spec virtual summit](https://jira.plos.org/jira/browse/APERTA-5757?src=confmacro)                                                                 | Benjamin Lieb \[X\]     | Closed | Fixed            |
-    | [APERTA-4352](https://jira.plos.org/jira/browse/APERTA-4352?src=confmacro)   | [Intermittent failure: "sending an email on comment mention"](https://jira.plos.org/jira/browse/APERTA-4352?src=confmacro)                               | Aaron Christy (c) \[X\] | Closed | Unresolved       |
-    | [APERTA-4217](https://jira.plos.org/jira/browse/APERTA-4217?src=confmacro)   | [Api::PapersController GET 'index' user can get a list of papers](https://jira.plos.org/jira/browse/APERTA-4217?src=confmacro)                           | Jeffrey Gray            | Closed | Unresolved       |
-    | [APERTA-3327](https://jira.plos.org/jira/browse/APERTA-3327?src=confmacro)   | [update all( ) specs where they are related to flaky specs](https://jira.plos.org/jira/browse/APERTA-3327?src=confmacro)                                 | Ryan Wold \[X\]         | Closed | Won't Fix        |
-
-    15 issues
-
 ## Attachments:
 
 
