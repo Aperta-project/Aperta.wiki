@@ -117,8 +117,7 @@ RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
     -   what happens if this async code takes a long time?
 -   While component states aren't conserved after being destroyed, do
     note that controllers are singletons and their state is conserved
-    after transitions, so caveat embtor if you're coming from react (see
-    [APERTA-10478](https://jira.plos.org/jira/browse/APERTA-10478))
+    after transitions, so caveat emptor if you're coming from react.
 
 # Continuing Education
 
@@ -133,10 +132,6 @@ RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
 -   [The docs](https://guides.emberjs.com/). Read them. For real.
 -   Observations in teaching
     ember: <https://madhatted.com/2017/6/1/how-201-created-teaches-ember-js>
-
-  
-
-  
 
 ## Attachments:
 
