@@ -1,4 +1,4 @@
 # Aperta Review Apps
 
-When a PR is made in github, a hook will create a Heroku review app for
-PO acceptance.
+When a Pull Request is made in github, a hook will create a Heroku review app for
+Product Owner acceptance.
