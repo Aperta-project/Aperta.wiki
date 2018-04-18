@@ -5,7 +5,7 @@
 Card Config is intended to replace the hardcoded cards created by
 developers with content that can be created by system administrators. In
 the old system, a seemingly simple task like changing a piece of text on
-a card requires a JIRA ticket and a full release cycle to accomplish. 
+a card requires a JIRA ticket and a full release cycle to accomplish. 
 With Card Config that same change can be reflected to production much
 sooner. Cards are represented as an XML document that can be edited
 directly from Aperta. See How to create Card Config card content for a

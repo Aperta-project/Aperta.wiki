@@ -14,7 +14,7 @@ It's this:
 ![](https://guides.emberjs.com/v2.8.0/images/ember-core-concepts/ember-core-concepts.png)
 
 Now, go
-RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
+RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
 
 ### Advantages of using Ember
 
@@ -36,8 +36,8 @@ RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
 
 ### Core concepts
 
--   "computed properties" – ember tends to favor declarative over
-    imperative. If you feel like you're often telling ember *how* to do
+-   "computed properties" – ember tends to favor declarative over
+    imperative. If you feel like you're often telling ember *how* to do
     things rather than *what* to do, you might be using it incorrectly.
 
 # Ember in Aperta
@@ -55,7 +55,7 @@ RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
     [ember-cli-rails](https://github.com/thoughtbot/ember-cli-rails)
     ruby gem.
 -   We use ember-cli, a command-line tool for managing an ember project
-    (a lot like the `rails` shell commands)
+    (a lot like the `rails` shell commands)
 -   We're currently using ember version . . . check
     `client/package.json` (as of this writing, it's 2.8.0)
 
@@ -89,7 +89,7 @@ RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
 ### Tips
 
 -   Download the Ember Inspector browser plugin. There are chrome and
-    firefox versions. Learn how to use it. 
+    firefox versions. Learn how to use it. 
 -   Ember tests run in a browser. To run them, go to the client/
     directory and run `ember test -s`. A testem server will start
     running. Point your browser at the url listed and your tests will
@@ -122,17 +122,17 @@ RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
 
 # Continuing Education
 
--   <http://emberweekly.com/> is a well-curated weekly email list. It's
+-   <http://emberweekly.com/> is a well-curated weekly email list. It's
     probably the best way to stay informed with the least amount of
     effort
--   <https://discuss.emberjs.com/> the official ember discussion boards.
+-   <https://discuss.emberjs.com/> the official ember discussion boards.
     If you sign up for an account, you can get a weekly digest. Lots of
     knowledgeable responders in there.
--   Our "Aperta Embereños" HipChat room. Somewhat active room where we
+-   Our "Aperta Embereños" HipChat room. Somewhat active room where we
     discuss our ember problems and post articles.
 -   [The docs](https://guides.emberjs.com/). Read them. For real.
 -   Observations in teaching
-    ember: <https://madhatted.com/2017/6/1/how-201-created-teaches-ember-js>
+    ember: <https://madhatted.com/2017/6/1/how-201-created-teaches-ember-js>
 
   
 

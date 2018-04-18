@@ -19,7 +19,7 @@ Queue and determines which Scheduled Events need to run.
 
 ### Event states
 
-(from an email by Sebastian Toomey)
+(from an email by Sebastian Toomey)
 
 A scheduled reminder can be in two top-level states:
 
@@ -50,7 +50,7 @@ States for an event:
     Scheduled Events Worker
 -   Completed: Scheduled Events which have been processed without errors
 -   Errored: Scheduled Events which could not be processed due to some
-    system error 
+    system error 
 
 ![Scheduled Events
 States](attachments/51941332.png "Scheduled Events States")
@@ -67,7 +67,7 @@ States](attachments/51941332.png "Scheduled Events States")
 
 ## Execution plan
 
-Epic link:  APERTA-5469 - Automated Chasing Open
+Epic link:  APERTA-5469 - Automated Chasing Open
 
 Here's a general proposal for the sequencing of this epic. This doesn't
 show all the tickets in the epic, but I think shows the tickets which
@@ -96,7 +96,7 @@ APERTA-9687 - Editing a due date reschedules associated events Closed
 Create basic events data model in APERT-9692, in this ticket we only
 show a UI, so it's the best entry point to create a verifiable (because
 there's a UI) feature. When creating the model, we should consider the
-requirements APERT-9687 and APERTA-9688.
+requirements APERT-9687 and APERTA-9688.
 
 ### Step 3: fire the events
 
@@ -110,7 +110,7 @@ APERTA-10712 - Create email templates for review reminder emails Closed
 
   
 
-We'll do APERTA-9688 which fires off events. Since the events involve
+We'll do APERTA-9688 which fires off events. Since the events involve
 sending emails, we'll also need to create those email templates
 (APERTA-10712)
 
@@ -140,5 +140,5 @@ change. They exist as a record of how the event became a "Past Event".
 ![](attachments/55542021.png)
 
 This diagram shows the proposed change to the Scheduled Event (a.k.a
-active reminders). 
+active reminders). 
 

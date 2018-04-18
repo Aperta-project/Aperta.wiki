@@ -15,7 +15,7 @@ editor as I’m not sure if the editors will want to standardise their
 usernames for the test, this is an easy way to test this function and
 for the PAs to practice adjusting the search strings also.
 
- 
+ 
 
 **Papers for Assignment**
 
@@ -33,7 +33,7 @@ accepted
   
 **Initial submissions per editor**
 
-USER me HAS ROLE handling editor AND STATUS IS initially submitted  
+USER me HAS ROLE handling editor AND STATUS IS initially submitted  
   
 **Academic Editor Invitations pending per editor**
 
@@ -42,7 +42,7 @@ OPEN INVITATIONS
   
 **Invited full submissions per editor**
 
-USER me HAS ROLE handling editor AND STATUS IS invited for full
+USER me HAS ROLE handling editor AND STATUS IS invited for full
 submission  
   
 **Full Submissions Awaiting Initial Tech Check**
@@ -109,14 +109,14 @@ TYPE IS research
 
 TYPE IS NOT research**  
   
-Searches by  title, title keywords, or DOI, or Preprint DOI  
+Searches by  title, title keywords, or DOI, or Preprint DOI  
 **
 
 TITLE IS composite abuse scale (AND other things)
 
 DOI IS 1241251 (where id is a DOI or preprint DOI)
 
-DOI IS 10.24196/aarx.0000001 (A full preprint DOI)
+DOI IS 10.24196/aarx.0000001 (A full preprint DOI)
 
 **  
 Searches by submission date of first version  
@@ -134,7 +134,7 @@ you're thinking and there's a good chance it'll work.
 Searches by submission date of most recent version  
 **
 
-VERSION DATE &gt; 3 DAYS AGO
+VERSION DATE &gt; 3 DAYS AGO
 
 VERSION DATE &lt; 3 DAYS AGO
 
@@ -199,7 +199,7 @@ TASK anytask HAS BEEN COMPLETE &gt; 1**
   
 Searches by review status**
 
-**NB: **observe that the parentheses are escaped if you dont want them
+**NB: **observe that the parentheses are escaped if you dont want them
 to denote a separate clause
 
 ALL REVIEWS COMPLETE

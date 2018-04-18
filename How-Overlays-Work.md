@@ -57,24 +57,24 @@ Ember 2.0.
 `showMyOverlay: false,`
 
 `actions: {`  
-`  showMyOverlay() {`  
-`    this.set('showMyOverlay', true);`  
-`  }`  
+`  showMyOverlay() {`  
+`    this.set('showMyOverlay', true);`  
+`  }`  
   
-`  hideMyOverlay() {`  
-`    this.set('showMyOverlay', false);`  
-`  }`  
+`  hideMyOverlay() {`  
+`    this.set('showMyOverlay', false);`  
+`  }`  
 `}`
 
   
 `{{!-- template.hbs --}}`
 
 `{{#overlay-fullscreen visible=showMyOverlay`  
-`                      outAnimationComplete=(action "hideMyOverlay")`  
-`                      title="My Stuff"`  
-`                      overlayClass="my-stuff-overlay"`  
-`                      as |overlay|}}`  
-`  {{my-stuff close=(action overlay.animateOut)}}`  
+`                      outAnimationComplete=(action "hideMyOverlay")`  
+`                      title="My Stuff"`  
+`                      overlayClass="my-stuff-overlay"`  
+`                      as |overlay|}}`  
+`  {{my-stuff close=(action overlay.animateOut)}}`  
 `{{/overlay-fullscreen}}`
 
 The lifecycle should go like this:
@@ -98,15 +98,15 @@ The lifecycle should go like this:
 All the nesting ends up looking like this:
 
 `{{#overlay-fullscreen}}`  
-`  {{#if visible}}`  
-`    {{#ember-wormhole}}`  
-`      {{#overlay-animate}}`  
-`        {{#overlay-fullscreen-layout}}`  
-`          {{my-stuff}}`  
-`        {{/overlay-fullscreen-layout}}`  
-`      {{/overlay-animate}}`  
-`    {{/ember-wormhole}}`  
-`  {{/if}}`  
+`  {{#if visible}}`  
+`    {{#ember-wormhole}}`  
+`      {{#overlay-animate}}`  
+`        {{#overlay-fullscreen-layout}}`  
+`          {{my-stuff}}`  
+`        {{/overlay-fullscreen-layout}}`  
+`      {{/overlay-animate}}`  
+`    {{/ember-wormhole}}`  
+`  {{/if}}`  
 `{{/overlay-fullscreen}`
 
 # Data
@@ -123,34 +123,34 @@ that lookup the DS.Store and load data themselves.
 `stuff: [],`
 
 `actions: {`  
-`  showMyOverlay() {`  
-`    this.setProperties({`  
-`      stuffIsLoading: true,`  
-`      showMyOverlay: true`  
-`    });`
+`  showMyOverlay() {`  
+`    this.setProperties({`  
+`      stuffIsLoading: true,`  
+`      showMyOverlay: true`  
+`    });`
 
-`    this.doAjax().then(stuff => {`  
-`      this.setProperties({`  
-`        stuffIsLoading: false,`  
-`        stuff: stuff`  
-`      });`  
-`    });`  
-`  }`  
+`    this.doAjax().then(stuff => {`  
+`      this.setProperties({`  
+`        stuffIsLoading: false,`  
+`        stuff: stuff`  
+`      });`  
+`    });`  
+`  }`  
   
-`  hideMyOverlay() {`  
-`    this.set('showMyOverlay', false);`  
-`  }`  
+`  hideMyOverlay() {`  
+`    this.set('showMyOverlay', false);`  
+`  }`  
 `}`
 
   
 `{{!-- template.hbs --}}`
 
 `{{#overlay-fullscreen visible=showMyOverlay`  
-`                      outAnimationComplete=(action "hideMyOverlay")`  
-`                      title="My Stuff"`  
-`                      overlayClass="my-stuff-overlay"`  
-`                      as |overlay|}}`  
-`  {{my-stuff isLoading=stuffIsLoading`  
-`             data=stuff`  
-`             close=(action overlay.animateOut)}}`  
+`                      outAnimationComplete=(action "hideMyOverlay")`  
+`                      title="My Stuff"`  
+`                      overlayClass="my-stuff-overlay"`  
+`                      as |overlay|}}`  
+`  {{my-stuff isLoading=stuffIsLoading`  
+`             data=stuff`  
+`             close=(action overlay.animateOut)}}`  
 `{{/overlay-fullscreen}}`

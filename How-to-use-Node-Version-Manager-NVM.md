@@ -24,20 +24,20 @@ Ruby, it's purpose is very similar to RVM, Rbenv, or Chruby.
 
 ### Mac + homebrew
 
-1.  install nvm 
+1.  install nvm 
 
     ```console
     $brew install nvm
     ```
 
-2.  ensure ~/.nvm exists 
+2.  ensure ~/.nvm exists 
 
     ```console
     mkdir -p ~/.nvm
     ```
 
 3.  add the following to your ~/.bash\_profile or ~/.zshrc (depending on
-    whether you use bash or zsh): 
+    whether you use bash or zsh): 
 
     ```console
     export NVM_DIR="$HOME/.nvm"
@@ -111,7 +111,7 @@ load-nvmrc
 
 ### bash
 
-Install <https://github.com/wbyoung/avn>
+Install <https://github.com/wbyoung/avn>
 
 ```console
 $ npm install -g avn avn-nvm

@@ -25,25 +25,25 @@ do not hesitate to correct it!
 
 ## Domain glossary
 
-*Template* - a stream of text containing static content and
+*Template* - a stream of text containing static content and
 {{merge.fields}}.
 
 -   Technically this is the template source that is compiled to create a
-    Liquid::Template. 
+    Liquid::Template. 
 -   Liquid compiles the template source and then renders it with data
     coming from a Scenario object. It replaces merge fields with values
-    derived from that scenario. 
+    derived from that scenario. 
 
-*Merge Field* - an identifier that can be put into a template, to be
+*Merge Field* - an identifier that can be put into a template, to be
 replaced when the template is rendered.
 
 -   The value of the merge field is retrieved by calling the merge field
-    as a method on the TemplateScenario object that is passed in to the
-     template render method.
--    A merge field can represent a chain of method calls, dot delimited.
-     example: `{{ manuscript.editor.last_name }}`
+    as a method on the TemplateScenario object that is passed in to the
+     template render method.
+-    A merge field can represent a chain of method calls, dot delimited.
+     example: `{{ manuscript.editor.last_name }}`
 
-**Scenario** - Identifies the list of available merge fields that can be
+**Scenario** - Identifies the list of available merge fields that can be
 used in a template.
 
 -   Passed to Liquid::Template.render()
@@ -55,31 +55,31 @@ used in a template.
     be useful in a general scenario
     -   such as tech check sendback reasons
 
-*Context* - a class that provides data to replace merge fields when a
-template is rendered.  Scenarios are composed of Contexts.
+*Context* - a class that provides data to replace merge fields when a
+template is rendered.  Scenarios are composed of Contexts.
 
 -   Inherits from Liquid::Drop to facilitate lazy loading of data.
 
-*Use Case - *a conceptual location or action in the application where a
+*Use Case - *a conceptual location or action in the application where a
 liquid *template* will be rendered.
 
 -   This is considered "downstream" usage and does not modify the
     template itself.
 -   This may occur in a user-facing view, where for example the template
-    might be rendered and then edited by staff before being sent. 
+    might be rendered and then edited by staff before being sent. 
 -   Or it could be a background job that sends emails without review
 
 ## Resources
 
 -   [Liquid markup documentation](https://shopify.github.io/liquid/)
-    -   To see a lot of this on a single page: [Liquid for
+    -   To see a lot of this on a single page: [Liquid for
         Designers](https://github.com/Shopify/liquid/wiki/Liquid-for-Designers)
 -   [Liquid rubydoc](http://www.rubydoc.info/gems/liquid)
--   Important Liquid classes that we use directly: 
+-   Important Liquid classes that we use directly: 
     -   [Liquid::Template](http://www.rubydoc.info/gems/liquid/Liquid/Template) -
         Compiles template source and renders it in a scenario.
-    -   [Liquid::Drop](http://www.rubydoc.info/gems/liquid/Liquid/Drop) -
-        The base class for our TemplateContext.  It is an alternative to
+    -   [Liquid::Drop](http://www.rubydoc.info/gems/liquid/Liquid/Drop) -
+        The base class for our TemplateContext.  It is an alternative to
         using a simple Hash as a context. It's methods are lazy-loaded.
 -   [Email Template Administration for
     Users](Email_Template_Administration)
@@ -87,18 +87,18 @@ liquid *template* will be rendered.
 ## First Implementation Considerations
 
 The implementation is broken into two major parts – defining Contexts
-and Scenarios.  The latter are the collections of top-level merge fields
+and Scenarios.  The latter are the collections of top-level merge fields
 that will exist for a template writer. If a staff person wants to have a
 template say "{{ [journal.name](http://journal.name) }}", then the
 \`journal\` object needs to reside at the top-level of the scenario (or
-environment) passed into the render function.  These scenarios will be
-built on root objects available in the respective templating workflows. 
+environment) passed into the render function.  These scenarios will be
+built on root objects available in the respective templating workflows. 
 
 In this first step, two scenarios covering two main use cases:
-\`PaperReviewerScenario\` and \`RegisterDecisionScenario\`.  These
+\`PaperReviewerScenario\` and \`RegisterDecisionScenario\`.  These
 provide the data for the reviewer invitation and decision letter
-templates respectively.  The reviewer invitation is used when inviting
-reviewers to the paper. The rendered template is sent to a user.  The
+templates respectively.  The reviewer invitation is used when inviting
+reviewers to the paper. The rendered template is sent to a user.  The
 decision letter is similar and has a rendered body sent to the user.
 These two are also different from others we will find in the system
 because the rendered template bodies are presented to a staff user in
@@ -110,7 +110,7 @@ For the templating system (Liquid) to traverse down the object
 relationships, contexts need to be added that wrap the underlying
 models. \`Invitation\`, for example, will have an \`InvitationContext\`
 that wraps the underlying \`invitation.paper\` in a \`PaperContext\`.
- These expose the available data to the renderer. In many cases, this is
+ These expose the available data to the renderer. In many cases, this is
 easy and straightforward. In some, there is a bit of processing to do so
 that the data is easy to grab and use for the template authors.
 
@@ -143,7 +143,7 @@ Current Questions and Concerns
 4.  How/when do we validate templates? validate at template-edit-time
     that the user used available merge fields.
     1.  Documentation of Liquid's error
-        modes: <http://www.rubydoc.info/gems/liquid/file/README.md>
+        modes: <http://www.rubydoc.info/gems/liquid/file/README.md>
 5.  How do we message on template errors?
     1.  Do we need to let it render (in a broken way) sometimes for
         debug?
@@ -155,26 +155,26 @@ Current Questions and Concerns
     rendered in the background.
 
 There may also be concerns around permissions. Do we need to change
-contexts/scenarios/templates based on permissions anywhere? 
+contexts/scenarios/templates based on permissions anywhere? 
 
 ## Contexts and Scenarios to Come
 
-Building from the Emails sent from Aperta page, we have a table in the
+Building from the Emails sent from Aperta page, we have a table in the
 Appendix Section with some notes about the contexts and scenarios around
 the current mailers. But first, let's discuss how to integrate with the
 mailers. Most (all?) of these mailers have associated views.
 
-The implemented scenarios have one major feature in common – the mailer
+The implemented scenarios have one major feature in common – the mailer
 views are just thin wrappers around a given body. The decision letters
 share a mailer, but swap out the body contents for the appropriate
 messaging. Several of the other mailing situations rely more on some of
 the elements in the view for the content. For uniformity (and to take
 full advantage of the templates), we may want to make most of the mailer
-views act like shells where we can insert a message body.  For
+views act like shells where we can insert a message body.  For
 specialized cases like invitations, we will maybe want to keep the links
 (accept/decline) in the view and not push that to the template side.
 
- A list of emails to be converted (scenarios created) follows – broken
+ A list of emails to be converted (scenarios created) follows – broken
 down by recipient and function.
 
 1.  To Admins
@@ -189,18 +189,18 @@ down by recipient and function.
         4.  Invitation Declined
 2.  To Users
     1.  Invitations  
-        1.  Invite Reviewer \* 
+        1.  Invite Reviewer \* 
         2.  Invite Editor \*
     2.  Collaborations
         1.  Create Collaboration
     3.  Discussions
         1.  User Mention
-        2.  Add Participant
+        2.  Add Participant
     4.  Paper Status Change
         1.  Notify Creator (author)
         2.  Notify Coauthor
         3.  Initial Decision
-        4.  Register Decision \* 
+        4.  Register Decision \* 
         5.  Changes for Author
 
 Appendix
@@ -250,7 +250,7 @@ Appendix
 <td><p>paper_reviewer_task.rb#invitation_invited</p></td>
 </tr>
 <tr class="even">
-<td><p> reviewer_accepted</p></td>
+<td><p> reviewer_accepted</p></td>
 <td>Invitation</td>
 <td><ul>
 <li>1</li>
@@ -272,7 +272,7 @@ Appendix
 <td><p>paper_reviewer_task.rb#invitation_accepted</p></td>
 </tr>
 <tr class="odd">
-<td><p> reviewer_declined</p></td>
+<td><p> reviewer_declined</p></td>
 <td>Invitation</td>
 <td><ul>
 <li>1</li>
@@ -291,7 +291,7 @@ Appendix
 <td><p>paper_reviewer_task.rb#invitation_declined</p></td>
 </tr>
 <tr class="even">
-<td><p>welcome_reviewer </p></td>
+<td><p>welcome_reviewer </p></td>
 <td>ReviewerReport</td>
 <td><ul>
 <li>1</li>
@@ -411,11 +411,11 @@ Appendix
 <p>ftp message</p></td>
 <td><p>Staff admins</p></td>
 <td>Aperta (billing_ftp, apex_service)
-<p> </p></td>
+<p> </p></td>
 <td><p>ftp_uploader_service.rb#notify_admin</p></td>
 </tr>
 <tr class="odd">
-<td><p>send_email </p></td>
+<td><p>send_email </p></td>
 <td><br />
 </td>
 <td><ul>
@@ -475,7 +475,7 @@ Appendix
 <td><p>collaborations_controller.rb#create</p></td>
 </tr>
 <tr class="even">
-<td><p>notify_staff_of_paper_withdrawal </p></td>
+<td><p>notify_staff_of_paper_withdrawal </p></td>
 <td><br />
 </td>
 <td><ul>
@@ -500,7 +500,7 @@ Appendix
 <td><p>papers_controller.rb#withdraw</p></td>
 </tr>
 <tr class="odd">
-<td><p> mention_collaborator</p></td>
+<td><p> mention_collaborator</p></td>
 <td><br />
 </td>
 <td><ul>
@@ -520,7 +520,7 @@ Appendix
 <td><p>comment.rb#notify_mentioned_people</p></td>
 </tr>
 <tr class="even">
-<td><p> add_participant</p></td>
+<td><p> add_participant</p></td>
 <td><br />
 </td>
 <td><ul>
@@ -540,7 +540,7 @@ Appendix
 <p>participation_factory.rb#send_notification</p></td>
 </tr>
 <tr class="odd">
-<td><p>notify_added_to_topic </p></td>
+<td><p>notify_added_to_topic </p></td>
 <td><br />
 </td>
 <td><ul>
@@ -558,7 +558,7 @@ Appendix
 <td><p>subscribers/../email_new_participant.rb#call</p></td>
 </tr>
 <tr class="even">
-<td><p> notify_mention_in_discussion</p></td>
+<td><p> notify_mention_in_discussion</p></td>
 <td><br />
 </td>
 <td><ul>
@@ -599,7 +599,7 @@ Appendix
 <td><p>subscribers/../email_creator.rb#call</p></td>
 </tr>
 <tr class="even">
-<td><p> add_editor_to_editors_discussion</p></td>
+<td><p> add_editor_to_editors_discussion</p></td>
 <td><br />
 </td>
 <td><ul>
@@ -718,7 +718,7 @@ Appendix
 <td><p>changes_for_author_task.rb#notify_changes_for_author</p></td>
 </tr>
 <tr class="even">
-<td><p> notify_changes_for_author</p></td>
+<td><p> notify_changes_for_author</p></td>
 <td><p><br />
 </p></td>
 <td><ul>
@@ -1045,5 +1045,5 @@ __value_type</p></td>
 </tbody>
 </table>
 
-**Note: **Newly-created merge fields need to be added to the file
+**Note: **Newly-created merge fields need to be added to the file
 tahi/config/letter\_templates/dummy\_data.yml

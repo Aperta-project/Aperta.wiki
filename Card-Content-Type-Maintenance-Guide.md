@@ -19,7 +19,7 @@ Remember that you'll need
 to use trang to create the card.rng file from the card.rnc.
 
 **Useful guide for relaxNG
-schema: <http://books.xmlschemata.org/relaxng/relax-PART-1.html>**  
+schema: <http://books.xmlschemata.org/relaxng/relax-PART-1.html>**  
 2. If you're making a new content type, you'll need to update the
 validation information  
 for the card content value types in app/models/card\_content.rb; check

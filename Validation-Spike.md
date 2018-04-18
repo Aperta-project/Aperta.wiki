@@ -3,7 +3,7 @@
 ## Data integrity validations
 
 -   Use database constraints to ensure database integrity. e.g. ensuring
-    that foreign keys are not `NULL`
+    that foreign keys are not `NULL`
 -   Use rails validations to enforce validations that cannot be enforced
     as db constraints but are essential to the integrity of data. E.g.
     ensure that a previously decided decision is not changed
@@ -53,7 +53,7 @@ associated data models, e.g. authors, attachments, etc.
     -   registering a decision
 -   These validations, when performed, should not prevent saving data in
     the database, except insofar as they prevent a state change for the
-    gate, e.g. a change from `completed: false` to `completed: true` in
+    gate, e.g. a change from `completed: false` to `completed: true` in
     the database
 -   In other words, we need to allow the user to save “unready” data but
     be prevented from marking a card complete

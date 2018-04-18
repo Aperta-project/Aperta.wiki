@@ -1,6 +1,6 @@
 # Feature Spec Speedup Spike
 
-for <https://jira.plos.org/jira/browse/APERTA-11323>
+for <https://jira.plos.org/jira/browse/APERTA-11323>
 
   
 
@@ -61,7 +61,7 @@ creating is a can of worms of its own.
 
 Browser time
 
--   Put google tags behind env flag
+-   Put google tags behind env flag
 -   Run headless (~2s), up to developer taste (can't see whats going on,
     but I usually rerun the test after the first failure. maybe behind
     flag?)

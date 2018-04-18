@@ -20,16 +20,16 @@ What's actually happening?
     the name of the action and the resource ('edit', and a paper in this
     case)
 2.  The 'can' service looks for a Permission record in the store based
-    on the name of the resource.  If it doesn't find one locally it
+    on the name of the resource.  If it doesn't find one locally it
     makes a request  
-    to the rails api (see the PermissionsController).  
-3.  The PermissionsController uses the [Roles and
-    Permissions](Roles_and_Permissions) system to build up a list of
+    to the rails api (see the PermissionsController).  
+3.  The PermissionsController uses the [Roles and
+    Permissions](Roles_and_Permissions) system to build up a list of
     things the current user can do for the given resource, and returns
     it as a Permission record to the client.
 4.  Once we pull down a Permission it stays in the store so we don't
     have to make a new request for each 'can' check
-5.  The 'can' service returns the new Ability with its permissions set. 
+5.  The 'can' service returns the new Ability with its permissions set. 
 
 <table>
 <colgroup>

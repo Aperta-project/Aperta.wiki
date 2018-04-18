@@ -29,22 +29,22 @@ coherent data model piece by piece.
 # What I did
 
 I created a testbed rails application with the data models we can
-use. <https://github.com/Tahi-project/versioning-spike>
+use. <https://github.com/Tahi-project/versioning-spike>
 
 The idea is to have a one-to-many relationship between a paper and its
-versions. A row in the `versions` table represents one and only one
-version, and each version is represented by one row in the `versions`
+versions. A row in the `versions` table represents one and only one
+version, and each version is represented by one row in the `versions`
 table. This table can be used to pull together all the information about
-a version by relations with the `versions` table.
+a version by relations with the `versions` table.
 
 We can then use a many-to-many or many-to-one intermediary model between
-this `versions` model and anything we want to version.
+this `versions` model and anything we want to version.
 
 # Model notes
 
 -   Guidelines for database design
     -   If the thing (some piece of information about a paper) never
-        changes, add a row to the `papers` table (e.g. creator). 
+        changes, add a row to the `papers` table (e.g. creator). 
     -   If there can be multiple things on a given version, e.g.
         answers, create a join table from version to answers to
         represent a many-to-many relationship  
@@ -60,9 +60,9 @@ this `versions` model and anything we want to version.
         (better names requested) integer column
         -   When a new version is created, we simply copy the latest
             sub\_version over to the new version and give
-            it `sub_version: 1`
+            it `sub_version: 1`
         -   Each additional uploaded docx has an
-            incremented `sub_version` column
+            incremented `sub_version` column
         -   This allows us to save all attachments uploaded, associate
             them with a version and start new versions with the a good
             starting point
@@ -98,7 +98,7 @@ To edit a deduplicated versioned has-many thing:
         this things id)
         -   Modify the thing table
 
-To find an articles deduplicated versioned has-many thing for a given
+To find an articles deduplicated versioned has-many thing for a given
 version:
 
 -   Query version join where version\_id == the version you want

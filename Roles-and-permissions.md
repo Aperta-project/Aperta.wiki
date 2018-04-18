@@ -1,6 +1,6 @@
 # Roles and Permissons
 
-[Original presentation](attachments/42568049.pdf) - Slide deck
+[Original presentation](attachments/42568049.pdf) - Slide deck
 for communicating the original architecture design.
 
 # Overview
@@ -319,9 +319,9 @@ must match in order for the permission to apply.
 As an example, say we wanted to implement a filter that the permission
 applied only to tasks that are not "completed".
 
-As a first step, we would add a new `required_task_incomplete` boolean
-column to the permissions table. This would be set to `true` if the
-permission applied only to incomplete tasks, or `false` otherwise.
+As a first step, we would add a new `required_task_incomplete` boolean
+column to the permissions table. This would be set to `true` if the
+permission applied only to incomplete tasks, or `false` otherwise.
 
 ```ruby
   config.filter(Task, :required_task_incomplete) do |query, column, table|
@@ -333,7 +333,7 @@ A configuration block is passed three parameters: the query that is
 currently being constructed to find permissions, the column on the
 permissions table (and its value), in this case
 `permissions.required_task_incomplete`, and the table for the targeted
-permission object (in this case `tasks`).
+permission object (in this case `tasks`).
 
 This system should allow a sufficient level of flexibility to replace
 some existing custom filtering, and provide an entry point for other

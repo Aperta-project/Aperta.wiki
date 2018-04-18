@@ -2,7 +2,7 @@
 
 This is a simplified representation of models germane to Card Config.
 
-The image below was created with the [rails-erd
+The image below was created with the [rails-erd
 gem](http://voormedia.github.io/rails-erd/customise.html) on 2017/12/18
 via the following command:
 

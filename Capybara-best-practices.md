@@ -17,9 +17,9 @@ task. But I think there's a middle ground where we can use each spec to
 test a set of related features without having overly long and
 complicated specs.
 
-#### Use `let!` not `let` when creating necessary database objects
+#### Use `let!` not `let` when creating necessary database objects
 
-The way that `let` works in rspec means that the code between the braces
+The way that `let` works in rspec means that the code between the braces
 is not evaluated until it is first referred to. Usually, this works
 well, but consider the following test:
 
@@ -47,27 +47,27 @@ end
 ```
 
 
-The `paper` defined on line 6 will not be evaluated (and inserted into
-the database) until the `expect` on line 18. At this point, Firefox is
+The `paper` defined on line 6 will not be evaluated (and inserted into
+the database) until the `expect` on line 18. At this point, Firefox is
 already viewing the page. The test will fail.
 
-Changing `let` on line 6 to `let!` will correct the issue by eagerly
+Changing `let` on line 6 to `let!` will correct the issue by eagerly
 evaluating, and inserting into the database, the paper at that point.
 Note that the user will be evaled (and created) first at line 9, because
 the paper is eagerly evaled and the user is required by the paper. It is
-best to only use `let!` where necessary and let rspec handle evaluation
+best to only use `let!` where necessary and let rspec handle evaluation
 otherwise.
 
-#### Understand `before` and `after` precedence
+#### Understand `before` and `after` precedence
 
-Rspec allows you to define `before` and `after` blocks which run before
+Rspec allows you to define `before` and `after` blocks which run before
 and after tests. It is important to understand the order in which these
 are run.
 
-The canonical before/after block types are `:context` (also known
-as `:all`) and `:example` (a/k/a `:each`). If you do not specify
-which, `:example` is the default. They are run in the
-order `:context`, `:example` and if nested, the most specific one is run
+The canonical before/after block types are `:context` (also known
+as `:all`) and `:example` (a/k/a `:each`). If you do not specify
+which, `:example` is the default. They are run in the
+order `:context`, `:example` and if nested, the most specific one is run
 last.
 
 Consider the following code:
@@ -107,10 +107,10 @@ user is not assigned to have a reviewer role until after the page is
 displayed (on line 9). The most nested before block (starting on line
 19) is run last.
 
-A solution to this is to move the `visit '/'` code explicitly into
-each `it` block.
+A solution to this is to move the `visit '/'` code explicitly into
+each `it` block.
 
-Another solution would be to override the `user` binding in the second
+Another solution would be to override the `user` binding in the second
 context block as` `
 
 ```ruby
@@ -122,13 +122,13 @@ end
 ```
 
 This will work because user is evaled inside the top level `before`
-block, ensuring that the user is assigned to the role **before** the
+block, ensuring that the user is assigned to the role **before** the
 home page is rendered.
 
-#### Use `login_as` only once per spec file
+#### Use `login_as` only once per spec file
 
 login\_as's behaviour when used multiple times (e.g. in parent and
-child before blocks is not defined). For instance, the following code
+child before blocks is not defined). For instance, the following code
 will fail:
 
 
@@ -169,10 +169,10 @@ feature 'login as', js: true do
 end
 ```
 
-This will call `login_as` multiple times in the test to see if the
+This will call `login_as` multiple times in the test to see if the
 reviewer is logged in and will fail.
 
-Instead, use `login_as` only once and use rspecs let binding overriding
+Instead, use `login_as` only once and use rspecs let binding overriding
 to set a user. For example:
 
 ```ruby

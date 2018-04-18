@@ -15,7 +15,7 @@ it.
     document](#DevelopmentPolicies-Howtousethisdocument)
 -   [Our Problems](#DevelopmentPolicies-OurProblems)
     -   [Our code is complex](#DevelopmentPolicies-Ourcodeiscomplex)
-        -   [Use the Faraday HTTP
+        -   [Use the Faraday HTTP
             library](#DevelopmentPolicies-UsetheFaradayHTTPlibrary)
         -   [Use the same library everyone else is
             using](#DevelopmentPolicies-Usethesamelibraryeveryoneelseisusing)
@@ -46,7 +46,7 @@ it.
 
 ## Our code is complex
 
-### Use the Faraday HTTP library
+### Use the Faraday HTTP library
 
 We have a number of other HTTP libraries available in Tahi (by
 historical accident). Please use Faraday for new code, and consider
@@ -90,8 +90,8 @@ By using constraints and validations to reduce the number of valid
 combinations of data that are possible, we can both reduce the number of
 code paths and also reduce the possibility of errors that arise from
 having missing data. It's much easier to write code if we can assume
-that every `foo` has one and only one `bar_id` and that there exists
-a `Bar` that has that id.
+that every `foo` has one and only one `bar_id` and that there exists
+a `Bar` that has that id.
 
 ### Database Migrations
 
@@ -101,10 +101,10 @@ a `Bar` that has that id.
     add a check to our PR template.
 2.  Enforce database constraints whenever possible. For example:
     1.  If a null value doesn't make sense, we should make the
-        column `null: false`
-    2.  If the column is a FK, you should use `add_reference`
+        column `null: false`
+    2.  If the column is a FK, you should use `add_reference`
     3.  If certain combinations of data should be unique, e.g. there
-        should only be row per `version`, `paper_id` combination, you
+        should only be row per `version`, `paper_id` combination, you
         should enforce a unique index
 
 ### Use transactions

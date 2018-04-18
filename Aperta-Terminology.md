@@ -9,7 +9,7 @@ specialized terms that can be confusing. This is intended as a place to
 pick up some of that vocabulary, to reduce onboarding time. The PLOS
 documentation and training team is also working on an [official PLOS
 glossary](https://developer.plos.org/confluence/pages/viewpage.action?title=Aperta+Glossary&spaceKey=CXPDT),
-which may also be a useful resource when onboarding. 
+which may also be a useful resource when onboarding. 
 
 Please add to, edit, and enhance this list!
 

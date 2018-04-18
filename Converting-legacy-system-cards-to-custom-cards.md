@@ -8,7 +8,7 @@
 -   Load production data:
     -   rake db:import\_remote
 -   Create a new config file and database migration for the custom card:
-     
+     
     -   rails generate custom\_card:configuration "Title of New Card"
         "TahiStandardTasks::ClassNameOfOldTask"
 -   Edit the newly generated configuration file (found in
@@ -69,7 +69,7 @@ end
 
 Note that it explicitly invokes the card loader, which will add the card
 defined by the XML in the second file, before using
-the CustomCard::Migrator class to migrating legacy answers and tasks to
+the CustomCard::Migrator class to migrating legacy answers and tasks to
 point to the new card.
 
 The second file,
@@ -234,9 +234,9 @@ version, where system cards always have version 1.
 Card versions have card contents, which represent the questions to be
 presented to whoever is editing the task. The "ident" field of a
 CardContent record should be unique (not used in other cards, but
-they **should** be used in other versions of the same card), and they
+they **should** be used in other versions of the same card), and they
 are used later in the paper stream. Answers corresponding to the ident
-below, "competing\_interests–statement", are queried for by the
+below, "competing\_interests–statement", are queried for by the
 typesetter export process, for example.
 
     [3] pry(main)> contents = version.card_contents; contents.count
@@ -278,7 +278,7 @@ squash nils like so:
   
 
     [5] pry(main)> contents.pluck(:ident).compact
-    => ["competing_interests--has_competing_interests", "competing_interests–statement"]
+    => ["competing_interests--has_competing_interests", "competing_interests–statement"]
 
 When a paper is submitted, tasks get snapshotted with a hash containing
 card contents and their corresponding answers. This is used in the

@@ -8,12 +8,12 @@ Currently the following letter template variables are defined:
 \[LAST NAME\] =&gt; the paper creator's last name  
 \[YOUR NAME\] =&gt; current user's full name
 
- 
+ 
 
 If these items are not populated an empty string will be inserted into
 the template.
 
- 
+ 
 
 Any other \[WORD\] sequence will have to be manually replaced by a staff
 member.

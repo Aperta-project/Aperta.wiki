@@ -28,7 +28,7 @@ You will arrive on the email template form as shown below:
 
 ### Formatting Content
 
-Like many emails, the emails from Aperta are marked up with HTML.  Most
+Like many emails, the emails from Aperta are marked up with HTML.  Most
 email readers strip many HTML tags from incoming email so it is best to
 use simple HTML tags to give recipients a consistent experience. Simple,
 commonly-used HTML tags include:
@@ -43,7 +43,7 @@ creates a new line
 
 &lt;strong&gt;&lt;/strong&gt; -
 [strong](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong)
-- renders content in **bold**
+- renders content in **bold**
 
 &lt;em&gt;&lt;/em&gt; -
 [emphasis](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/em)
@@ -57,46 +57,46 @@ creates a new line
 
 Emails can be marked up with merge fields, which are placeholders for
 relevant data. For example, the paper title is often relevant. An email
-template that contains *{{ manuscript.title }}*, when rendered, replaces
-this merge field with the actual paper title. Merge fields are always
-wrapped in double curly braces: *{{ example }}*
+template that contains *{{ manuscript.title }}*, when rendered, replaces
+this merge field with the actual paper title. Merge fields are always
+wrapped in double curly braces: *{{ example }}*
 
 When editing an email template the available merge fields are listed to
 the right of the form. It is a reference that you can copy and paste
 into the email template.
 
 Some merge fields represent not a single value but a list, such as the
-editors on a paper.  You might insert all editor names, for example, by
+editors on a paper.  You might insert all editor names, for example, by
 "looping" over the editors:
 
 {% for academic\_editor in manuscript.academic\_editors %}  
-  You can email {{ academic\_editor.first\_name }} {{
-academic\_editor.last\_name }}   
-  at {{ academic\_editor.email }}  
+  You can email {{ academic\_editor.first\_name }} {{
+academic\_editor.last\_name }}   
+  at {{ academic\_editor.email }}  
 {% endfor %}
 
-To show content when a condition is met, use *{% if %}* tags:
+To show content when a condition is met, use *{% if %}* tags:
 
 {% if manuscript.title %}  
-  {{ manuscript.title }}  
+  {{ manuscript.title }}  
 {% endif %}
 
-To show alternate content, use the *{% else %}* tag:
+To show alternate content, use the *{% else %}* tag:
 
 {% if manuscript.editor %}  
-  {{
-manuscript.editor.first\_name }} {{ manuscript.editor.last\_name }}  
+  {{
+manuscript.editor.first\_name }} {{ manuscript.editor.last\_name }}  
 {% else %}  
-  \[EDITOR NAME HERE\]  
+  \[EDITOR NAME HERE\]  
   
-  \[EDITOR TITLE HERE\]  
+  \[EDITOR TITLE HERE\]  
   
 {% endif %}
 
 The templating technology that we use is called Liquid and it has more
 tags. If you are comfortable with email templating you can view the
 Liquid
-documentation [here](https://shopify.github.io/liquid/basics/introduction/).
+documentation [here](https://shopify.github.io/liquid/basics/introduction/).
 
 ### Downstream Usage of Email Templates
 
