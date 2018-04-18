@@ -1,4 +1,4 @@
-## Non-data migrations
+## DDL (Non-data) migrations
 
 We use [standard](http://edgeguides.rubyonrails.org/active_record_migrations.html) rails migrations. We load from `db/schema.rb` when setting up a new database.
 
