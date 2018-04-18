@@ -88,7 +88,7 @@ will keep their (older) version of the Card.
 <caption> </caption>
 <tbody>
 <tr class="odd">
-<td><img src="attachments/55545034.png" class="gliffy-macro-image" /></td>
+<td><img src="attachments/55545038.png" class="gliffy-macro-image" /></td>
 </tr>
 </tbody>
 </table></td>
@@ -148,4 +148,4 @@ Versioning.png](attachments/55545038.png) (image/png)
 [Card
 Versioning](attachments/55545033) (application/gliffy+json)  
 [Card
-Versioning.png](attachments/55545034.png) (image/png)  
+Versioning.png](attachments/55545038.png) (image/png)  
