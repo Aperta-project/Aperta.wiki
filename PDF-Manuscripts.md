@@ -25,9 +25,9 @@ when the journal enables PDF uploads.
 
 [![](rest/documentConversion/latest/conversion/thumbnail/55543501/1)](/confluence/download/attachments/55543500/pdfmanuscripterd.pdf?version=1&modificationDate=1512414320000&api=v2)
 
-Starting at the top of Figure [pdfmanuscripterd](#){.unresolved},
+Starting at the top of Figure pdfmanuscripterd ,
 `Journal` appears first. Each `Journal` has it's own setting enabling a
-PDF upload. Listing [journalschema](#){.unresolved} shows an abbreviated
+PDF upload. Listing journalschema  shows an abbreviated
 schema for `Journal` with the `pdf_allowed` boolean. Any given journal
 also can hold custom css for pdf display. The default is to *not* allow
 a PDF submission. New journals will need to set this appropriately.
@@ -41,7 +41,7 @@ create_table "journals", force: :cascade do |t|
 end
 ```
 
-Moving to the next model in Figure [pdfmanuscripterd](#){.unresolved},
+Moving to the next model in Figure pdfmanuscripterd ,
 we arrive at `Paper`. It is the parent, or owner, of any attachments. A
 manuscript is such an attachment being of the type
 `ManuscriptAttachment`. `Paper` comes into play by updating the body
@@ -72,7 +72,7 @@ of the files (PDF and source) to the exported zip file.
 
 Aperta has pieces in place to convert documents into PDFs. The
 `PaperConverters` module handles these transformations. Table
-[conversions](#){.unresolved} shows the main transformations available.
+conversions  shows the main transformations available.
 
 | Source Type | Output Requested        | Converter                          |
 |-------------|-------------------------|------------------------------------|
@@ -99,7 +99,7 @@ the router. This is the export PDF which gets packaged up for Apex.
 This is a manual step taken on by a developer. There is no setting on
 the administration section of Aperta to turn this on, so someone must
 use the console. The following command in Listing
-[pdfallowed](#){.unresolved} will make the necessary journal setting.
+pdfallowed  will make the necessary journal setting.
 
 ```ruby
 Journal.find(id).update(pdf_allowed: true)
@@ -155,7 +155,7 @@ libraries for the client.
 ## Uploading
 
 For submissions to journals with PDF upload enabled, an author sees the
-intial prompt in Figure [uploadpdf](#){.unresolved}. The text under the
+intial prompt in Figure uploadpdf . The text under the
 button changes to only list the Microsoft Word formats if PDF upload is
 disabled.
 
@@ -163,7 +163,7 @@ disabled.
 
 After the inital upload, every subsequent submission requires the author
 to complete the **Upload Manuscript** task. Figure
-[upload](#){.unresolved} shows the task for PDF submissions. There is
+upload  shows the task for PDF submissions. There is
 the normal file uploaded for the manuscript and then a secondary one for
 the source file.
 
@@ -171,8 +171,8 @@ the source file.
 
 ![](attachments/55543500/55543504.png)
 
-Contrast Figure [upload](#){.unresolved} with Figure
-[uploaddocx](#){.unresolved}. In the latter, there is no extra uploader
+Contrast Figure upload  with Figure
+uploaddocx . In the latter, there is no extra uploader
 for a source file. We can tell PDFs are permissable by the upload
 instructions. If the authors swaps out the manuscript for a PDF version,
 the task will again ask for the source.
@@ -187,7 +187,7 @@ intended to package up all of the assets for a \\LaTeX submission.
 The attached source file is enforced by task validation. If an author
 tries to finish the task without uploading all relevant files it will
 show some errors for the user to fix. Figure
-[uploadfail](#){.unresolved} has an example of these failures.
+uploadfail  has an example of these failures.
 
   
 
@@ -196,7 +196,7 @@ show some errors for the user to fix. Figure
 ## Versions
 
 When using PDFs, Aperta does not provide the ability to see differences
-in the body between versions. Figure [pdfdiff](#){.unresolved}
+in the body between versions. Figure pdfdiff 
 illustrates the warning displayed for the user.
 
   
@@ -205,20 +205,20 @@ illustrates the warning displayed for the user.
 
 The meta-data associated with a manuscript will still show any changes
 in the right pane. Notice too that the files in Figure
-[pdfdiff](#){.unresolved} indicate that they are PDFs.
+pdfdiff  indicate that they are PDFs.
 
 ## Downloads
 
 For the manuscript downloads, PDF files are generated from submitted
 `.docx` files. However, when a user submits a PDF, the uploaded PDF can
 be provided directly. This is what happens in the **Downloads** section
-of the interface in Figure [downloads](#){.unresolved}.
+of the interface in Figure downloads .
 
   
 
 ![](attachments/55543500/55543507.png)
 
-Each submission in Figure [downloads](#){.unresolved} has a PDF version.
+Each submission in Figure downloads  has a PDF version.
 It's easy to see that the 0.0 version had *only* a PDF since no Word
 format is listed.
 
@@ -267,7 +267,7 @@ techniques used in this document.
 
 ## ERD Generation
 
-Listing [papererd](#){.unresolved} shows the code to generate the ERD
+Listing papererd  shows the code to generate the ERD
 diagram. Note that this requires the installation of the
 [rails-erd](https://github.com/voormedia/rails-erd) gem.
 

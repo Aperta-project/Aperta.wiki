@@ -9,7 +9,7 @@ the types of material under review.
 
 # Models
 
-In Figure [rrerd](#){.unresolved}, we see the relevant models
+In Figure rrerd , we see the relevant models
 interacting with the reviewer reporting system. Starting with
 `Invitation`, the system adds reviewers to a manuscript with a
 `ReviewerReportTask` assigned to them. After submitting a
@@ -31,11 +31,11 @@ the implementation.
 
 ![](attachments/55543510/55543512.png)
 
-In Figure [ism](#){.unresolved}, we find the state machine for
+In Figure ism , we find the state machine for
 `Invitation`. Although it isn't called out specifically, `accepted` is
 the desired end state.
 
-Table [invitation](#){.unresolved} shows a summary of the states and
+Table invitation  shows a summary of the states and
 their meaning. Remember that each state is per *invitation* sent.
 
 <table>
@@ -81,7 +81,7 @@ their meaning. Remember that each state is per *invitation* sent.
 
 ![](attachments/55543510/55543514.png)
 
-The screenshot in Figure [ilist1](#){.unresolved} shows the states of
+The screenshot in Figure ilist1  shows the states of
 invitees in the **Invite Reviewers** card. The following sections touch
 on each of the states represented.
 
@@ -91,7 +91,7 @@ The pending state is the initial state for an invitation that is not yet
 sent. The **Invite Reviewers Task** lets a staff user create, organize,
 edit and send invitations.
 
-Figure [ilist1](#){.unresolved} shows a pending invitation. Because the
+Figure ilist1  shows a pending invitation. Because the
 staff can accept invitations on a user's behalf, it has the *accepted
 by* information in the row.
 
@@ -102,7 +102,7 @@ the *invited* state. From there, it can go to `Accepted`, `Declined` or
 `Rescinded`.
 
 The status of *Invited* shows up on the invitations in Figure
-[ilist1](#){.unresolved}.
+ilist1 .
 
 ### Accepted
 
@@ -139,19 +139,19 @@ any given manuscript, there will be many reports over the lifetime.
 
 ![](attachments/55543510/55543515.png)
 
-Figure [rraasm](#){.unresolved} shows how a `ReviewerReport` moves
+Figure rraasm  shows how a `ReviewerReport` moves
 through its states. Some of these details stem from the mechanics of
 creating reports (Section Creation of Reviewer Reports).
 
 Basically, there are the three states for most reports. The first is
 when an invitation remains unaccepted. The invitation can be in any of
-the pre-acceptance states in Figure [ism](#){.unresolved}.
+the pre-acceptance states in Figure ism .
 
 Once the users accepts a corresponding invitation, the reviewer report
 moves to the `review_pending` state. It's here that the reviewer has
 control of the next state transition. He or she fills out the feedback
 forms and then has the opportunity to *submit* the review. Figure
-[feedback\_form](#){.unresolved} shows and example feedback form.
+feedback\_form  shows and example feedback form.
 
   
 
@@ -171,7 +171,7 @@ From here, it shows up for use next by the `Decision` model in Section
 
 The completion of a review also shows up in the workflow state with a
 green check-mark as shown in Figure
-[workflow\_completed](#){.unresolved}.
+workflow\_completed .
 
   
 
@@ -181,7 +181,7 @@ Besides the current state of a review, there is also the possiblility to
 have a *dash* instead of a checkmark. This indicates that the reviewer
 has not accepted an invitation. These only show up after a user has
 accepted a review in a prior decision. Figure
-[workflow\_status](#){.unresolved} shows these states.
+workflow\_status  shows these states.
 
 ### Current and Past Status
 
@@ -198,7 +198,7 @@ reviewer involvement captured for earlier manuscript versions.
 
 ![](attachments/55543510/55543535.png)
 
-Figure [status\_and\_history](#){.unresolved} shows the current status
+Figure status\_and\_history  shows the current status
 and a brief history list. Note that the history of a reviewer reports
 begins with the first report created (invitation accepted). This means
 the user's history could start with a later manuscript version than the
@@ -228,7 +228,7 @@ per-round basis.
 When making a decision on a paper, the staff will have to select an
 email template to send to the authors. Some of the available templates
 will insert the reviewer reports in the email body. Figure
-[decision](#){.unresolved} illustrates an example email with reviewer
+decision  illustrates an example email with reviewer
 feedback.
 
 # Interactions
@@ -255,7 +255,7 @@ Once the reviewer accepts the invitation, the task comes into existence.
 
 ![](attachments/55543510/55543532.png)
 
-Figure [confirmation](#){.unresolved} shows the confirmation dialog
+Figure confirmation  shows the confirmation dialog
 presented when completing a review. After this point, the answers given
 become permanent. A reviewer must be sure to make the review complete.
 
@@ -277,7 +277,7 @@ future use.
 To anonymize the reviewers' names, we assign reviewer numbers. These are
 per reviewer per paper. This means that the numbers for any given
 reviewer persist between decisions. Figure
-[numberingmodels](#){.unresolved} shows the relationship to the
+numberingmodels  shows the relationship to the
 `ReviewerNumber` model. It basically holds the number for each paper and
 has some convience methods for assigning the numbers.
 
@@ -299,7 +299,7 @@ creates a new reviewer report and the old one stays in its final state.
 
 This means that the historical record could have reports in any of the
 available `ReviewerReport` states displayed in Figure
-[rraasm](#){.unresolved}.
+rraasm .
 
 ## Automated Chasing
 
@@ -314,7 +314,7 @@ the feedback form.
 ![](attachments/55543510/55543533.png)
 
 The due-date is present on the `ReviewerReportTask` in Figure
-[chasingstatus](#){.unresolved}. This is an administrator view so we
+chasingstatus . This is an administrator view so we
 also see the **Change due date** button as well as the toggles for the
 automated reminders.
 
@@ -394,7 +394,7 @@ for this report. These details follow.
 To generate the ERDs, I used the
 [rails-erd](https://github.com/voormedia/rails-erd) gem. The
 installation is easy. Add it to the `Gemfile` and run. The command line
-I used for the diagrams above is in Listing [erdrun](#){.unresolved}.
+I used for the diagrams above is in Listing erdrun .
 
 ```bash
 rake erd only="Invitation,ReviewerReport,Task,Decision,Answer" filename="reviewerreporterd" filetype="pdf" title=false
@@ -402,7 +402,7 @@ rake erd only="Invitation,ReviewerReport,Task,Decision,Answer" filename="reviewe
 
 The other ERD highlights how `ReviewerNumber` plays with the other
 classes. The command line for this is in Listing
-[numberingerd](#){.unresolved}.
+numberingerd .
 
 ```bash
 rake erd only="User,Paper,ReviewerReport,Task,ReviewerNumber" filename="reviewernumbererd" filetype="pdf" title=false inheritance=true
@@ -415,7 +415,7 @@ These commands generate PDFs of the diagrams you see earlier.
 To produce the AASM diagrams, I installed the
 [graphviz\_aasm](https://github.com/romatr/graphviz_aasm) gem. Then, on
 the command line, you can just type in a command line specifying the
-models you need as shown in Listing [aasmrun](#){.unresolved}.
+models you need as shown in Listing aasmrun .
 
 ```bash
 rake aasm:draw CLASS=ReviewerReport,Invitation

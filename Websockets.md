@@ -21,7 +21,7 @@ When a resource is updated on the server (either from a client request
 or from a background job), the server sends a notification to other
 clients with the id and type of that resource. If another client is
 interested, it makes a normal HTTP request to get the updated resource
-from the server. Figure [event\_stream\_overview](#){.unresolved} is a
+from the server. Figure event\_stream\_overview  is a
 sequence diagram of the system as a whole.
 
 Technically,
@@ -58,7 +58,7 @@ Events are broadcast to the client in background jobs managed by
 [Sidekiq](https://github.com/mperham/sidekiq). The system uses the
 [Pusher](https://github.com/pusher/pusher-http-ruby) gem to do the
 actual streaming to the client. Figure
-[event\_stream\_server](#){.unresolved} is a sequence diagram of the
+event\_stream\_server  is a sequence diagram of the
 basic event stream flow on the server.
 
   
@@ -76,7 +76,7 @@ the `subscriptions.rb` initializer.
 
 The entire list of registered subscribers can be printed out using the
 `subscriptions` rake task. See Example
-[rake\_subscriptions](#){.unresolved} in the Appendix
+rake\_subscriptions  in the Appendix
 
 ### Channels
 
@@ -146,7 +146,7 @@ implementation. The **Application Route** listens to the *system* and
 *user* channels. When a user navigates to a given paper, the route for
 that paper will start listening to the Pusher channel for that paper
 until the user navigates away. Figure
-[event\_stream\_client](#){.unresolved} is a sequence diagram of the
+event\_stream\_client  is a sequence diagram of the
 basic event stream flow on the client.
 
   

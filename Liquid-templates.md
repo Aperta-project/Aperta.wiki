@@ -37,7 +37,7 @@ specify a template and pass in the data bindings to generate results.
 
 The models involved in templating fall into these categories: contexts
 (Section \* Contexts), scenarios (section \* Scenarios), base email
-templates, and serializers. Figure [fulldiagram](#){.unresolved} shows
+templates, and serializers. Figure fulldiagram shows
 their fields and interactions.
 
 The contexts and scenarios are similar and define the merge fields for
@@ -91,7 +91,7 @@ class JournalContext < TemplateContext
 end
 ```
 
-Listing [journalcontext](#){.unresolved} shows the implementation for
+Listing journalcontext  shows the implementation for
 `JournalContext`. The `whitelist` helper explicitly states the fields
 available to the template.
 
@@ -109,7 +109,7 @@ class PaperScenario < TemplateContext
 end
 ```
 
-Listing [paperscenario](#){.unresolved} shows the `PaperScenario`
+Listing paperscenario  shows the `PaperScenario`
 implementation. This scenario has just two basic fields: `journal` and
 `manuscript`. Thanks to the helpers provided by `TemplateContext`, the
 class definition is terse and readable. The base object, a paper in this
@@ -155,7 +155,7 @@ end
 ```
 
 For more complex object traversal the helpers allow the source field
-some verbosity. Listing [invitationscenario](#){.unresolved} shows how
+some verbosity. Listing invitationscenario  shows how
 to get to a deeply nested object.
 
 The `journal` goes from `object` (`Invitation` in this case) to `paper`
@@ -194,14 +194,14 @@ specifiy an array return value.
 19  end
 ```
 
-In line line (authors) of Listing [papercontext](#){.unresolved} there
+In line line (authors) of Listing papercontext  there
 is a `subcontexts` definition for `authors`. The underlying object has a
 field of the same name. And the `type` is set to be `author` so that the
 returned list is wrapped correctly.
 
 #### Functions as fields
 
-Line (editorfn) of Listing [papercontext](#){.unresolved} also shows how
+Line (editorfn) of Listing papercontext  also shows how
 to use functions to define merge fields. The `editor` field is only
 filled in (and wrapped) if the handling editors list is not empty.
 
@@ -211,7 +211,7 @@ underlying system know of the field type.
 ## `LetterTemplate`
 
 The letter template is the actual template to render for the emails.
-Figure [lettertemplate](#){.unresolved} shows the class diagram.
+Figure lettertemplate  shows the class diagram.
 
 file
 
@@ -236,7 +236,7 @@ models that require this persistence (e.g. `Invitations`).
 
 To facilitate the list of available merge fields, a helper class called
 `MergeField` provides an interface. This helper, shown in Figure
-[mergefield](#){.unresolved}, has three small bits of functionality.
+mergefield , has three small bits of functionality.
 
   
 
@@ -275,7 +275,7 @@ walk-through. The act of registering a decision is a prime example.
 
 [![](rest/documentConversion/latest/conversion/thumbnail/55543559/1)](/confluence/download/attachments/55543548/serializer.pdf?version=1&modificationDate=1512416072000&api=v2)
 
-Figure [serializer](#){.unresolved} lists the rendering steps for
+Figure serializer  lists the rendering steps for
 registering a decision. Starting from the `LetterTemplate` in the
 database, Aperta grabs the relevant template(s). The
 `RegisterDecisionTaskSerializer` uses the `RegisterDecisionScenario` to
@@ -284,7 +284,7 @@ render the relevant templates on the fly to the client.
 The client receives letters with the data filled in according to the
 template. At this point, the user chooses the correct letter template
 and customizes as needed for the given manuscript. Figure
-[rendered\_template](#){.unresolved} illustrates a rendered template.
+rendered\_template  illustrates a rendered template.
 
   
 
@@ -299,7 +299,7 @@ packing and sending to the front end.
 
 An administrator can see the list of email templates on the **Emails**
 tab in the journal administration section. Figure
-[templatelist](#){.unresolved} shows the current list. Each template
+templatelist  shows the current list. Each template
 will have a name and a subject. It isn't clear on the list, but each
 template also has an associated scenario for which it is valid.
 
@@ -308,8 +308,8 @@ template also has an associated scenario for which it is valid.
 ![](attachments/55543548/55543549.png)
 
 Edit any of the existing templates with the links off to the right of
-Figure [templatelist](#){.unresolved}. The template editor in Figure
-[edittemplate](#){.unresolved} allows administrators to add the correct
+Figure templatelist . The template editor in Figure
+edittemplate  allows administrators to add the correct
 subject, CC, BCC and body content. Any of these can use the merge fields
 in the helper box off to the right.
 
@@ -322,7 +322,7 @@ system maintains full control over where the emails go.
 ![](attachments/55543548/55543551.png)
 
 When editing, a list of merge fields for the associated scenario appears
-on the page. Figure [templatemergefields](#){.unresolved} shows this
+on the page. Figure templatemergefields  shows this
 list. These cut-and-paste items can drop easily into the body content.
 Note the for list items, this cheat sheet even has the `for`-loops
 spelled out.
@@ -332,8 +332,8 @@ file
 ![](attachments/55543548/55543553.png)
 
 To create a new template, simply press the big blue button in Figure
-[templatelist](#){.unresolved} and you will be met with Figure
-[newtemplate](#){.unresolved}. After suppling a name and scenario the
+templatelist  and you will be met with Figure
+newtemplate . After suppling a name and scenario the
 same edit screen will appear to complete the template.
 
   
@@ -349,7 +349,7 @@ experience shine.
 
 ## Template Administration
 
-The template list in Figure [templatelist](#){.unresolved} has some
+The template list in Figure templatelist  has some
 deficiencies. First, there is no way to delete a template. Enabling this
 power requires some thought to avoid easy data loss, but it seems to be
 a necessity as the system evolves.
@@ -404,7 +404,7 @@ diagrams for this report. These details follow.
 
 ## Sequence Diagrams
 
-Listing [serializer](#){.unresolved} generates the sequence diagram to
+Listing serializer  generates the sequence diagram to
 illustrate an example rendering workflow.
 
 Error rendering macro 'code': Invalid value specified for parameter
@@ -422,7 +422,7 @@ Error rendering macro 'code': Invalid value specified for parameter
 
 A new rake task, `reports:make_letter_template_scenario_diagrams`,
 generates graphviz output illustrating the connections between scenarios
-and contexts. Listing [rakedot](#){.unresolved} shows how to make your
+and contexts. Listing rakedot  shows how to make your
 own.
 
 ```bash
@@ -435,14 +435,14 @@ To generate the ERDs, I used the
 [rails-erd](https://github.com/voormedia/rails-erd) gem. The
 installation is easy. Add it to the `Gemfile` and run. The command line
 I used for the `LetterTemplate` diagram above is in Listing
-[lettertemplate](#){.unresolved}.
+lettertemplate .
 
 ```bash
 rake erd only="LetterTemplate" filename="lettertemplateerd" filetype="pdf" title=false
 ```
 
 The `MergeField` diagram consists of a dot-style description of the
-class. Listing [mfdiagram](#){.unresolved} shows the code to generate
+class. Listing mfdiagram  shows the code to generate
 this diagram.
 
 Error rendering macro 'code': Invalid value specified for parameter

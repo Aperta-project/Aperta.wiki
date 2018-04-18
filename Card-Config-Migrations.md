@@ -128,7 +128,7 @@ An example configuration file looks like this:
 
 A service class exists to generate the permission role names. To use it,
 load a recent production data export into your development environment
-and then from the Rails console, Listing [permissions](#){.unresolved}
+and then from the Rails console, Listing permissions 
 shows the commands to use.
 
 ```ruby
@@ -195,7 +195,7 @@ stored in the `Answer` table. In this case, re-parent the existing
 
 A `CustomCard::Migrator` service class already exists for this purpose,
 so the full data migration would look like Listing
-[migrator](#){.unresolved}.
+migrator .
 
 ```ruby
 class MigratePublishingRelatedQuestionsTaskToCustomCard < ActiveRecord::Migration
@@ -293,9 +293,9 @@ a sensible, performant manner.
 
 ## ERD Diagram
 
-In Listing [carderd](#){.unresolved}, the
+In Listing carderd , the
 [rails-erd](https://github.com/voormedia/rails-erd) gem is used to
-generate the diagram in Figure [cardmigrationerd](#){.unresolved}
+generate the diagram in Figure cardmigrationerd 
 
 ```bash
 rake erd only="Card,CardVersion,CardContent,CardTaskType,Answer,Task,Repetition,EntityAttribute" filename="cardmigrationerd" filetype="pdf" title=false inheritancee=true indirect=true

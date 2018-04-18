@@ -134,7 +134,7 @@ the `Journal` class.
 
 The plumbing for this logic is handled by the initializer:
 `config/initializers/z_authorizations.rb` where the configuration logic
-looks like Listing [assignment](#){.unresolved}.
+looks like Listing assignment .
 
 ```ruby
 Authorizations.configure do |config|
@@ -196,7 +196,7 @@ constants in `app/models/role.rb`.
 `app/services/journal_factory.rb` This service class is also responsible
 for ensuring that the role exists on the `Journal`.
 
-Listing [creationassignment](#){.unresolved} is an example of this
+Listing creationassignment  is an example of this
 creation and assignment.
 
 ```ruby
@@ -215,7 +215,7 @@ questions and content configured by an Aperta site administrator. While
 permissions for legacy tasks are defined explicitly in code, permissions
 for `CustomCardTasks` are exposed to the user interface as a series of
 checkboxes in the card administration screen. Figure
-[cardadmin](#){.unresolved} is a screenshot of these settings.
+cardadmin  is a screenshot of these settings.
 
 This presents an interesting problem. Two instances of a
 `CustomCardTask` might be used on a single `Journal` to ask the user two
@@ -288,7 +288,7 @@ Example of view template usage:
 {{/if}}
 ```
 
-Figure [canservice](#){.unresolved} illustrates how the can service
+Figure canservice  illustrates how the can service
 works.
 
 ![](attachments/57999733/57999736.png)
