@@ -454,7 +454,7 @@ rake aasm:draw CLASS=ReviewerReport,Invitation
 [submission\_confirmation.png](attachments/55543532.png)
 (image/png)  
 
-[reviewernumbererd.pdf](attachments/55543522.pdf)
+[reviewernumbererd.pdf](attachments/reviewernumbererd.pdf)
 (application/pdf)  
 
 [review\_status\_with\_due\_date.png](attachments/55543533.png)
@@ -497,7 +497,7 @@ rake aasm:draw CLASS=ReviewerReport,Invitation
 [reviewerreport\_aasm.png](attachments/55543515.png)
 (image/png)  
 
-[reviewernumbererd.pdf](attachments/55543522.pdf)
+[reviewernumbererd.pdf](attachments/reviewernumbererd.pdf)
 (application/pdf)  
 
 [reviewerreport.svg](attachments/55543543.svg)
