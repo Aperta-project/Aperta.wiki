@@ -146,6 +146,6 @@ Versioning](attachments/55545037) (application/gliffy+json)
 [Card
 Versioning.png](attachments/55545038.png) (image/png)  
 [Card
-Versioning](attachments/55545033) (application/gliffy+json)  
+Versioning](attachments/55545037) (application/gliffy+json)  
 [Card
 Versioning.png](attachments/55545038.png) (image/png)  
