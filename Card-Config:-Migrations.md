@@ -1,7 +1,3 @@
-# Card Config Migrations
-
-Author: Ben Beckwith
-
 # Overview
 
 The Aperta project consists of many custom `Task` models that are
