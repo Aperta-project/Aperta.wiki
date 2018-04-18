@@ -2,6 +2,20 @@
 
 We welcome contributions to Aperta.
 
-# Filing issues
+## Questions?
 
-If you encounter a bug or issue, please file a ticket [here](https://github.com/Aperta-project/Aperta/issues)
+At the moment, the best place to contact us about Aperta is to [file
+an issue](https://github.com/Aperta-project/Aperta/issues). We will be
+monitoring the issues to ensure that you receive a prompt response.
+
+## Filing issues
+
+If you encounter a bug or issue, please [file a
+ticket](https://github.com/Aperta-project/Aperta/issues)
+
+## Filing Pull Requests
+
+Aperta is a complex project. If you have an idea for a change, you
+will probably want to explore our wiki to get an idea of how something
+has been designed. If you have questions, please open an issue.
+
