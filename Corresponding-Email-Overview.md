@@ -99,9 +99,7 @@ Email (Current Schema).html](../44926406/) (text/html)
 [Aperta
 Architecture with Email](attachments/44926692)
 (application/gliffy+json)  
-[Aperta
-Architecture with Email.png](attachments/44926693.png)
-(image/png)  
+[Aperta Architecture with Email.png](attachments/44926668.png)(image/png)  
 [Aperta
 Architecture with Email.html](../44926406/) (text/html)  
 
