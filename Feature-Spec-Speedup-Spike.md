@@ -1,21 +1,13 @@
 # Feature Spec Speedup Spike
 
-for <https://jira.plos.org/jira/browse/APERTA-11323>
-
-  
-
 For a developer running a single spec, avg time to test code is ~35s
 (tested locally OSX 10.12.6)
-
-  
 
 | Code Area (rails\_helper.rb) | Time |
 |------------------------------|------|
 | File loading                 | ~14s |
 | Ember.compile!               | ~16s |
 | card:load                    | ~7s  |
-
-  
 
 Suggestions
 
