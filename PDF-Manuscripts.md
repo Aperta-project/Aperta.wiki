@@ -289,7 +289,7 @@ rake erd only="Journal,Paper,Attachment,ManuscriptAttachment,SourcefileAttachmen
 ## Attachments:
 
 
-[pdfmanuscripterd.pdf](attachments/55543501.pdf)
+[pdfmanuscripterd.pdf](attachments/pdfmanuscripterd.pdf)
 (application/pdf)  
 
 [pdfviewer.png](attachments/55543502.png) (image/png)  
