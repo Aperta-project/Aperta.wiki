@@ -3,10 +3,8 @@
 # Overview
 
 PDF Upload support landed through the tickets in the epic for PDF and
-\\latex support
-([APERTA-7825](https://jira.plos.org/jira/browse/APERTA-7825)). The
-benefit is that authors using \\latex can submit their manuscript
-looking just the way they want for the initial phase.
+\\latex support. The benefit is that authors using \\latex can submit
+their manuscript looking just the way they want for the initial phase.
 
 To achieve this support, we employ PDF.JS (Section PDF.JS and
 pdf.js-viewer) to render the document on the client. There are also
