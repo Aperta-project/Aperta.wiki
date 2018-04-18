@@ -12,3 +12,7 @@ Aperta is documented on our wiki (here)
 # Contributing
 
 Please see [Contributing](Contributing)
+
+# Governance
+
+The Aperta project is run by PLOS and PLOS employees will - at the moment - make all final decisions regarding changes to the Aperta codebase. Because PLOS is removing itself from the business of running our own submission system, this may change in the future.
