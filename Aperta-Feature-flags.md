@@ -9,7 +9,7 @@ environment.
 Current feature flags
 
 -   CARD\_CONFIGURATION: Enables the admin space for card editing
--   JIRA\_INTEGRATION: Feedback requests try to generate JIRA tickets
--   KEEP\_APEX\_HTML: Flag to control the HTML that gets exported to
+-   JIRA\_INTEGRATION: Feedback requests generate JIRA tickets via JIRA API
+-   KEEP\_APEX\_HTML: Flag to control the HTML that gets exported to PLOS typesetting partner
 -   PREPRINT: Enables certain preprint features (preprint overlay in
     create sequence)  
