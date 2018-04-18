@@ -23,7 +23,7 @@ when the journal enables PDF uploads.
 
   
 
-[![](rest/documentConversion/latest/conversion/thumbnail/55543501/1)](/confluence/download/attachments/55543500/pdfmanuscripterd.pdf?version=1&modificationDate=1512414320000&api=v2)
+[![](rest/documentConversion/latest/conversion/thumbnail/55543501/1)](/confluence/download/attachments/pdfmanuscripterd.pdf?version=1&modificationDate=1512414320000&api=v2)
 
 Starting at the top of Figure pdfmanuscripterd ,
 `Journal` appears first. Each `Journal` has it's own setting enabling a
@@ -112,7 +112,7 @@ sections discuss these additions to the submission workflow.
 
 ## `PDF.JS` and `pdf.js-viewer`
 
-![](attachments/55543500/55543502.png)
+![](attachments/55543502.png)
 
 For the client side, Aperta shows an HTML representation of the body if
 the uploaded manuscript is a `docx` file. For a PDF, Aperta makes use of
@@ -159,7 +159,7 @@ intial prompt in Figure uploadpdf . The text under the
 button changes to only list the Microsoft Word formats if PDF upload is
 disabled.
 
-![](attachments/55543500/55543503.png)
+![](attachments/55543503.png)
 
 After the inital upload, every subsequent submission requires the author
 to complete the **Upload Manuscript** task. Figure
@@ -169,7 +169,7 @@ the source file.
 
   
 
-![](attachments/55543500/55543504.png)
+![](attachments/55543504.png)
 
 Contrast Figure upload  with Figure
 uploaddocx . In the latter, there is no extra uploader
@@ -182,7 +182,7 @@ intended to package up all of the assets for a \\LaTeX submission.
 
   
 
-![](attachments/55543500/55543505.png)
+![](attachments/55543505.png)
 
 The attached source file is enforced by task validation. If an author
 tries to finish the task without uploading all relevant files it will
@@ -191,7 +191,7 @@ uploadfail  has an example of these failures.
 
   
 
-![](attachments/55543500/55543506.png)
+![](attachments/55543506.png)
 
 ## Versions
 
@@ -201,7 +201,7 @@ illustrates the warning displayed for the user.
 
   
 
-![](attachments/55543500/55543508.png)
+![](attachments/55543508.png)
 
 The meta-data associated with a manuscript will still show any changes
 in the right pane. Notice too that the files in Figure
@@ -216,7 +216,7 @@ of the interface in Figure downloads .
 
   
 
-![](attachments/55543500/55543507.png)
+![](attachments/55543507.png)
 
 Each submission in Figure downloads  has a PDF version.
 It's easy to see that the 0.0 version had *only* a PDF since no Word
@@ -289,19 +289,19 @@ rake erd only="Journal,Paper,Attachment,ManuscriptAttachment,SourcefileAttachmen
 ## Attachments:
 
 
-[pdfmanuscripterd.pdf](attachments/55543500/55543501.pdf)
+[pdfmanuscripterd.pdf](attachments/55543501.pdf)
 (application/pdf)  
 
-[pdfviewer.png](attachments/55543500/55543502.png) (image/png)  
+[pdfviewer.png](attachments/55543502.png) (image/png)  
 
-[uploadpdf.png](attachments/55543500/55543503.png) (image/png)  
+[uploadpdf.png](attachments/55543503.png) (image/png)  
 
-[upload.png](attachments/55543500/55543504.png) (image/png)  
+[upload.png](attachments/55543504.png) (image/png)  
 
-[uploaddocx.png](attachments/55543500/55543505.png) (image/png)  
+[uploaddocx.png](attachments/55543505.png) (image/png)  
 
-[uploadfail.png](attachments/55543500/55543506.png) (image/png)  
+[uploadfail.png](attachments/55543506.png) (image/png)  
 
-[downloads.png](attachments/55543500/55543507.png) (image/png)  
+[downloads.png](attachments/55543507.png) (image/png)  
 
-[pdfdiff.png](attachments/55543500/55543508.png) (image/png)  
+[pdfdiff.png](attachments/55543508.png) (image/png)  

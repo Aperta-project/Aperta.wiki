@@ -162,7 +162,7 @@ Disadvantages:
 <caption> </caption>
 <tbody>
 <tr class="odd">
-<td><img src="attachments/46501016/51937688.png" class="gliffy-macro-image" /></td>
+<td><img src="attachments/51937688.png" class="gliffy-macro-image" /></td>
 </tr>
 </tbody>
 </table></td>
@@ -174,6 +174,6 @@ Disadvantages:
 
 [Versioned Thing
 [Versioned Thing
-Schema](attachments/46501016/46501017) (application/gliffy+json)  
+Schema](attachments/46501017) (application/gliffy+json)  
 [Versioned Thing
-Schema.png](attachments/46501016/51937688.png) (image/png)  
+Schema.png](attachments/51937688.png) (image/png)  

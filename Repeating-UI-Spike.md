@@ -57,7 +57,7 @@ we've use before).  The gem provides support for handling model
 hierarchies which we use in our card content scheme.  For example, the
 hierarchies for our card content was kinda like this:
 
-![](attachments/51942681/51943431.png)
+![](attachments/51943431.png)
 
 In this system, card content can have a parent (or none, in the case of
 the root card content) and siblings and children.  The order of this is
@@ -106,9 +106,9 @@ so we can probably get away with just using that to do the reordering.
 ## Attachments:
 
 
-[supportingInfo-current.png](attachments/51942681/51942727.png)
+[supportingInfo-current.png](attachments/51942727.png)
 (image/png)  
-[authorsCard-current.png](attachments/51942681/51942728.png)
+[authorsCard-current.png](attachments/51942728.png)
 (image/png)  
-[68747470733a2f2f7261772e6769746875622e636f6d2f436c6f73757265547265652f636c6f737572655f747265652f6d61737465722f696d672f6578616d706c652e706e67.png](attachments/51942681/51943431.png)
+[68747470733a2f2f7261772e6769746875622e636f6d2f436c6f73757265547265652f636c6f737572655f747265652f6d61737465722f696d672f6578616d706c652e706e67.png](attachments/51943431.png)
 (image/png)  

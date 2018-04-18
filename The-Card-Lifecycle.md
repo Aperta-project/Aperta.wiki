@@ -15,7 +15,7 @@ use.
 <caption> </caption>
 <tbody>
 <tr class="odd">
-<td><img src="attachments/55544632/55544636.png" class="gliffy-macro-image" /></td>
+<td><img src="attachments/55544636.png" class="gliffy-macro-image" /></td>
 </tr>
 </tbody>
 </table></td>
@@ -30,13 +30,13 @@ use.
 All Cards are created in a draft state.  Draft Cards are light blue in
 the admin UI.
 
-![](attachments/55544632/55544692.png)
+![](attachments/55544692.png)
 
 A draft Card can't be added to any Workflow Templates or to any
 Workflows.  Saving a draft Card will overwrite its contents.  Users are
 expected to enter some historical commentary when they publish a Card.
 
-![](attachments/55544632/55544698.png)
+![](attachments/55544698.png)
 
   
 
@@ -45,14 +45,14 @@ expected to enter some historical commentary when they publish a Card.
 Once a Card is published it can be added to Workflow Templates and
 Workflows. Published cards are dark blue in the admin UI.
 
-![](attachments/55544632/55544699.png)
+![](attachments/55544699.png)
 
 ### Published With Changes
 
 If a user saves changes to a published card, it goes into the "published
 with changes" state.
 
-![](attachments/55544632/55544700.png)
+![](attachments/55544700.png)
 
 A published card will only have 1 draft of its next version at any given
 time.  Users can discard that draft or publish the new version.
@@ -88,7 +88,7 @@ will keep their (older) version of the Card.
 <caption> </caption>
 <tbody>
 <tr class="odd">
-<td><img src="attachments/55544632/55545034.png" class="gliffy-macro-image" /></td>
+<td><img src="attachments/55545034.png" class="gliffy-macro-image" /></td>
 </tr>
 </tbody>
 </table></td>
@@ -122,30 +122,30 @@ development team to write a data migration to do so.
 ## Attachments:
 
 [Card
-States](attachments/55544632/55544635) (application/gliffy+json)  
+States](attachments/55544635) (application/gliffy+json)  
 [Card
-States.png](attachments/55544632/55544694.png) (image/png)  
+States.png](attachments/55544694.png) (image/png)  
 [Screen Shot
-2017-12-14 at 5.06.11 PM.png](attachments/55544632/55544692.png)
+2017-12-14 at 5.06.11 PM.png](attachments/55544692.png)
 (image/png)  
 [Card
-States](attachments/55544632/55544635) (application/gliffy+json)  
+States](attachments/55544635) (application/gliffy+json)  
 [Card
-States.png](attachments/55544632/55544636.png) (image/png)  
+States.png](attachments/55544636.png) (image/png)  
 [Screen Shot
-2017-12-14 at 5.12.28 PM.png](attachments/55544632/55544698.png)
+2017-12-14 at 5.12.28 PM.png](attachments/55544698.png)
 (image/png)  
 [Screen Shot
-2017-12-14 at 5.16.59 PM.png](attachments/55544632/55544699.png)
+2017-12-14 at 5.16.59 PM.png](attachments/55544699.png)
 (image/png)  
 [Screen Shot
-2017-12-14 at 5.18.07 PM.png](attachments/55544632/55544700.png)
+2017-12-14 at 5.18.07 PM.png](attachments/55544700.png)
 (image/png)  
 [Card
-Versioning](attachments/55544632/55545037) (application/gliffy+json)  
+Versioning](attachments/55545037) (application/gliffy+json)  
 [Card
-Versioning.png](attachments/55544632/55545038.png) (image/png)  
+Versioning.png](attachments/55545038.png) (image/png)  
 [Card
-Versioning](attachments/55544632/55545033) (application/gliffy+json)  
+Versioning](attachments/55545033) (application/gliffy+json)  
 [Card
-Versioning.png](attachments/55544632/55545034.png) (image/png)  
+Versioning.png](attachments/55545034.png) (image/png)  

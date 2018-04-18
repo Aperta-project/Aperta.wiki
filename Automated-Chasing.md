@@ -53,7 +53,7 @@ States for an event:
     system error 
 
 ![Scheduled Events
-States](attachments/49972486/51941332.png "Scheduled Events States")
+States](attachments/51941332.png "Scheduled Events States")
 
   
 
@@ -61,9 +61,9 @@ States](attachments/49972486/51941332.png "Scheduled Events States")
 
 ## Analysis
 
-![](attachments/49972486/49972797.png)
+![](attachments/49972797.png)
 
-![](attachments/49972486/49972798.png)
+![](attachments/49972798.png)
 
 ## Execution plan
 
@@ -131,13 +131,13 @@ particular due-date. Past events don't change very much. This informs a
 decoupling of Past Events from the normal events. There are some tate
 changes which come with this too.
 
-![](attachments/49972486/55541989.png)
+![](attachments/55541989.png)
 
 This decoupled Past Event now serves as a pure historical. A past event
 may have one of "completed" or "errored" states. These states woulf not
 change. They exist as a record of how the event became a "Past Event".
 
-![](attachments/49972486/55542021.png)
+![](attachments/55542021.png)
 
 This diagram shows the proposed change to the Scheduled Event (a.k.a
 active reminders). 

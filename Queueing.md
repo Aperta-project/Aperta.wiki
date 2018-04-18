@@ -47,7 +47,7 @@ diagram for queue processing.
 <caption> </caption>
 <tbody>
 <tr class="odd">
-<td><img src="attachments/41591843/41591841.png" class="gliffy-macro-image" /></td>
+<td><img src="attachments/41591841.png" class="gliffy-macro-image" /></td>
 </tr>
 </tbody>
 </table></td>
@@ -58,27 +58,27 @@ diagram for queue processing.
 ## Attachments:
 
 
-[queueing-diagram](attachments/41591843/41591798)
+[queueing-diagram](attachments/41591798)
 (application/gliffy+json)  
 
-[queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
+[queueing-diagram.png](attachments/41591841.png) (image/png)  
 
-[queueing-diagram](attachments/41591843/41591798)
+[queueing-diagram](attachments/41591798)
 (application/gliffy+json)  
 
-[queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
+[queueing-diagram.png](attachments/41591841.png) (image/png)  
 
-[queueing-diagram](attachments/41591843/41591798)
+[queueing-diagram](attachments/41591798)
 (application/gliffy+json)  
 
-[queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
+[queueing-diagram.png](attachments/41591841.png) (image/png)  
 
-[queueing-diagram](attachments/41591843/41591798)
+[queueing-diagram](attachments/41591798)
 (application/gliffy+json)  
 
-[queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
+[queueing-diagram.png](attachments/41591841.png) (image/png)  
 
-[queueing-diagram](attachments/41591843/41591798)
+[queueing-diagram](attachments/41591798)
 (application/gliffy+json)  
 
-[queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
+[queueing-diagram.png](attachments/41591841.png) (image/png)  

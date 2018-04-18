@@ -41,7 +41,7 @@ What's actually happening?
 <caption> </caption>
 <tbody>
 <tr class="odd">
-<td><img src="attachments/46500973/46500978.png" class="gliffy-macro-image" /></td>
+<td><img src="attachments/46500978.png" class="gliffy-macro-image" /></td>
 </tr>
 </tbody>
 </table></td>
@@ -52,6 +52,6 @@ What's actually happening?
 ## Attachments:
 
 [permission
-lookup](attachments/46500973/46500977) (application/gliffy+json)  
+lookup](attachments/46500977) (application/gliffy+json)  
 [permission
-lookup.png](attachments/46500973/46500978.png) (image/png)  
+lookup.png](attachments/46500978.png) (image/png)  

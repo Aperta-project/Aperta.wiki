@@ -10,4 +10,4 @@ via the following command:
 rake erd only="Card,CardVersion,Task,CardTaskType,CardContent,Answer,EntityAttribute,ManuscriptManagerTemplate,Journal,TaskTemplate,Repetition" title="Card Config Models" filetype="png"
 ```
 
-[Card Config ERD](attachments/42567743/55542664.pdf)
+[Card Config ERD](attachments/55542664.pdf)

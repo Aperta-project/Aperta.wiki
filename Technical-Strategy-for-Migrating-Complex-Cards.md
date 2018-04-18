@@ -99,7 +99,7 @@ Here's a very general flow for the process to convert an existing card.
 <caption> </caption>
 <tbody>
 <tr class="odd">
-<td><img src="attachments/49972598/49973036.png" class="gliffy-macro-image" /></td>
+<td><img src="attachments/49973036.png" class="gliffy-macro-image" /></td>
 </tr>
 </tbody>
 </table></td>
@@ -512,15 +512,15 @@ and the users decide where to use it.
 ## Attachments:
 
 [Screen Shot
-2017-07-31 at 2.21.22 PM.png](attachments/49972598/49972886.png)
+2017-07-31 at 2.21.22 PM.png](attachments/49972886.png)
 (image/png)  
 [converting
-existing templates](attachments/49972598/49973037)
+existing templates](attachments/49973037)
 (application/gliffy+json)  
 [converting
-existing templates.png](attachments/49972598/49973036.png) (image/png)  
+existing templates.png](attachments/49973036.png) (image/png)  
 [converting
-existing templates](attachments/49972598/49973037)
+existing templates](attachments/49973037)
 (application/gliffy+json)  
 [converting
-existing templates.png](attachments/49972598/49973036.png) (image/png)  
+existing templates.png](attachments/49973036.png) (image/png)  

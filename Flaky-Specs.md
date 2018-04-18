@@ -51,7 +51,7 @@ affected.
 
 1.  Navigate to the circleci error page.
 2.  Click on the container that exhibited the
-    error.![](attachments/37496649/37750652.png)
+    error.![](attachments/37750652.png)
 3.  Copy the command line for the error (bundle exec rspec ...)
 4.  Copy the random seed:  
       
@@ -110,14 +110,14 @@ Round 1: searching for 86 non-failing examples (of 172) to ignore: .. (1 minute 
 ## Attachments:
 
 
-[container.png](attachments/37496649/37750652.png) (image/png)  
+[container.png](attachments/37750652.png) (image/png)  
 
-[command\_line.png](attachments/37496649/37750653.png) (image/png)  
+[command\_line.png](attachments/37750653.png) (image/png)  
 
-[artifacts.png](attachments/37496649/37750658.png) (image/png)  
+[artifacts.png](attachments/37750658.png) (image/png)  
 
-[rspec\_xml.png](attachments/37496649/37750659.png) (image/png)  
+[rspec\_xml.png](attachments/37750659.png) (image/png)  
 
-[seed.png](attachments/37496649/46498811.png) (image/png)  
+[seed.png](attachments/46498811.png) (image/png)  
 
-[seed.png](attachments/37496649/46498811.png) (image/png)  
+[seed.png](attachments/46498811.png) (image/png)  

@@ -76,7 +76,7 @@ RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
 <caption> </caption>
 <tbody>
 <tr class="odd">
-<td><img src="attachments/46499289/46499297.png" class="gliffy-macro-image" /></td>
+<td><img src="attachments/46499297.png" class="gliffy-macro-image" /></td>
 </tr>
 </tbody>
 </table></td>
@@ -141,26 +141,26 @@ RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
 ## Attachments:
 
 [websocket
-update cycle](attachments/46499289/46499316) (application/gliffy+json)  
+update cycle](attachments/46499316) (application/gliffy+json)  
 [websocket
-update cycle.png](attachments/46499289/46499297.png) (image/png)  
-[websocket
-update cycle.html](../46499289/) (text/html)  
-[websocket
-update cycle](attachments/46499289/46499316) (application/gliffy+json)  
-[websocket
-update cycle.png](attachments/46499289/46499297.png) (image/png)  
+update cycle.png](attachments/46499297.png) (image/png)  
 [websocket
 update cycle.html](../46499289/) (text/html)  
 [websocket
-update cycle](attachments/46499289/46499316) (application/gliffy+json)  
+update cycle](attachments/46499316) (application/gliffy+json)  
 [websocket
-update cycle.png](attachments/46499289/46499297.png) (image/png)  
+update cycle.png](attachments/46499297.png) (image/png)  
 [websocket
 update cycle.html](../46499289/) (text/html)  
 [websocket
-update cycle](attachments/46499289/46499316) (application/gliffy+json)  
+update cycle](attachments/46499316) (application/gliffy+json)  
 [websocket
-update cycle.png](attachments/46499289/46499297.png) (image/png)  
+update cycle.png](attachments/46499297.png) (image/png)  
+[websocket
+update cycle.html](../46499289/) (text/html)  
+[websocket
+update cycle](attachments/46499316) (application/gliffy+json)  
+[websocket
+update cycle.png](attachments/46499297.png) (image/png)  
 [websocket
 update cycle.html](../46499289/) (text/html)  

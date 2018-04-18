@@ -38,7 +38,7 @@ the payload the server needs to generate for its broadcast.
 
   
 
-![](attachments/57999727/57999728.png)
+![](attachments/57999728.png)
 
 # Architecture
 
@@ -63,7 +63,7 @@ basic event stream flow on the server.
 
   
 
-![](attachments/57999727/57999730.png)
+![](attachments/57999730.png)
 
 ### Subscriptions
 
@@ -151,7 +151,7 @@ basic event stream flow on the client.
 
   
 
-![](attachments/57999727/57999729.png)
+![](attachments/57999729.png)
 
 ## Excluding Clients from Events
 

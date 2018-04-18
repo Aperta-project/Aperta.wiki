@@ -288,7 +288,7 @@ rendered\_template  illustrates a rendered template.
 
   
 
-![](attachments/55543510/55543520.png)
+![](attachments/55543520.png)
 
 The final state for this example is registering a decision. Making a
 decision saves the letter and sends it on. No modification of the
@@ -305,7 +305,7 @@ template also has an associated scenario for which it is valid.
 
   
 
-![](attachments/55543548/55543549.png)
+![](attachments/55543549.png)
 
 Edit any of the existing templates with the links off to the right of
 Figure templatelist . The template editor in Figure
@@ -319,7 +319,7 @@ system maintains full control over where the emails go.
 
   
 
-![](attachments/55543548/55543551.png)
+![](attachments/55543551.png)
 
 When editing, a list of merge fields for the associated scenario appears
 on the page. Figure templatemergefields  shows this
@@ -329,7 +329,7 @@ spelled out.
 
 file
 
-![](attachments/55543548/55543553.png)
+![](attachments/55543553.png)
 
 To create a new template, simply press the big blue button in Figure
 templatelist  and you will be met with Figure
@@ -338,7 +338,7 @@ same edit screen will appear to complete the template.
 
   
 
-![](attachments/55543548/55543550.png)
+![](attachments/55543550.png)
 
 # Future Considerations
 
@@ -486,27 +486,27 @@ the template
 ## Attachments:
 
 
-[decision\_and\_reviewer\_reports.png](attachments/55543510/55543520.png)
+[decision\_and\_reviewer\_reports.png](attachments/55543520.png)
 (image/png)  
 
-[available\_merge\_fields.png](attachments/55543548/55543553.png)
+[available\_merge\_fields.png](attachments/55543553.png)
 (image/png)  
 
-[template\_list.png](attachments/55543548/55543549.png) (image/png)  
+[template\_list.png](attachments/55543549.png) (image/png)  
 
-[new\_template.png](attachments/55543548/55543550.png) (image/png)  
+[new\_template.png](attachments/55543550.png) (image/png)  
 
-[edit\_template.png](attachments/55543548/55543551.png) (image/png)  
+[edit\_template.png](attachments/55543551.png) (image/png)  
 
-[serializer.eps](attachments/55543548/55543554.eps)
+[serializer.eps](attachments/55543554.eps)
 (application/postscript)  
 
-[scenarios\_and\_contexts.pdf](attachments/55543548/55543555.pdf)
+[scenarios\_and\_contexts.pdf](attachments/55543555.pdf)
 (application/pdf)  
 
-[mergefield.pdf](attachments/55543548/55543556.pdf) (application/pdf)  
+[mergefield.pdf](attachments/55543556.pdf) (application/pdf)  
 
-[lettertemplateerd.pdf](attachments/55543548/55543557.pdf)
+[lettertemplateerd.pdf](attachments/55543557.pdf)
 (application/pdf)  
 
-[serializer.pdf](attachments/55543548/55543559.pdf) (application/pdf)  
+[serializer.pdf](attachments/55543559.pdf) (application/pdf)  

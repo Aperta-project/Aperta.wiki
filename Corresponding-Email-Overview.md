@@ -76,34 +76,34 @@ conclusion that sticking with Postgres is the preferred solution here.
 
 Powerpoint from meeting - the recommendation inside changed since the
 meeting, but is kept here for historical purposes
-- [CorrespondenceHistoryArch.pptx](attachments/44926406/44926819.pptx)
+- [CorrespondenceHistoryArch.pptx](attachments/44926819.pptx)
 
 ## Attachments:
 
 [Correspondence
-Email (Current Schema)](attachments/44926406/44926664)
+Email (Current Schema)](attachments/44926664)
 (application/gliffy+json)  
 [Correspondence
-Email (Current Schema).png](attachments/44926406/44926668.png)
+Email (Current Schema).png](attachments/44926668.png)
 (image/png)  
 [Correspondence
 Email (Current Schema).html](../44926406/) (text/html)  
 [Correspondence
-Email (Current Schema)](attachments/44926406/44926664)
+Email (Current Schema)](attachments/44926664)
 (application/gliffy+json)  
 [Correspondence
-Email (Current Schema).png](attachments/44926406/44926668.png)
+Email (Current Schema).png](attachments/44926668.png)
 (image/png)  
 [Correspondence
 Email (Current Schema).html](../44926406/) (text/html)  
 [Aperta
-Architecture with Email](attachments/44926406/44926692)
+Architecture with Email](attachments/44926692)
 (application/gliffy+json)  
 [Aperta
-Architecture with Email.png](attachments/44926406/44926693.png)
+Architecture with Email.png](attachments/44926693.png)
 (image/png)  
 [Aperta
 Architecture with Email.html](../44926406/) (text/html)  
 
-[CorrespondenceHistoryArch.pptx](attachments/44926406/44926819.pptx)
+[CorrespondenceHistoryArch.pptx](attachments/44926819.pptx)
 (application/vnd.openxmlformats-officedocument.presentationml.presentation)  

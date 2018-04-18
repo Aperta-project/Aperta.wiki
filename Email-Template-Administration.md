@@ -16,13 +16,13 @@ To edit an email template:
 3.  choose the email template that you want to edit and click the pencil
     icon
 
-![](attachments/51939796/51939892.png)
+![](attachments/51939892.png)
 
   
 
 You will arrive on the email template form as shown below:
 
-![](attachments/51939796/51939884.png)
+![](attachments/51939884.png)
 
   
 
@@ -111,36 +111,36 @@ for example.
 Example of a rendered email template being used in the Register Decision
 task:
 
-![](attachments/51939796/51939911.png)
+![](attachments/51939911.png)
 
   
 
 ## Attachments:
 
 [Screen Shot
-2017-09-15 at 4.20.39 PM.png](attachments/51939796/51939798.png)
+2017-09-15 at 4.20.39 PM.png](attachments/51939798.png)
 (image/png)  
 [Screen Shot
-2017-09-18 at 4.07.38 PM.png](attachments/51939796/51939884.png)
+2017-09-18 at 4.07.38 PM.png](attachments/51939884.png)
 (image/png)  
 [Screen Shot
-2017-09-18 at 4.14.58 PM.png](attachments/51939796/51939892.png)
+2017-09-18 at 4.14.58 PM.png](attachments/51939892.png)
 (image/png)  
 [Screen Shot
-2017-09-18 at 4.45.22 PM.png](attachments/51939796/51939897.png)
+2017-09-18 at 4.45.22 PM.png](attachments/51939897.png)
 (image/png)  
 [Screen Shot
-2017-09-18 at 4.54.06 PM.png](attachments/51939796/51939902.png)
+2017-09-18 at 4.54.06 PM.png](attachments/51939902.png)
 (image/png)  
 [Screen Shot
-2017-09-18 at 4.55.34 PM.png](attachments/51939796/51939903.png)
+2017-09-18 at 4.55.34 PM.png](attachments/51939903.png)
 (image/png)  
 [Screen Shot
-2017-09-18 at 5.08.47 PM.png](attachments/51939796/51939906.png)
+2017-09-18 at 5.08.47 PM.png](attachments/51939906.png)
 (image/png)  
 [Screen Shot
-2017-09-18 at 5.15.14 PM.png](attachments/51939796/51939911.png)
+2017-09-18 at 5.15.14 PM.png](attachments/51939911.png)
 (image/png)  
 [Screen Shot
-2017-09-18 at 5.15.14 PM.png](attachments/51939796/51939911.png)
+2017-09-18 at 5.15.14 PM.png](attachments/51939911.png)
 (image/png)  

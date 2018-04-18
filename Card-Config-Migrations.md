@@ -31,7 +31,7 @@ The following items will be part of every legacy task migration:
 
   
 
-![](attachments/55543417/55543418.png)
+![](attachments/55543418.png)
 
 The first and most important step in creating a migration is to conduct
 proper analysis of the existing legacy task. Each task migration is a
@@ -252,7 +252,7 @@ involved in custom cards. Here is a brief overview of these models:
 -   **`Repetition`** - represents a tree of `CardContent` that can be
     repeated on a `Card`.
 
-[CardConfigMigrations](attachments/55543417/55543419.pdf)
+[CardConfigMigrations](attachments/55543419.pdf)
 
 # Repetitions
 
@@ -304,7 +304,7 @@ rake erd only="Card,CardVersion,CardContent,CardTaskType,Answer,Task,Repetition,
 ## Attachments:
 
 
-[quadrant-grid.png](attachments/55543417/55543418.png) (image/png)  
+[quadrant-grid.png](attachments/55543418.png) (image/png)  
 
-[cardmigrationerd.pdf](attachments/55543417/55543419.pdf)
+[cardmigrationerd.pdf](attachments/55543419.pdf)
 (application/pdf)  

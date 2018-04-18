@@ -13,7 +13,7 @@ The event driven architecture is simple at its core.
     event\_name that matches that triggered name, and invokes them
 5.  Behaviors all implement a `call` method to run specific behavior. 
 
-![](attachments/55542889/55542890.png)
+![](attachments/55542890.png)
 
 ## AASM Transitions
 
@@ -42,4 +42,4 @@ email based on a paper state change.  `SendEmailBehavior` is
 a `Behavior` subclass that will send an email with a specified letter
 template.
 
-![](attachments/55542889/55542891.png)
+![](attachments/55542891.png)
