@@ -2,8 +2,7 @@
 
 ## General Behavior
 
-The event driven architecture introduced by  APERTA-11765 - Build event
-driven behavior core Closed  is simple at its core.
+The event driven architecture is simple at its core.
 
 1.  Event names are registered in the `Event` class
 2.  `Behavior` records are added to the database with event\_names that
