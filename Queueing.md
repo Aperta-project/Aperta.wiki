@@ -57,28 +57,28 @@ diagram for queue processing.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [queueing-diagram](attachments/41591843/41591798)
 (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [queueing-diagram](attachments/41591843/41591798)
 (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [queueing-diagram](attachments/41591843/41591798)
 (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [queueing-diagram](attachments/41591843/41591798)
 (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [queueing-diagram](attachments/41591843/41591798)
 (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [queueing-diagram.png](attachments/41591843/41591841.png) (image/png)  

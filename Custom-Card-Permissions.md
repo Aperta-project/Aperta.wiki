@@ -7,4 +7,4 @@ the card will not even be visible on a workflow for end
 users. **Permissions set in the editor apply to all versions of a
 card, **and they can be changed at any time.  
 
-![](attachments/55544975/55544976.png){height="400"}
+![](attachments/55544975/55544976.png)

@@ -51,7 +51,7 @@ What's actually happening?
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"} [permission
+![](images/icons/bullet_blue.gif) [permission
 lookup](attachments/46500973/46500977) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [permission
+![](images/icons/bullet_blue.gif) [permission
 lookup.png](attachments/46500973/46500978.png) (image/png)  

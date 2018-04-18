@@ -33,7 +33,7 @@ specify a template and pass in the data bindings to generate results.
 
   
 
-[![](rest/documentConversion/latest/conversion/thumbnail/55543555/1){height="250"}](/confluence/download/attachments/55543548/scenarios_and_contexts.pdf?version=1&modificationDate=1512415978000&api=v2)
+[![](rest/documentConversion/latest/conversion/thumbnail/55543555/1)](/confluence/download/attachments/55543548/scenarios_and_contexts.pdf?version=1&modificationDate=1512415978000&api=v2)
 
 The models involved in templating fall into these categories: contexts
 (Section \* Contexts), scenarios (section \* Scenarios), base email
@@ -215,7 +215,7 @@ Figure [lettertemplate](#){.unresolved} shows the class diagram.
 
 file
 
-[![](rest/documentConversion/latest/conversion/thumbnail/55543557/1){height="250"}](/confluence/download/attachments/55543548/lettertemplateerd.pdf?version=1&modificationDate=1512415978000&api=v2)
+[![](rest/documentConversion/latest/conversion/thumbnail/55543557/1)](/confluence/download/attachments/55543548/lettertemplateerd.pdf?version=1&modificationDate=1512415978000&api=v2)
 
 This model holds a set of strings supporting the email template. The
 primary helper is `scenario` which describes the relevant scenario
@@ -240,7 +240,7 @@ To facilitate the list of available merge fields, a helper class called
 
   
 
-[![](rest/documentConversion/latest/conversion/thumbnail/55543556/1){height="250"}](/confluence/download/attachments/55543548/mergefield.pdf?version=1&modificationDate=1512415978000&api=v2)
+[![](rest/documentConversion/latest/conversion/thumbnail/55543556/1)](/confluence/download/attachments/55543548/mergefield.pdf?version=1&modificationDate=1512415978000&api=v2)
 
 First, contexts will register themselves with `register_subcontext`.
 This connects the parent context with the one in question, keeping track
@@ -273,7 +273,7 @@ walk-through. The act of registering a decision is a prime example.
 
   
 
-[![](rest/documentConversion/latest/conversion/thumbnail/55543559/1){height="250"}](/confluence/download/attachments/55543548/serializer.pdf?version=1&modificationDate=1512416072000&api=v2)
+[![](rest/documentConversion/latest/conversion/thumbnail/55543559/1)](/confluence/download/attachments/55543548/serializer.pdf?version=1&modificationDate=1512416072000&api=v2)
 
 Figure [serializer](#){.unresolved} lists the rendering steps for
 registering a decision. Starting from the `LetterTemplate` in the
@@ -288,7 +288,7 @@ and customizes as needed for the given manuscript. Figure
 
   
 
-![](attachments/55543510/55543520.png){height="250"}
+![](attachments/55543510/55543520.png)
 
 The final state for this example is registering a decision. Making a
 decision saves the letter and sends it on. No modification of the
@@ -305,7 +305,7 @@ template also has an associated scenario for which it is valid.
 
   
 
-![](attachments/55543548/55543549.png){height="250"}
+![](attachments/55543548/55543549.png)
 
 Edit any of the existing templates with the links off to the right of
 Figure [templatelist](#){.unresolved}. The template editor in Figure
@@ -319,7 +319,7 @@ system maintains full control over where the emails go.
 
   
 
-![](attachments/55543548/55543551.png){height="250"}
+![](attachments/55543548/55543551.png)
 
 When editing, a list of merge fields for the associated scenario appears
 on the page. Figure [templatemergefields](#){.unresolved} shows this
@@ -329,7 +329,7 @@ spelled out.
 
 file
 
-![](attachments/55543548/55543553.png){height="250"}
+![](attachments/55543548/55543553.png)
 
 To create a new template, simply press the big blue button in Figure
 [templatelist](#){.unresolved} and you will be met with Figure
@@ -338,7 +338,7 @@ same edit screen will appear to complete the template.
 
   
 
-![](attachments/55543548/55543550.png){height="250"}
+![](attachments/55543548/55543550.png)
 
 # Future Considerations
 
@@ -485,28 +485,28 @@ the template
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [decision\_and\_reviewer\_reports.png](attachments/55543510/55543520.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [available\_merge\_fields.png](attachments/55543548/55543553.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [template\_list.png](attachments/55543548/55543549.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [new\_template.png](attachments/55543548/55543550.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [edit\_template.png](attachments/55543548/55543551.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [serializer.eps](attachments/55543548/55543554.eps)
 (application/postscript)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [scenarios\_and\_contexts.pdf](attachments/55543548/55543555.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [mergefield.pdf](attachments/55543548/55543556.pdf) (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [lettertemplateerd.pdf](attachments/55543548/55543557.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [serializer.pdf](attachments/55543548/55543559.pdf) (application/pdf)  

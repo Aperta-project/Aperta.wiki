@@ -51,7 +51,7 @@ affected.
 
 1.  Navigate to the circleci error page.
 2.  Click on the container that exhibited the
-    error.![](attachments/37496649/37750652.png){width="500"}
+    error.![](attachments/37496649/37750652.png)
 3.  Copy the command line for the error (bundle exec rspec ...)
 4.  Copy the random seed:  
       
@@ -109,15 +109,15 @@ Round 1: searching for 86 non-failing examples (of 172) to ignore: .. (1 minute 
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [container.png](attachments/37496649/37750652.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [command\_line.png](attachments/37496649/37750653.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [artifacts.png](attachments/37496649/37750658.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [rspec\_xml.png](attachments/37496649/37750659.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [seed.png](attachments/37496649/46498811.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [seed.png](attachments/37496649/46498811.png) (image/png)  

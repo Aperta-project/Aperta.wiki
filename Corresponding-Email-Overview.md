@@ -80,30 +80,30 @@ meeting, but is kept here for historical purposes
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Correspondence
+![](images/icons/bullet_blue.gif) [Correspondence
 Email (Current Schema)](attachments/44926406/44926664)
 (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Correspondence
+![](images/icons/bullet_blue.gif) [Correspondence
 Email (Current Schema).png](attachments/44926406/44926668.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Correspondence
+![](images/icons/bullet_blue.gif) [Correspondence
 Email (Current Schema).html](../44926406/) (text/html)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Correspondence
+![](images/icons/bullet_blue.gif) [Correspondence
 Email (Current Schema)](attachments/44926406/44926664)
 (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Correspondence
+![](images/icons/bullet_blue.gif) [Correspondence
 Email (Current Schema).png](attachments/44926406/44926668.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Correspondence
+![](images/icons/bullet_blue.gif) [Correspondence
 Email (Current Schema).html](../44926406/) (text/html)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Aperta
+![](images/icons/bullet_blue.gif) [Aperta
 Architecture with Email](attachments/44926406/44926692)
 (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Aperta
+![](images/icons/bullet_blue.gif) [Aperta
 Architecture with Email.png](attachments/44926406/44926693.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Aperta
+![](images/icons/bullet_blue.gif) [Aperta
 Architecture with Email.html](../44926406/) (text/html)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [CorrespondenceHistoryArch.pptx](attachments/44926406/44926819.pptx)
 (application/vnd.openxmlformats-officedocument.presentationml.presentation)  

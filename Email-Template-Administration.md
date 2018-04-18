@@ -16,7 +16,7 @@ To edit an email template:
 3.  choose the email template that you want to edit and click the pencil
     icon
 
-![](attachments/51939796/51939892.png){height="250"}
+![](attachments/51939796/51939892.png)
 
   
 
@@ -117,30 +117,30 @@ task:
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Screen Shot
+![](images/icons/bullet_blue.gif) [Screen Shot
 2017-09-15 at 4.20.39 PM.png](attachments/51939796/51939798.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Screen Shot
+![](images/icons/bullet_blue.gif) [Screen Shot
 2017-09-18 at 4.07.38 PM.png](attachments/51939796/51939884.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Screen Shot
+![](images/icons/bullet_blue.gif) [Screen Shot
 2017-09-18 at 4.14.58 PM.png](attachments/51939796/51939892.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Screen Shot
+![](images/icons/bullet_blue.gif) [Screen Shot
 2017-09-18 at 4.45.22 PM.png](attachments/51939796/51939897.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Screen Shot
+![](images/icons/bullet_blue.gif) [Screen Shot
 2017-09-18 at 4.54.06 PM.png](attachments/51939796/51939902.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Screen Shot
+![](images/icons/bullet_blue.gif) [Screen Shot
 2017-09-18 at 4.55.34 PM.png](attachments/51939796/51939903.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Screen Shot
+![](images/icons/bullet_blue.gif) [Screen Shot
 2017-09-18 at 5.08.47 PM.png](attachments/51939796/51939906.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Screen Shot
+![](images/icons/bullet_blue.gif) [Screen Shot
 2017-09-18 at 5.15.14 PM.png](attachments/51939796/51939911.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Screen Shot
+![](images/icons/bullet_blue.gif) [Screen Shot
 2017-09-18 at 5.15.14 PM.png](attachments/51939796/51939911.png)
 (image/png)  

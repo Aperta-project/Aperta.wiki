@@ -18,7 +18,7 @@ on the paper.
 
   
 
-[![](rest/documentConversion/latest/conversion/thumbnail/55543511/2){height="250"}](/confluence/download/attachments/55543510/reviewerreporterd.pdf?version=2&modificationDate=1512415803000&api=v2)
+[![](rest/documentConversion/latest/conversion/thumbnail/55543511/2)](/confluence/download/attachments/55543510/reviewerreporterd.pdf?version=2&modificationDate=1512415803000&api=v2)
 
 ## `Invitation`
 
@@ -29,7 +29,7 @@ the implementation.
 
   
 
-![](attachments/55543510/55543512.png){height="250"}
+![](attachments/55543510/55543512.png)
 
 In Figure [ism](#){.unresolved}, we find the state machine for
 `Invitation`. Although it isn't called out specifically, `accepted` is
@@ -75,11 +75,11 @@ their meaning. Remember that each state is per *invitation* sent.
 
   
 
-![](attachments/55543510/55543536.png){height="250"}
+![](attachments/55543510/55543536.png)
 
   
 
-![](attachments/55543510/55543514.png){height="250"}
+![](attachments/55543510/55543514.png)
 
 The screenshot in Figure [ilist1](#){.unresolved} shows the states of
 invitees in the **Invite Reviewers** card. The following sections touch
@@ -137,7 +137,7 @@ any given manuscript, there will be many reports over the lifetime.
 
   
 
-![](attachments/55543510/55543515.png){height="250"}
+![](attachments/55543510/55543515.png)
 
 Figure [rraasm](#){.unresolved} shows how a `ReviewerReport` moves
 through its states. Some of these details stem from the mechanics of
@@ -155,7 +155,7 @@ forms and then has the opportunity to *submit* the review. Figure
 
   
 
-![](attachments/55543510/55543516.png){height="250"}
+![](attachments/55543510/55543516.png)
 
 The submission of a review happens only once. This locks down a review
 and signals the staff that the review is complete. No further edits are
@@ -167,7 +167,7 @@ From here, it shows up for use next by the `Decision` model in Section
 
   
 
-![](attachments/55543510/55543517.png){height="147"}
+![](attachments/55543510/55543517.png)
 
 The completion of a review also shows up in the workflow state with a
 green check-mark as shown in Figure
@@ -175,7 +175,7 @@ green check-mark as shown in Figure
 
   
 
-![](attachments/55543510/55543530.png){height="220"}
+![](attachments/55543510/55543530.png)
 
 Besides the current state of a review, there is also the possiblility to
 have a *dash* instead of a checkmark. This indicates that the reviewer
@@ -196,7 +196,7 @@ reviewer involvement captured for earlier manuscript versions.
 
   
 
-![](attachments/55543510/55543535.png){height="250"}
+![](attachments/55543510/55543535.png)
 
 Figure [status\_and\_history](#){.unresolved} shows the current status
 and a brief history list. Note that the history of a reviewer reports
@@ -217,7 +217,7 @@ across rounds. It shows the status of the reviews across rounds.
 
   
 
-![](attachments/55543510/55543520.png){height="250"}
+![](attachments/55543510/55543520.png)
 
 A `Decision` model is the single root linking all of the other items
 together: `Paper`, `Invitation`, `ReviewerReport`. Because the
@@ -253,7 +253,7 @@ Once the reviewer accepts the invitation, the task comes into existence.
 
   
 
-![](attachments/55543510/55543532.png){height="91"}
+![](attachments/55543510/55543532.png)
 
 Figure [confirmation](#){.unresolved} shows the confirmation dialog
 presented when completing a review. After this point, the answers given
@@ -283,7 +283,7 @@ has some convience methods for assigning the numbers.
 
   
 
-[![](rest/documentConversion/latest/conversion/thumbnail/55543522/2){height="250"}](/confluence/download/attachments/55543510/reviewernumbererd.pdf?version=2&modificationDate=1512415803000&api=v2)
+[![](rest/documentConversion/latest/conversion/thumbnail/55543522/2)](/confluence/download/attachments/55543510/reviewernumbererd.pdf?version=2&modificationDate=1512415803000&api=v2)
 
 At the time of writing, this is settable via feature flags.
 
@@ -311,7 +311,7 @@ the feedback form.
 
   
 
-![](attachments/55543510/55543533.png){height="250"}
+![](attachments/55543510/55543533.png)
 
 The due-date is present on the `ReviewerReportTask` in Figure
 [chasingstatus](#){.unresolved}. This is an administrator view so we
@@ -423,84 +423,84 @@ rake aasm:draw CLASS=ReviewerReport,Invitation
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [reviewerreporterd.pdf](attachments/55543510/55543511.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [invitation\_aasm.png](attachments/55543510/55543512.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [invitation\_list.png](attachments/55543510/55543536.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [invitation\_history.png](attachments/55543510/55543514.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [reviewerreport\_aasm.png](attachments/55543510/55543515.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [completed\_review.png](attachments/55543510/55543516.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [workflow\_completed\_review.png](attachments/55543510/55543517.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [workflow\_review\_states.png](attachments/55543510/55543530.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [review\_history\_and\_status.png](attachments/55543510/55543535.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [decision\_and\_reviewer\_reports.png](attachments/55543510/55543520.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [submission\_confirmation.png](attachments/55543510/55543532.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [reviewernumbererd.pdf](attachments/55543510/55543522.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [review\_status\_with\_due\_date.png](attachments/55543510/55543533.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [invitation\_list.png](attachments/55543510/55543536.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [invitation\_history.png](attachments/55543510/55543514.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [completed\_review.png](attachments/55543510/55543516.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [workflow\_completed\_review.png](attachments/55543510/55543517.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [workflow\_review\_states.png](attachments/55543510/55543530.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [review\_history\_and\_status.png](attachments/55543510/55543535.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [decision\_and\_reviewer\_reports.png](attachments/55543510/55543520.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [submission\_confirmation.png](attachments/55543510/55543532.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [review\_status\_with\_due\_date.png](attachments/55543510/55543533.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [review\_questions.png](attachments/55543510/55543534.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [blank\_review.png](attachments/55543510/55543540.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [reviewerreporterd.pdf](attachments/55543510/55543511.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [invitation\_aasm.png](attachments/55543510/55543512.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [reviewerreport\_aasm.png](attachments/55543510/55543515.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [reviewernumbererd.pdf](attachments/55543510/55543522.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [reviewerreport.svg](attachments/55543510/55543543.svg)
 (image/svg+xml)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [reviewerreport.png](attachments/55543510/55543544.png) (image/png)  

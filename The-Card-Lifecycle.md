@@ -30,13 +30,13 @@ use.
 All Cards are created in a draft state.  Draft Cards are light blue in
 the admin UI.
 
-![](attachments/55544632/55544692.png){height="150"}
+![](attachments/55544632/55544692.png)
 
 A draft Card can't be added to any Workflow Templates or to any
 Workflows.  Saving a draft Card will overwrite its contents.  Users are
 expected to enter some historical commentary when they publish a Card.
 
-![](attachments/55544632/55544698.png){height="250"}
+![](attachments/55544632/55544698.png)
 
   
 
@@ -45,14 +45,14 @@ expected to enter some historical commentary when they publish a Card.
 Once a Card is published it can be added to Workflow Templates and
 Workflows. Published cards are dark blue in the admin UI.
 
-![](attachments/55544632/55544699.png){height="150"}
+![](attachments/55544632/55544699.png)
 
 ### Published With Changes
 
 If a user saves changes to a published card, it goes into the "published
 with changes" state.
 
-![](attachments/55544632/55544700.png){height="145"}
+![](attachments/55544632/55544700.png)
 
 A published card will only have 1 draft of its next version at any given
 time.  Users can discard that draft or publish the new version.

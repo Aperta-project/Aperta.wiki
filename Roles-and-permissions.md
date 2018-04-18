@@ -44,7 +44,7 @@ There are several models involved with granting and enforcing
 permissions. They provide the domain language for further discussion and
 understanding throughout this document.
 
-![](attachments/57999733/57999735.png){height="250"}
+![](attachments/57999733/57999735.png)
 
 -   **`User`** - the person who is granted some level of access to a
     Thing
@@ -235,7 +235,7 @@ queries which are detailed in the following section.
 
   
 
-![](attachments/57999733/57999734.png){height="250"}
+![](attachments/57999733/57999734.png)
 
 # How Permissions Are Used
 
@@ -291,7 +291,7 @@ Example of view template usage:
 Figure [canservice](#){.unresolved} illustrates how the can service
 works.
 
-![](attachments/57999733/57999736.png){height="250"}
+![](attachments/57999733/57999736.png)
 
 1.  The `can` helper asks the `can` service to build an Ability based on
     the name of the action and the resource ('edit', and a paper in this
@@ -346,9 +346,9 @@ kinds of filtering we may need to provide in the future.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [cardadmin.png](attachments/57999733/57999734.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [randp.png](attachments/57999733/57999735.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [canservice.png](attachments/57999733/57999736.png) (image/png)  

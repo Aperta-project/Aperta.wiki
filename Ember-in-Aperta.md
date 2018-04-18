@@ -11,7 +11,7 @@
 
 It's this:
 
-![](https://guides.emberjs.com/v2.8.0/images/ember-core-concepts/ember-core-concepts.png){height="250"}
+![](https://guides.emberjs.com/v2.8.0/images/ember-core-concepts/ember-core-concepts.png)
 
 Now, go
 RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
@@ -140,27 +140,27 @@ RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"} [websocket
+![](images/icons/bullet_blue.gif) [websocket
 update cycle](attachments/46499289/46499316) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [websocket
+![](images/icons/bullet_blue.gif) [websocket
 update cycle.png](attachments/46499289/46499297.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [websocket
+![](images/icons/bullet_blue.gif) [websocket
 update cycle.html](../46499289/) (text/html)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [websocket
+![](images/icons/bullet_blue.gif) [websocket
 update cycle](attachments/46499289/46499316) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [websocket
+![](images/icons/bullet_blue.gif) [websocket
 update cycle.png](attachments/46499289/46499297.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [websocket
+![](images/icons/bullet_blue.gif) [websocket
 update cycle.html](../46499289/) (text/html)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [websocket
+![](images/icons/bullet_blue.gif) [websocket
 update cycle](attachments/46499289/46499316) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [websocket
+![](images/icons/bullet_blue.gif) [websocket
 update cycle.png](attachments/46499289/46499297.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [websocket
+![](images/icons/bullet_blue.gif) [websocket
 update cycle.html](../46499289/) (text/html)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [websocket
+![](images/icons/bullet_blue.gif) [websocket
 update cycle](attachments/46499289/46499316) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [websocket
+![](images/icons/bullet_blue.gif) [websocket
 update cycle.png](attachments/46499289/46499297.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [websocket
+![](images/icons/bullet_blue.gif) [websocket
 update cycle.html](../46499289/) (text/html)  

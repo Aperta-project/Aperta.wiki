@@ -14,7 +14,7 @@ driven behavior core Closed  is simple at its core.
     event\_name that matches that triggered name, and invokes them
 5.  Behaviors all implement a `call` method to run specific behavior. 
 
-![](attachments/55542889/55542890.png){height="400"}
+![](attachments/55542889/55542890.png)
 
 ## AASM Transitions
 

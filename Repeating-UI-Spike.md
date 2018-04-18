@@ -57,7 +57,7 @@ we've use before).  The gem provides support for handling model
 hierarchies which we use in our card content scheme.  For example, the
 hierarchies for our card content was kinda like this:
 
-![](attachments/51942681/51943431.png){height="250"}
+![](attachments/51942681/51943431.png)
 
 In this system, card content can have a parent (or none, in the case of
 the root card content) and siblings and children.  The order of this is

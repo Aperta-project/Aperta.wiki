@@ -20,19 +20,19 @@
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Simplified
+![](images/icons/bullet_blue.gif) [Simplified
 ERD](attachments/51938509/51938514) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Simplified
+![](images/icons/bullet_blue.gif) [Simplified
 ERD.png](attachments/51938509/51940927.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Simplified
+![](images/icons/bullet_blue.gif) [Simplified
 ERD](attachments/51938509/51938514) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Simplified
+![](images/icons/bullet_blue.gif) [Simplified
 ERD.png](attachments/51938509/51940927.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Simplified
+![](images/icons/bullet_blue.gif) [Simplified
 ERD](attachments/51938509/51938514) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Simplified
+![](images/icons/bullet_blue.gif) [Simplified
 ERD.png](attachments/51938509/51940927.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Simplified
+![](images/icons/bullet_blue.gif) [Simplified
 ERD](attachments/51938509/51938514) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Simplified
+![](images/icons/bullet_blue.gif) [Simplified
 ERD.png](attachments/51938509/51940927.png) (image/png)  
