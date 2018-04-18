@@ -346,9 +346,9 @@ kinds of filtering we may need to provide in the future.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif)
+
 [cardadmin.png](attachments/57999733/57999734.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [randp.png](attachments/57999733/57999735.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [canservice.png](attachments/57999733/57999736.png) (image/png)  

@@ -303,8 +303,8 @@ rake erd only="Card,CardVersion,CardContent,CardTaskType,Answer,Task,Repetition,
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif)
+
 [quadrant-grid.png](attachments/55543417/55543418.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [cardmigrationerd.pdf](attachments/55543417/55543419.pdf)
 (application/pdf)  

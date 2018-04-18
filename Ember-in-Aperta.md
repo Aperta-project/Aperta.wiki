@@ -140,27 +140,27 @@ RTFM <https://guides.emberjs.com/v2.8.0/getting-started/core-concepts/>
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif) [websocket
+[websocket
 update cycle](attachments/46499289/46499316) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif) [websocket
+[websocket
 update cycle.png](attachments/46499289/46499297.png) (image/png)  
-![](images/icons/bullet_blue.gif) [websocket
+[websocket
 update cycle.html](../46499289/) (text/html)  
-![](images/icons/bullet_blue.gif) [websocket
+[websocket
 update cycle](attachments/46499289/46499316) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif) [websocket
+[websocket
 update cycle.png](attachments/46499289/46499297.png) (image/png)  
-![](images/icons/bullet_blue.gif) [websocket
+[websocket
 update cycle.html](../46499289/) (text/html)  
-![](images/icons/bullet_blue.gif) [websocket
+[websocket
 update cycle](attachments/46499289/46499316) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif) [websocket
+[websocket
 update cycle.png](attachments/46499289/46499297.png) (image/png)  
-![](images/icons/bullet_blue.gif) [websocket
+[websocket
 update cycle.html](../46499289/) (text/html)  
-![](images/icons/bullet_blue.gif) [websocket
+[websocket
 update cycle](attachments/46499289/46499316) (application/gliffy+json)  
-![](images/icons/bullet_blue.gif) [websocket
+[websocket
 update cycle.png](attachments/46499289/46499297.png) (image/png)  
-![](images/icons/bullet_blue.gif) [websocket
+[websocket
 update cycle.html](../46499289/) (text/html)  

@@ -423,84 +423,84 @@ rake aasm:draw CLASS=ReviewerReport,Invitation
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif)
+
 [reviewerreporterd.pdf](attachments/55543510/55543511.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif)
+
 [invitation\_aasm.png](attachments/55543510/55543512.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [invitation\_list.png](attachments/55543510/55543536.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [invitation\_history.png](attachments/55543510/55543514.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [reviewerreport\_aasm.png](attachments/55543510/55543515.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [completed\_review.png](attachments/55543510/55543516.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [workflow\_completed\_review.png](attachments/55543510/55543517.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [workflow\_review\_states.png](attachments/55543510/55543530.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [review\_history\_and\_status.png](attachments/55543510/55543535.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [decision\_and\_reviewer\_reports.png](attachments/55543510/55543520.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [submission\_confirmation.png](attachments/55543510/55543532.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [reviewernumbererd.pdf](attachments/55543510/55543522.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif)
+
 [review\_status\_with\_due\_date.png](attachments/55543510/55543533.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [invitation\_list.png](attachments/55543510/55543536.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [invitation\_history.png](attachments/55543510/55543514.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [completed\_review.png](attachments/55543510/55543516.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [workflow\_completed\_review.png](attachments/55543510/55543517.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [workflow\_review\_states.png](attachments/55543510/55543530.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [review\_history\_and\_status.png](attachments/55543510/55543535.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [decision\_and\_reviewer\_reports.png](attachments/55543510/55543520.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [submission\_confirmation.png](attachments/55543510/55543532.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [review\_status\_with\_due\_date.png](attachments/55543510/55543533.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [review\_questions.png](attachments/55543510/55543534.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [blank\_review.png](attachments/55543510/55543540.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [reviewerreporterd.pdf](attachments/55543510/55543511.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif)
+
 [invitation\_aasm.png](attachments/55543510/55543512.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [reviewerreport\_aasm.png](attachments/55543510/55543515.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [reviewernumbererd.pdf](attachments/55543510/55543522.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif)
+
 [reviewerreport.svg](attachments/55543510/55543543.svg)
 (image/svg+xml)  
-![](images/icons/bullet_blue.gif)
+
 [reviewerreport.png](attachments/55543510/55543544.png) (image/png)  

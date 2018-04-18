@@ -511,16 +511,16 @@ and the users decide where to use it.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif) [Screen Shot
+[Screen Shot
 2017-07-31 at 2.21.22 PM.png](attachments/49972598/49972886.png)
 (image/png)  
-![](images/icons/bullet_blue.gif) [converting
+[converting
 existing templates](attachments/49972598/49973037)
 (application/gliffy+json)  
-![](images/icons/bullet_blue.gif) [converting
+[converting
 existing templates.png](attachments/49972598/49973038.png) (image/png)  
-![](images/icons/bullet_blue.gif) [converting
+[converting
 existing templates](attachments/49972598/49973035)
 (application/gliffy+json)  
-![](images/icons/bullet_blue.gif) [converting
+[converting
 existing templates.png](attachments/49972598/49973036.png) (image/png)  

@@ -485,28 +485,28 @@ the template
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif)
+
 [decision\_and\_reviewer\_reports.png](attachments/55543510/55543520.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [available\_merge\_fields.png](attachments/55543548/55543553.png)
 (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [template\_list.png](attachments/55543548/55543549.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [new\_template.png](attachments/55543548/55543550.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [edit\_template.png](attachments/55543548/55543551.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [serializer.eps](attachments/55543548/55543554.eps)
 (application/postscript)  
-![](images/icons/bullet_blue.gif)
+
 [scenarios\_and\_contexts.pdf](attachments/55543548/55543555.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif)
+
 [mergefield.pdf](attachments/55543548/55543556.pdf) (application/pdf)  
-![](images/icons/bullet_blue.gif)
+
 [lettertemplateerd.pdf](attachments/55543548/55543557.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif)
+
 [serializer.pdf](attachments/55543548/55543559.pdf) (application/pdf)  

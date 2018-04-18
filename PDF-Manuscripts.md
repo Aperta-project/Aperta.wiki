@@ -288,20 +288,20 @@ rake erd only="Journal,Paper,Attachment,ManuscriptAttachment,SourcefileAttachmen
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif)
+
 [pdfmanuscripterd.pdf](attachments/55543500/55543501.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif)
+
 [pdfviewer.png](attachments/55543500/55543502.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [uploadpdf.png](attachments/55543500/55543503.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [upload.png](attachments/55543500/55543504.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [uploaddocx.png](attachments/55543500/55543505.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [uploadfail.png](attachments/55543500/55543506.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [downloads.png](attachments/55543500/55543507.png) (image/png)  
-![](images/icons/bullet_blue.gif)
+
 [pdfdiff.png](attachments/55543500/55543508.png) (image/png)  
