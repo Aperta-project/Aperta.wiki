@@ -26,3 +26,9 @@ has been designed. If you have questions, please open an issue.
 That said, we are always open to pull requests. There is a long template that may not be relevant to you - please answer as best you can.
 
 We will evaluate and provide feedback to any pull requests submitted.
+
+## Tests
+
+Our policy is that all code must pass all tests before merging to
+master. Our tests are run in [CircleCI](CircleCI). See
+[Testing](Testing) for more information about writing tests.
