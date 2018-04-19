@@ -15,7 +15,8 @@ ticket](https://github.com/Aperta-project/Aperta/issues)
 
 ## Enhancement ideas or suggestions
 
-Please [file an issue](https://github.com/Aperta-project/Aperta/issues).
+If you have ideas for enhancement, please [file an
+issue](https://github.com/Aperta-project/Aperta/issues).
 
 ## Filing Pull Requests
 
@@ -32,3 +33,10 @@ We will evaluate and provide feedback to any pull requests submitted.
 Our policy is that all code must pass all tests before merging to
 master. Our tests are run in [CircleCI](CircleCI). See
 [Testing](Testing) for more information about writing tests.
+
+## Review
+
+All code in Aperta goes through a review process. This is intended to
+ensure that Aperta is high quality code and is not intended to be
+hostile or negative.
+
