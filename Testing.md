@@ -13,3 +13,14 @@ You can run the javascript specs via the command line with `bundle exec rake emb
 You can also run the javascript specs from the browser. To do this run
 `ember test --serve` from `client/` to see the results in the
 browser.
+
+## How to write tests in Aperta
+
+1.  Write rspec tests for your rails models, controllers, services,
+    serializers, etc. Our rspec tests are pretty good and can be used as
+    examples.
+2.  Write qunit tests for Ember components. We don't have great patterns
+    for these
+3.  Do not write Ember acceptance tests.
+4.  Write Capybara happy path tests if you are developing a brand new
+    feature.
