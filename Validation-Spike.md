@@ -1,4 +1,4 @@
-# Validation Spike
+# Spike: Validation
 
 ## Data integrity validations
 
