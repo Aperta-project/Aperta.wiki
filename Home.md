@@ -7,7 +7,7 @@ Aperta is a platform for managing the submission and review of research outputs.
 
 # Documentation
 
-Aperta is documented on our wiki (here)
+Aperta is documented in this github wiki.
 
 # Contributing
 
