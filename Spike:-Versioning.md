@@ -1,4 +1,4 @@
-# Versioning Spike (APERTA-9944)
+# Versioning Spike
 
 # Background
 
