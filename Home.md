@@ -1,9 +1,8 @@
-![Helix aperta](https://s3.amazonaws.com/uploads.hipchat.com/78239/811345/15t7jVpzHES3lxJ/IMG_20160708_140826542.jpg)
-[Releases](https://github.com/Aperta-project/Aperta/releases)
-
 # Welcome to Aperta
 
 Aperta is a platform for managing the submission and review of research outputs.
+
+![Helix aperta](https://s3.amazonaws.com/uploads.hipchat.com/78239/811345/15t7jVpzHES3lxJ/IMG_20160708_140826542.jpg)
 
 # Documentation
 
@@ -12,6 +11,10 @@ Aperta is documented in this github wiki.
 # Contributing
 
 Please see [Contributing](Contributing)
+
+# Releases
+
+You can download release [here](https://github.com/Aperta-project/Aperta/releases)
 
 # Governance
 
