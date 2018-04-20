@@ -5,18 +5,18 @@ We welcome contributions to Aperta.
 ## Questions?
 
 At the moment, the best place to contact us about Aperta is to [file
-an issue](https://github.com/Aperta-project/Aperta/issues). We will be
+an issue](https://github.com/Aperta-project/Aperta/issues/new). We will be
 monitoring the issues to ensure that you receive a prompt response.
 
 ## Filing issues
 
 If you encounter a bug or issue, please [file a
-issue](https://github.com/Aperta-project/Aperta/issues)
+issue](https://github.com/Aperta-project/Aperta/issues/new)
 
 ## Enhancement ideas or suggestions
 
 If you have ideas for enhancement, please [file an
-issue](https://github.com/Aperta-project/Aperta/issues).
+issue](https://github.com/Aperta-project/Aperta/issues/new).
 
 ## Filing Pull Requests
 
