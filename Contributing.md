@@ -40,6 +40,10 @@ All code in Aperta goes through a review process. This is intended to
 ensure that Aperta is high quality code and is not intended to be
 hostile or negative.
 
+## Security issues
+
+Please do not submit security issues or PRs directly but instead write to apertadevteam@plos.org
+
 ## Code of conduct
 Please see https://github.com/Aperta-project/Aperta/blob/master/CODE_OF_CONDUCT.md
 
