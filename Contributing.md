@@ -18,6 +18,10 @@ issue](https://github.com/Aperta-project/Aperta/issues/new)
 If you have ideas for enhancement, please [file an
 issue](https://github.com/Aperta-project/Aperta/issues/new).
 
+# Running Aperta locally
+
+Please see the [README](https://github.com/Aperta-project/aperta) for information on getting a local setup of Aperta up.
+
 ## Filing Pull Requests
 
 Aperta is a complex project. If you have an idea for a change, you
