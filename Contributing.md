@@ -29,8 +29,7 @@ That said, we are always open to pull requests. There is a long template that ma
 We will evaluate and provide feedback to any pull requests submitted.
 
 ## Documentation
-Much of the documentation on this wiki is migrated over from our internal pages. We are trying to scope the wiki to developer-focused information, while end-user documentation will reside elsewhere. 
-
+This wiki contains developer documentation only.
 ### Contributing to the wiki
 
 By default, editing the wiki is limited to users with the collaborator
