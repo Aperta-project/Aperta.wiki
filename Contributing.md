@@ -41,14 +41,6 @@ role, or to users expressly authorized by the admin/owner. This is to
 prevent spam. Please [open an
 issue](https://github.com/Aperta-project/Aperta/issues/new) to ask for permission to edit the wiki.
 
-### TODO
-
-- [ ] Letter Templates
-- [ ] New journal creation
-- [ ] Card Config
-- [ ] Client-side HTML diffing in manuscript versions view (noop in pdf-only journal)
-- [ ] User Roles and Permissions
-
 ## Tests
 
 Our policy is that all code must pass all tests before merging to
