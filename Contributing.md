@@ -20,7 +20,7 @@ issue](https://github.com/Aperta-project/Aperta/issues/new).
 
 # Running Aperta locally
 
-Please see the [README](https://github.com/Aperta-project/aperta) for information on getting a local setup of Aperta up.
+Please see the [README](https://github.com/Aperta-project/aperta#aperta) for information on getting a local setup of Aperta up.
 
 ## Filing Pull Requests
 
