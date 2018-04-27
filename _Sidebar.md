@@ -2,6 +2,6 @@
 
 [Contributing](Contributing)
 
-# Documentation
+# Developer Documentation
 
 [Card Config](Card-Config)
