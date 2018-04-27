@@ -1,1 +1,1 @@
-- [[Contributing](Contributing)]
+- [Contributing](Contributing)
