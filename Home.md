@@ -10,11 +10,11 @@ Aperta is documented in this github wiki.
 
 # Contributing
 
-Please see [Contributing](Contributing)
+Please see [Contributing](Contributing).
 
 # Releases
 
-You can download release [here](https://github.com/Aperta-project/Aperta/releases)
+You can download releases [here](https://github.com/Aperta-project/Aperta/releases).
 
 # Governance
 
