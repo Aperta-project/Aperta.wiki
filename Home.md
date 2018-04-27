@@ -10,7 +10,8 @@ Aperta is documented in this github wiki.
 
 # Questions?
 
-Questions about Aperta can be asked in the [issue tracker](https://github.com/Aperta-project/Aperta/issues/new)
+Questions about Aperta can be asked in the [issue tracker](https://github.com/Aperta-project/Aperta/issues/new).
+
 # Contributing
 
 Please see [Contributing](Contributing).
