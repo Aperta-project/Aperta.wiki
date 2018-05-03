@@ -22,7 +22,7 @@ You can download releases [here](https://github.com/Aperta-project/Aperta/releas
 
 # Governance
 
-The Aperta project is run by PLOS and PLOS employees will - at the moment - make all final decisions regarding changes to the Aperta codebase. Because PLOS is removing itself from the business of running our own submission system, this may change in the future.
+The Aperta project is run by PLOS and PLOS employees will - at the moment - make all final decisions regarding changes to the Aperta codebase.
 
 # License
 Copyright (c) 2014-2018 Public Library of Science
