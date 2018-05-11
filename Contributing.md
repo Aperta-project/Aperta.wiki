@@ -4,7 +4,7 @@ We welcome contributions to Aperta.
 
 ## Questions?
 
-At the moment, the best place to contact us about Aperta is to [file
+At the moment, the best means to contact us about Aperta is to [file
 an issue](https://github.com/Aperta-project/Aperta/issues/new). We will be
 monitoring the issues to ensure that you receive a prompt response.
 
