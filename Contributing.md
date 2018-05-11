@@ -28,7 +28,7 @@ Aperta is a complex project. If you have an idea for a change, you
 will probably want to explore our wiki to get an idea of how something
 has been designed. If you have questions, please open an issue.
 
-That said, we are always open to pull requests. There is a long template that may not be relevant to you - please answer as best you can.
+That said, we are always open to pull requests. There is a long pull request template that may not be relevant to you - please answer as best you can.
 
 We will evaluate and provide feedback to any pull requests submitted.
 
