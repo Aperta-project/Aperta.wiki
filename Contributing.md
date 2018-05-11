@@ -11,7 +11,7 @@ monitoring the issues to ensure that you receive a prompt response.
 ## Filing issues
 
 If you encounter a bug or issue, please [file a
-issue](https://github.com/Aperta-project/Aperta/issues/new)
+issue](https://github.com/Aperta-project/Aperta/issues/new).
 
 ## Enhancement ideas or suggestions
 
