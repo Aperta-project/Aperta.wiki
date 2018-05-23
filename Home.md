@@ -31,6 +31,7 @@ Aperta is built on the following technologies:
 
 ![Helix aperta](https://s3.amazonaws.com/uploads.hipchat.com/78239/811345/15t7jVpzHES3lxJ/IMG_20160708_140826542.jpg)
 _[Helix aperta](https://en.wikipedia.org/wiki/Helix_aperta) - project mascot_
+
 # Documentation
 
 Aperta is documented in this github wiki.
